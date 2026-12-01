@@ -15,11 +15,12 @@ import html, json, os, pathlib, re, subprocess, sys, tempfile, urllib.request
 from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from bgm import make_audio
+import emoji as EM
 
 W, H, FPS = 1080, 1920, 30
 LIME = "#C8FF2E"
 HANDLE = "@beauty_n_yyasu"
-DUR = {"hook": 2.1, "sub": 1.4, "title": 1.1, "item": 2.2, "vs": 1.7, "result": 1.6, "cta": 1.9, "handle": 1.5}
+DUR = {"stat": 2.6, "hook": 2.1, "sub": 1.4, "title": 1.1, "item": 2.2, "vs": 1.7, "result": 1.6, "cta": 1.9, "handle": 1.5}
 T = 0.22  # transition length
 VOICE_ID = os.environ.get("ELEVENLABS_VOICE_ID", "TX3LPaxmHKxFdv7VOQHJ")  # Liam (premade, works on free plan)
 TTS_MODEL = os.environ.get("ELEVENLABS_MODEL", "eleven_v3")
@@ -54,6 +55,18 @@ body.inv{{background:{LIME};color:#0D0D0D}}
 .inv .uline{{background:#0D0D0D}} .inv .foot{{color:rgba(0,0,0,.55)}}
 .inv .mark{{background:#0D0D0D;color:{LIME}}} .inv .handle{{border-color:#0D0D0D;color:#0D0D0D}}
 .inv .desc{{color:#222}}
+.remo{{display:block;width:360px;height:360px;margin-bottom:36px;filter:drop-shadow(0 24px 36px rgba(0,0,0,.45));transform-origin:30% 70%}}
+.remo.sm{{width:250px;height:250px}}
+.remo.p0{{transform:scale(.45) rotate(-14deg);opacity:.6}}
+.remo.p1{{transform:scale(1.14) rotate(5deg)}}
+.remo.p2{{transform:rotate(-3deg)}}
+.rbars{{display:flex;flex-direction:column;gap:64px;margin-top:20px}}
+.rbl{{display:flex;justify-content:space-between;align-items:baseline;font-size:58px;font-weight:800;margin-bottom:20px}}
+.rbl b{{font-size:84px;font-weight:900;color:{LIME}}}
+.rref .rbl b{{color:#9a9a9a}}
+.rtrack{{height:64px;background:#222;border-radius:32px;overflow:hidden}}
+.rfill{{height:100%;background:{LIME};border-radius:32px}}
+.rref .rfill{{background:#555}}
 """
 
 NUM_RE = re.compile(r"(\d[\d,.~]*\s?(?:%|배|분|시간|초|번|개|주|일|만|천|억|원|건|세|살|cm|mm|kg)?[↑↓]?)")
@@ -79,6 +92,32 @@ def count_frames(tag, steps=8):
     return [f"{v * k / steps:.{dec}f}{rest}" for k in range(1, steps + 1)]
 
 
+def pic(ch, size=""):
+    """3D picture with a {P} placeholder for the pop-in state class."""
+    u = EM.uri(ch) if ch else None
+    return f'<img class="remo {size} {{P}}" src="{u}">' if u else ""
+
+
+def popped(frames):
+    """If a cut's first frame has a picture, prepend two quick pop-in frames (small -> overshoot -> settle)."""
+    body0 = frames[0][0]
+    if "{P}" not in body0:
+        return frames
+    out = [(body0.replace("{P}", "p0"), 0.07), (body0.replace("{P}", "p1"), 0.08)]
+    return out + [(b.replace("{P}", "p2"), d) for b, d in frames]
+
+
+def bars_body(bars, k):
+    mx = max(float(b[1]) for b in bars) or 1
+    rows = ""
+    for b in bars:
+        ref = len(b) > 3 and b[3]
+        w = max(3, float(b[1]) / mx * 100) * k
+        rows += (f'<div class="{"rref" if ref else ""}"><div class="rbl"><span>{esc(b[0])}</span><b>{esc(b[2]) if k >= 1 else ""}</b></div>'
+                 f'<div class="rtrack"><div class="rfill" style="width:{w:.1f}%"></div></div></div>')
+    return f'<div class="rbars">{rows}</div>'
+
+
 def cuts_for(post):
     """Each cut = dict(kind, frames=[(body, seconds or None)], inv)."""
     cuts = []
@@ -86,29 +125,38 @@ def cuts_for(post):
         t = s["type"]
         if t == "cover":
             lines = s["headline"].split("\n")
-            pill = f'<div class="pill">{esc(s.get("tag", ""))}</div>'
+            pill = pic(s.get("emoji")) + f'<div class="pill">{esc(s.get("tag", ""))}</div>'
             frames = []
             if len(lines) > 1:
                 frames.append((pill + f'<div class="huge">{hl_nums(lines[0])}</div>', 0.7))
             frames.append((pill + f'<div class="huge">{hl_nums(s["headline"])}</div>', None))
-            cuts.append(dict(kind="hook", frames=frames, inv=False, say=strip_marks(s["headline"])))
+            cuts.append(dict(kind="hook", frames=popped(frames), inv=False, say=strip_marks(s["headline"])))
             if s.get("sub"):
                 cuts.append(dict(kind="sub", inv=False, say=strip_marks(s["sub"]), frames=[(
-                    f'<div class="ghost">{esc(s["headline"])}</div><div class="big"><span class="mark">{esc(s["sub"])}</span></div>', None)]))
+                    f'{pic(s.get("emoji2"), "sm").replace("{P}", "p2")}<div class="ghost">{esc(s["headline"])}</div><div class="big"><span class="mark">{esc(s["sub"])}</span></div>', None)]))
+        elif t == "stat":
+            cuts.append(dict(kind="title", inv=True, say=strip_marks(s["title"]), frames=popped([(f'{pic(s.get("emoji"))}<div class="uline"></div><div class="huge">{esc(s["title"])}</div>', None)])))
+            grow = [(bars_body(s["bars"], k / 6), 0.07) for k in range(1, 6)]
+            last = s["bars"][-1]
+            cuts.append(dict(kind="stat", inv=False, say=f"{strip_marks(last[0])}, {strip_marks(last[2])}",
+                             frames=grow + [(bars_body(s["bars"], 1), None)]))
         elif t == "steps":
-            cuts.append(dict(kind="title", inv=True, say=strip_marks(s["title"]), frames=[(f'<div class="uline"></div><div class="huge">{esc(s["title"])}</div>', None)]))
-            for name, tag, desc in s["items"]:
+            cuts.append(dict(kind="title", inv=True, say=strip_marks(s["title"]), frames=popped([(f'{pic(s.get("emoji"))}<div class="uline"></div><div class="huge">{esc(s["title"])}</div>', None)])))
+            for it in s["items"]:
+                name, tag, desc = it[0], it[1], it[2]
+                ip = pic(it[3] if len(it) > 3 else None, "sm")
                 tail = f'<div class="desc">{hl_nums(desc)}</div>'
                 cf = count_frames(tag) if tag else None
                 if cf:
-                    frames = [(f'<div class="num">{esc(v)}</div><div class="big">{esc(name)}</div>{tail}', 0.05) for v in cf[:-1]]
-                    frames.append((f'<div class="num">{esc(cf[-1])}</div><div class="big">{esc(name)}</div>{tail}', None))
+                    frames = [(f'{ip}<div class="num">{esc(v)}</div><div class="big">{esc(name)}</div>{tail}', 0.05) for v in cf[:-1]]
+                    frames.append((f'{ip}<div class="num">{esc(cf[-1])}</div><div class="big">{esc(name)}</div>{tail}', None))
                 elif tag and re.search(r"\d", tag):
-                    frames = [(f'<div class="num">{esc(tag)}</div><div class="big">{esc(name)}</div>{tail}', None)]
+                    frames = [(f'{ip}<div class="num">{esc(tag)}</div><div class="big">{esc(name)}</div>{tail}', None)]
                 else:
                     pill = f'<div class="pill">{esc(tag)}</div>' if tag else ""
-                    frames = [(f'{pill}<div class="big">{hl_nums(name)}</div>', 0.6),
-                              (f'{pill}<div class="big">{hl_nums(name)}</div>{tail}', None)]
+                    frames = [(f'{ip}{pill}<div class="big">{hl_nums(name)}</div>', 0.6),
+                              (f'{ip}{pill}<div class="big">{hl_nums(name)}</div>{tail}', None)]
+                frames = popped(frames)
                 say = f"{strip_marks(tag)}, {strip_marks(name)}" if tag and re.search(r"\\d", tag) else strip_marks(name)
                 cuts.append(dict(kind="item", inv=False, frames=frames, say=say))
         elif t == "versus":
@@ -116,12 +164,12 @@ def cuts_for(post):
                 cuts.append(dict(kind="title", inv=True, say=strip_marks(s["title"]), frames=[(f'<div class="uline"></div><div class="huge">{esc(s["title"])}</div>', None)]))
             for key, col in (("a", "hl"), ("b", "")):
                 lines = "<br>".join(esc(x) for x in s.get(f"{key}_lines", []))
-                cuts.append(dict(kind="vs", inv=False, say=strip_marks(s[key + "_title"] + ", " + ", ".join(s.get(key + "_lines", []))), frames=[(f'<div class="letter {col}">{esc(s[key + "_title"])}</div><div class="big">{lines}</div>', None)]))
+                cuts.append(dict(kind="vs", inv=False, say=strip_marks(s[key + "_title"] + ", " + ", ".join(s.get(key + "_lines", []))), frames=popped([(f'{pic(s.get(key + "_emoji"))}<div class="letter {col}">{esc(s[key + "_title"])}</div><div class="big">{lines}</div>', None)])))
             if s.get("a_res") or s.get("b_res"):
                 cuts.append(dict(kind="result", inv=True, say=strip_marks(s.get("a_res", "")), frames=[(
-                    f'<div class="big">A <span class="mark">{esc(s.get("a_res", ""))}</span></div><div class="desc">B {esc(s.get("b_res", ""))}</div>', None)]))
+                    f'<div class="big"><span class="mark">{esc(s.get("a_res", ""))}</span></div><div class="desc">{esc(s.get("b_res", ""))}</div>', None)]))
         elif t == "cta":
-            cuts.append(dict(kind="cta", inv=False, say=strip_marks(s["headline"]), frames=[(f'<div class="uline"></div><div class="huge">{hl_nums(s["headline"])}</div>', None)]))
+            cuts.append(dict(kind="cta", inv=False, say=strip_marks(s["headline"]), frames=popped([(f'{pic(s.get("emoji"))}<div class="uline"></div><div class="huge">{hl_nums(s["headline"])}</div>', None)])))
             cuts.append(dict(kind="handle", inv=True, say="", frames=[(f'<div class="big">저장하고\n친구 태그</div><div class="handle">{HANDLE}</div>', None)]))
     return cuts
 

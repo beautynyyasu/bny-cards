@@ -32,18 +32,31 @@
 - 특정 제품 추천 시 협찬이 아니면 브랜드명 대신 제형·성분으로 설명.
 
 ## 카드 포맷 (tools/render.py)
-- 1080×1350 JPG, 게시물당 3~6장. 첫 장 cover, 마지막 장 cta.
+- 1080×1350 JPG, 게시물당 3~6장. 첫 장 cover, 마지막 장 cta. 모든 슬라이드에 그림 필수(아래 '그림' 참고).
 - 슬라이드 타입:
   - `cover`: tag("[저장 필수]" 등), headline(따옴표로 감싼 2줄 훅, 줄당 13자 이내), sub(한 줄), big(배경 대형 영문/숫자 4~6자)
   - `steps`: title, items=[[제목, 태그(짧게, 없으면 ""), 설명 1~2줄]] 최대 4개
   - `versus`: title, a_title, a_lines[], a_res, b_title, b_lines[], b_res, note(출처 등 선택)
   - `cta`: headline(2줄), sub(2줄)
   - 모든 슬라이드에 note(작은 회색 주석, 출처용) 선택 사용 가능
+  - `stat`: title, emoji, bars=[[라벨, 값(숫자), 표시문구, 기준막대면 true]] 2~4개, note — 수치 비교를 막대그래프로 보여줌
 - 캡션: 훅 2줄 → ✔️ 요약 3줄 → 저장/공유 유도 → 출처 → 해시태그 8~10개(#뷰티와야수 #꾸며라좀 항상 포함)
+
+## 그림 (필수 — 모든 카드뉴스·릴스)
+운영자 요청(12/01): 텍스트만 있으면 재미없음. **모든 게시물에 그림을 넣을 것.**
+- 3D 일러스트: posts.json에 이모지 문자를 그대로 쓰면 render.py·make_reel.py가 Microsoft Fluent Emoji 3D(MIT 라이선스) 그림으로 바꿔 넣는다(첫 실행 때 npm에서 자동 다운로드).
+  - `cover`: `emoji` **필수**(주제가 한눈에 보이는 것, 예 🍻 💨 🧪), `emoji2` 선택(작은 보조 스티커)
+  - `steps`: 각 item에 4번째 요소로 이모지 **필수** — `[제목, 태그, 설명, "🍺"]`. 항목 그림 대신 슬라이드 `emoji`(제목 옆 큰 그림)를 써도 되지만 한 게시물에 그림 없는 슬라이드가 없게 할 것
+  - `versus`: `a_emoji`, `b_emoji` **필수**
+  - `cta`: `emoji` **필수**
+  - 수치 비교(배수·%·전후)가 있으면 `stat` 막대그래프 슬라이드를 적극 사용(게시물당 0~1장)
+- 쓰기 전에 `python3 tools/emoji.py 🍺 💧 …`로 확인하고 '없음'이면 다른 이모지로. 렌더 로그에 `[emoji]` 경고가 뜨면 그림이 빠진 것이므로 고치거나 메일 요약에 적을 것.
+- 렌더 후 그림이 글자를 가리거나 넘치지 않는지 이미지로 확인.
+- 실사 사진: 현재 실행 환경에서 무료 사진 사이트(Pexels·Unsplash·위키미디어 등) 접속이 막혀 자동 사용 불가. 운영자가 저작권 문제없는 사진을 `posts/<날짜>/assets/`에 올려두면 cover에 `"photo": "assets/파일명.jpg"`로 배경 사진 사용 가능. 유명인 사진·로고 금지 규칙은 그대로.
 
 ## 릴스
 - 매일 12:00 슬롯 게시물은 릴스로 올린다: `python3 tools/make_reel.py posts/<날짜>/posts.json <post_id>`로 reel.mp4 생성(슬라이드를 한 포인트씩 컷으로 쪼개 큰 글씨로 빠르게 전환). 컷은 slides의 문구에서 바로 만들어지므로 items 제목은 짧고(12자 이내) 숫자 태그를 적극 활용, queue 항목에 type=reel, video=https://cdn.jsdelivr.net/gh/beautynyyasu/bny-cards@main/posts/<날짜>/<post_id>/reel.mp4 (raw.githubusercontent는 mp4를 octet-stream으로 내보내 인스타가 거부할 수 있어 jsDelivr 사용). 나머지 슬롯은 type=carousel.
-- **내레이션**: ElevenLabs 키가 있으면 기본 목소리 Liam(무료 플랜 사용 가능), 1.3배속(`NARRATION_TEMPO`)으로 자동 적용. posts.json에 `narration` 배열(컷 수와 같은 개수)을 **반드시 직접** 쓰고, 숫자는 TTS가 잘못 읽지 않도록 **한글로 풀어 쓸 것**(5배 → 다섯 배, 35.8% → 삼십오 점 팔 퍼센트, 2026년 → 이천이십육 년, 1회 → 한 번). 화면 자막은 숫자 그대로. 짧고 빠른 말투.
+- **내레이션**: ElevenLabs 키가 있으면 기본 목소리 Liam(무료 플랜 사용 가능), 1.3배속(`NARRATION_TEMPO`)으로 자동 적용. posts.json에 `narration` 배열(컷 수와 같은 개수: cover 2컷[sub 없으면 1], steps 1+항목 수, stat 2컷, versus 제목 1+A·B 2+결과 1, cta 2)을 **반드시 직접** 쓰고, 숫자는 TTS가 잘못 읽지 않도록 **한글로 풀어 쓸 것**(5배 → 다섯 배, 35.8% → 삼십오 점 팔 퍼센트, 2026년 → 이천이십육 년, 1회 → 한 번). 화면 자막은 숫자 그대로. 짧고 빠른 말투.
 - 릴스용 게시물은 첫 장(표지) 훅이 가장 강한 것으로 고른다. 영상은 무음이라 운영자가 앱에서 트렌드 음악을 얹을 수 있도록 메일에 표시.
 
 ## 댓글 → DM 유도 (모든 게시물)
