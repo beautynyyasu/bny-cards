@@ -55,6 +55,8 @@ body{{width:1080px;height:1350px;background:#0D0D0D;color:#fff;
  background:radial-gradient(circle,rgba(200,255,46,.32) 0%,rgba(200,255,46,.08) 55%,rgba(200,255,46,0) 70%)}}
 .photo{{position:absolute;inset:0;background-size:cover;background-position:center}}
 .photo::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.35) 0%,rgba(13,13,13,.25) 35%,rgba(13,13,13,.92) 70%,#0D0D0D 100%)}}
+.photo.dim::after{{background:rgba(13,13,13,.72)}}
+.ailabel{{position:absolute;top:110px;right:72px;font-size:24px;color:rgba(255,255,255,.65);background:rgba(0,0,0,.35);padding:4px 12px}}
 .semo{{position:absolute;top:96px;right:56px;width:200px;height:200px;transform:rotate(8deg);
  filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))}}
 .title.pr{{padding-right:200px}}
@@ -97,10 +99,13 @@ def slide_html(s, idx, total, base=pathlib.Path(".")):
             u = EM.photo(base / s["photo"])
             if u:
                 bg = f'<div class="photo" style="background-image:url({u})"></div>'
+                if s.get("photo_prompt"):
+                    bg += '<div class="ailabel">AI 생성 이미지</div>'
         art = ""
         if not bg and s.get("emoji"):
             art = '<div class="glow"></div>' + EM.img(s["emoji"], "hero") + EM.img(s.get("emoji2"), "hero2")
-        body = (f'{bg}<div class="big">{e(s.get("big",""))}</div>{art}<div class="cover">'
+        big = "" if bg else f'<div class="big">{e(s.get("big",""))}</div>'
+        body = (f'{bg}{big}{art}<div class="cover">'
                 f'<div class="tag">{e(s["tag"])}</div><div class="headline">{e(s["headline"])}</div>'
                 f'<div class="sub">{e(s["sub"])}</div></div>')
     elif t == "steps":
@@ -125,7 +130,14 @@ def slide_html(s, idx, total, base=pathlib.Path(".")):
                 f'{col("b", s["b_title"], s["b_lines"], s.get("b_res"), s.get("b_emoji"))}'
                 f'<div class="vsmark">VS</div></div>')
     elif t == "cta":
-        body = (f'<div class="cta">{EM.img(s.get("emoji"), "cemo")}<div class="bar"></div><div class="headline">{e(s["headline"])}</div>'
+        cbg = ""
+        if s.get("photo"):
+            u = EM.photo(base / s["photo"])
+            if u:
+                cbg = f'<div class="photo dim" style="background-image:url({u})"></div>'
+                if s.get("photo_prompt"):
+                    cbg += '<div class="ailabel">AI 생성 이미지</div>'
+        body = (f'{cbg}<div class="cta">{EM.img(s.get("emoji"), "cemo")}<div class="bar"></div><div class="headline">{e(s["headline"])}</div>'
                 f'<div class="sub">{e(s["sub"])}</div><div class="handle">{HANDLE} 팔로우</div></div>')
     else:
         raise ValueError(t)

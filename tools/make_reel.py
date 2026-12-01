@@ -60,6 +60,9 @@ body.inv{{background:{LIME};color:#0D0D0D}}
 .remo.p0{{transform:scale(.45) rotate(-14deg);opacity:.6}}
 .remo.p1{{transform:scale(1.14) rotate(5deg)}}
 .remo.p2{{transform:rotate(-3deg)}}
+.rphoto{{position:absolute;inset:0;background-size:cover;background-position:center}}
+.rphoto::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.55) 0%,rgba(13,13,13,.35) 30%,rgba(13,13,13,.7) 55%,rgba(13,13,13,.9) 100%)}}
+.ailabel{{position:absolute;right:80px;bottom:210px;font-size:30px;color:rgba(255,255,255,.6)}}
 .rbars{{display:flex;flex-direction:column;gap:64px;margin-top:20px}}
 .rbl{{display:flex;justify-content:space-between;align-items:baseline;font-size:58px;font-weight:800;margin-bottom:20px}}
 .rbl b{{font-size:84px;font-weight:900;color:{LIME}}}
@@ -90,6 +93,14 @@ def count_frames(tag, steps=8):
     dec = len(num.split(".")[1]) if "." in num else 0
     v = float(num)
     return [f"{v * k / steps:.{dec}f}{rest}" for k in range(1, steps + 1)]
+
+
+BASE = pathlib.Path(".")
+
+
+def photo_uri(s):
+    """Background photo (e.g. AI-generated cover) for a slide, as a data URI, or None."""
+    return EM.photo(BASE / s["photo"]) if s.get("photo") else None
 
 
 def pic(ch, size=""):
@@ -125,14 +136,15 @@ def cuts_for(post):
         t = s["type"]
         if t == "cover":
             lines = s["headline"].split("\n")
-            pill = pic(s.get("emoji")) + f'<div class="pill">{esc(s.get("tag", ""))}</div>'
+            bg = photo_uri(s)
+            pill = ("" if bg else pic(s.get("emoji"))) + f'<div class="pill">{esc(s.get("tag", ""))}</div>'
             frames = []
             if len(lines) > 1:
                 frames.append((pill + f'<div class="huge">{hl_nums(lines[0])}</div>', 0.7))
             frames.append((pill + f'<div class="huge">{hl_nums(s["headline"])}</div>', None))
-            cuts.append(dict(kind="hook", frames=popped(frames), inv=False, say=strip_marks(s["headline"])))
+            cuts.append(dict(kind="hook", frames=popped(frames), inv=False, bg=bg, ai=bool(s.get("photo_prompt")), say=strip_marks(s["headline"])))
             if s.get("sub"):
-                cuts.append(dict(kind="sub", inv=False, say=strip_marks(s["sub"]), frames=[(
+                cuts.append(dict(kind="sub", inv=False, bg=bg, ai=bool(s.get("photo_prompt")), say=strip_marks(s["sub"]), frames=[(
                     f'{pic(s.get("emoji2"), "sm").replace("{P}", "p2")}<div class="ghost">{esc(s["headline"])}</div><div class="big"><span class="mark">{esc(s["sub"])}</span></div>', None)]))
         elif t == "stat":
             cuts.append(dict(kind="title", inv=True, say=strip_marks(s["title"]), frames=popped([(f'{pic(s.get("emoji"))}<div class="uline"></div><div class="huge">{esc(s["title"])}</div>', None)])))
@@ -212,9 +224,12 @@ def tts(text, out_mp3):
     return float(out.strip())
 
 
-def page(body, i, n, inv):
+def page(body, i, n, inv, bg=None, ai=False):
     pct = (i + 1) / n * 100
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{"inv" if inv else ""}">'
+    layer = f'<div class="rphoto" style="background-image:url({bg})"></div>' if bg else ""
+    if bg and ai:
+        layer += '<div class="ailabel">AI 생성 이미지</div>'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{"inv" if inv else ""}">{layer}'
             f'<div class="top"><span class="brand">뷰티와야수</span></div><div class="bar"><i style="width:{pct:.1f}%"></i></div>'
             f'<div class="mid">{body}</div><div class="foot">{HANDLE}</div></body></html>')
 
@@ -228,6 +243,8 @@ def build(posts_json, post_id, keep_frames=None):
     post = next(p for p in json.loads(posts_json.read_text()) if p["id"] == post_id)
     out_dir = posts_json.parent / post_id
     out_dir.mkdir(exist_ok=True)
+    global BASE
+    BASE = posts_json.parent
     cuts = cuts_for(post)
     enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS)]
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
@@ -250,7 +267,7 @@ def build(posts_json, post_id, keep_frames=None):
             pngs = []
             for j, (body, d) in enumerate(cut["frames"]):
                 png = tmp / f"c{i:02d}_{j:02d}.png"
-                pg.set_content(page(body, i, len(cuts), cut["inv"]))
+                pg.set_content(page(body, i, len(cuts), cut["inv"], cut.get("bg"), cut.get("ai")))
                 pg.wait_for_timeout(60)
                 pg.screenshot(path=str(png))
                 pngs.append((png, d if d else max(0.5, total - fixed)))

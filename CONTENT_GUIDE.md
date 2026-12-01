@@ -52,7 +52,12 @@
   - 수치 비교(배수·%·전후)가 있으면 `stat` 막대그래프 슬라이드를 적극 사용(게시물당 0~1장)
 - 쓰기 전에 `python3 tools/emoji.py 🍺 💧 …`로 확인하고 '없음'이면 다른 이모지로. 렌더 로그에 `[emoji]` 경고가 뜨면 그림이 빠진 것이므로 고치거나 메일 요약에 적을 것.
 - 렌더 후 그림이 글자를 가리거나 넘치지 않는지 이미지로 확인.
-- 실사 사진: 현재 실행 환경에서 무료 사진 사이트(Pexels·Unsplash·위키미디어 등) 접속이 막혀 자동 사용 불가. 운영자가 저작권 문제없는 사진을 `posts/<날짜>/assets/`에 올려두면 cover에 `"photo": "assets/파일명.jpg"`로 배경 사진 사용 가능. 유명인 사진·로고 금지 규칙은 그대로.
+- **AI 생성 사진(운영자 요청 12/02)**: 게시물 3개 모두 cover에 `photo_prompt`(영어, 장면 묘사 1~2문장)를 넣고, 렌더링 전에 `python3 tools/gen_image.py posts/<날짜>/posts.json`을 실행한다(OpenAI 이미지 API, 환경변수 `OPENAI_API_KEY` 필요). 성공하면 `photo`가 채워져 카드 표지·릴스 첫 컷 배경이 사진이 되고 "AI 생성 이미지" 표시가 자동으로 붙는다. cta에도 `photo_prompt`를 넣으면 배경 사진(어둡게)으로 쓰인다.
+  - 프롬프트 규칙: 실존 인물·유명인 닮은꼴 금지(가상의 평범한 20~30대 한국 남성만), 브랜드·로고·글자 금지, 의료 시술 장면·피·상처 등 자극적 장면 금지, 효능 전후 비교 사진 금지(오해 소지). 주제 분위기를 보여주는 장면 위주(예: 송년회 술자리 테이블, 욕실 거울 앞 드라이기, 세면대 위 스킨케어 병).
+  - 생성된 사진을 직접 열어 확인하고, 이상한 손·글자·로고가 보이면 프롬프트를 바꿔 다시 생성(`photo` 필드를 지우고 재실행).
+  - 키가 없거나 실패하면 3D 그림(emoji)으로 자동 대체되므로 cover에는 `emoji`도 항상 함께 넣을 것. 실패 사실은 메일·요약에 적을 것.
+  - 캡션 출처 줄 아래에 `※ 표지 이미지는 AI로 생성했습니다.` 한 줄 추가(사진을 쓴 게시물만).
+- 운영자가 직접 올린 사진: `posts/<날짜>/assets/`에 두고 cover에 `"photo": "assets/파일명.jpg"`. 유명인 사진·로고 금지 규칙은 그대로.
 
 ## 릴스
 - 매일 12:00 슬롯 게시물은 릴스로 올린다: `python3 tools/make_reel.py posts/<날짜>/posts.json <post_id>`로 reel.mp4 생성(슬라이드를 한 포인트씩 컷으로 쪼개 큰 글씨로 빠르게 전환). 컷은 slides의 문구에서 바로 만들어지므로 items 제목은 짧고(12자 이내) 숫자 태그를 적극 활용, queue 항목에 type=reel, video=https://cdn.jsdelivr.net/gh/beautynyyasu/bny-cards@main/posts/<날짜>/<post_id>/reel.mp4 (raw.githubusercontent는 mp4를 octet-stream으로 내보내 인스타가 거부할 수 있어 jsDelivr 사용). 나머지 슬롯은 type=carousel.
