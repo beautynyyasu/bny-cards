@@ -1,0 +1,319 @@
+[
+ {
+  "id": "01_morning_vs_night_shower",
+  "caption": "아침에 씻는다 vs 밤에 씻는다\n둘 다 맞는데, 밤파한테는 보너스가 하나 있다.\n\n✔️ 피부과 의사 답: 언제보다 어떻게. 따뜻한 물(뜨거운 물 X)로 5~10분\n✔️ 자기 1~2시간 전 약 40℃ 따뜻한 샤워, 10분 정도만 해도 평균 약 9분 더 빨리 잠들었다 (17개 연구 분석)\n✔️ 아침파여도 하루 먼지·땀은 자기 전 세안으로, 침구는 언제 씻든 정기 세탁\n\n여러분은 A? B? 댓글로 💬\n아침마다 늦잠 자는 친구 태그 🫵\n\n(출처: Cleveland Clinic 'Evening vs. Morning Shower: Which Is Better?'(2023), 피부과 전문의 Alok Vij / Haghayegh 외 'Before-bedtime passive body heating by warm shower or bath to improve sleep', Sleep Medicine Reviews(2019), NPR 보도 / NBC News Select 'The best way to wash your face, according to dermatologists', 피부과 전문의 Todd Minars)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #아침샤워 #밤샤워 #샤워루틴 #꿀잠 #수면 #남자피부관리 #남자그루밍 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“아침 샤워\nVS 밤 샤워”",
+    "sub": "밤파는 9분 빨리 잠든다?",
+    "big": "A / B",
+    "emoji": "🚿",
+    "emoji2": "🌙",
+    "photo_prompt": "A steamy modern bathroom at night, warm light, a glass shower door with water droplets, a folded towel on a wooden stool, no person visible."
+   },
+   {
+    "type": "versus",
+    "title": "샤워, 언제 해?",
+    "a_title": "아침",
+    "a_lines": [
+     "잠 깨고",
+     "머리 세팅",
+     "출근 깔끔"
+    ],
+    "a_res": "A 아침파",
+    "a_emoji": "☀️",
+    "b_title": "밤",
+    "b_lines": [
+     "먼지·땀 OUT",
+     "깨끗이 눕기",
+     "잠 잘 옴"
+    ],
+    "b_res": "B 밤파",
+    "b_emoji": "🌙"
+   },
+   {
+    "type": "steps",
+    "title": "피부과 의사 답은?",
+    "items": [
+     [
+      "둘 다 OK",
+      "",
+      "언제보다 어떻게 씻느냐가 중요.",
+      "🚿"
+     ],
+     [
+      "5~10분만",
+      "5~10분",
+      "뜨거운 물 말고 따뜻한 물로.",
+      "⏱️"
+     ],
+     [
+      "자기 전 세안",
+      "",
+      "아침파여도 하루 먼지는 밤에 씻기.",
+      "🧼"
+     ],
+     [
+      "침구는 정기 세탁",
+      "",
+      "언제 씻든 침구엔 땀·각질이 쌓임.",
+      "🛏️"
+     ]
+    ],
+    "note": "Cleveland Clinic(2023), 피부과 전문의 Alok Vij / NBC News Select, 피부과 전문의 Todd Minars"
+   },
+   {
+    "type": "steps",
+    "title": "밤샤워 꿀팁",
+    "items": [
+     [
+      "자기 1~2시간 전",
+      "1~2시간",
+      "씻고 나서 몸이 식으며 잠이 옴.",
+      "🕘"
+     ],
+     [
+      "약 40℃로 10분",
+      "40℃",
+      "따뜻한 물 10분이면 충분.",
+      "🌡️"
+     ],
+     [
+      "잠드는 시간 단축",
+      "-9분",
+      "평균 약 9분 더 빨리 잠들었다.",
+      "😴"
+     ]
+    ],
+    "note": "Haghayegh 외, Sleep Medicine Reviews(2019): 17개 연구 분석, NPR 보도"
+   },
+   {
+    "type": "cta",
+    "headline": "아침이든 밤이든\n10분 컷",
+    "sub": "A? B? 댓글로 💬\n저장 🔖 하고 늦잠러 친구 태그",
+    "emoji": "💬"
+   }
+  ],
+  "narration": [
+   "[excited] 아침 샤워 대 밤 샤워, 너는 뭐야?",
+   "밤파는 구 분 더 빨리 잠든다는데?",
+   "[emphatic] 샤워, 언제 해?",
+   "아침파는 잠 깨고, 머리 세팅하고, 출근 깔끔.",
+   "밤파는 먼지랑 땀 씻고, 깨끗하게 눕고, 잠도 잘 와.",
+   "자, 너는 A야 B야?",
+   "[emphatic] 피부과 의사 답은?",
+   "둘 다 괜찮아, 언제보다 어떻게가 중요해.",
+   "뜨거운 물 말고 따뜻한 물로, 오 분에서 십 분만.",
+   "아침파여도 하루 먼지는 자기 전 세안으로.",
+   "침구는 언제 씻든 정기적으로 빨기.",
+   "[emphatic] 밤샤워 꿀팁!",
+   "자기 한두 시간 전에 씻어.",
+   "사십 도 정도 따뜻한 물로 십 분이면 충분해.",
+   "[excited] 그러면 평균 구 분 더 빨리 잠들었대!",
+   "[excited] 아침이든 밤이든, 십 분 컷!",
+   "[excited] A야 B야, 댓글로 알려줘! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_helmet_cap_acne",
+  "caption": "자전거·바이크 헬멧, 모자, 헤어밴드 벗었더니\n이마랑 턱이 오돌토돌하다면 그거 이름 있다.\n\n✔️ '마찰 여드름(acne mechanica)': 장비가 열·땀을 피부에 가두고 문지르면서 생김. 처음엔 눈보다 손에 만져지는 오돌토돌\n✔️ 피부와 장비 사이에 깨끗한 면 패딩·두건, 땀 흡수 소재, 꽉 끼는 옷 대신 넉넉한 옷, 장비 패드는 쓸 때마다 닦기\n✔️ 생겼다면 살리실산(0.5~2%) 세안제부터, 새 제품은 하나씩 하루 1번. 6~8주 해도 그대로면 피부과\n\n운동은 그대로 계속해도 된다는 게 피부과 의사들 얘기 💪\n라이딩 메이트한테 공유 📤\n\n※ 깊고 아픈 여드름이 생기거나 6~8주 관리해도 그대로면 피부과 상담을 받아보세요.\n\n(출처: 미국피부과학회 AAD 'Is your sports equipment causing acne?' / U.S. Dermatology Partners 'Acne from sports helmets'(2025), 피부과 전문의 Rehan Karim / Dermatology Times 'Athletes and acne mechanica')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#자전거 #라이딩 #바이크 #헬멧 #모자 #이마여드름 #운동후관리 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[운동 × 피부]",
+    "headline": "“헬멧 벗으면\n이마가 오돌토돌?”",
+    "sub": "그 트러블, 이름이 있다",
+    "big": "RIDE",
+    "emoji": "🚲",
+    "emoji2": "⛑️",
+    "photo_prompt": "A road bicycle leaning against a concrete wall at dusk, a cycling helmet and a baseball cap resting on the saddle, moody city lights in the background, no person visible."
+   },
+   {
+    "type": "steps",
+    "title": "이름은 '마찰 여드름'",
+    "items": [
+     [
+      "열·땀이 갇힘",
+      "",
+      "장비가 열과 땀을 피부에 가둠.",
+      "💦"
+     ],
+     [
+      "닿는 자리에 생김",
+      "",
+      "헬멧·턱끈 닿는 이마·턱·볼.",
+      "⛑️"
+     ],
+     [
+      "처음엔 오돌토돌",
+      "",
+      "눈보다 손에 먼저 만져짐.",
+      "🔍"
+     ]
+    ],
+    "note": "미국피부과학회 AAD 'Is your sports equipment causing acne?'"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 막자",
+    "items": [
+     [
+      "사이에 면 한 겹",
+      "",
+      "깨끗한 면 패딩·두건 덧대기.",
+      "🧢"
+     ],
+     [
+      "땀 흡수·넉넉하게",
+      "",
+      "꽉 끼는 옷 대신 땀 흡수 소재.",
+      "👕"
+     ],
+     [
+      "끝나면 바로 세안",
+      "",
+      "운동 후 최대한 빨리 씻기.",
+      "🧼"
+     ],
+     [
+      "패드는 매번 닦기",
+      "",
+      "헬멧 패드·장비는 쓸 때마다.",
+      "🧽"
+     ]
+    ],
+    "note": "AAD / U.S. Dermatology Partners(2025) / Dermatology Times"
+   },
+   {
+    "type": "steps",
+    "title": "이미 났다면",
+    "items": [
+     [
+      "살리실산 세안제",
+      "0.5~2%",
+      "모공 막힘 푸는 성분부터.",
+      "🧴"
+     ],
+     [
+      "하나씩, 하루 1번",
+      "",
+      "새 제품은 하나씩 천천히.",
+      "📅"
+     ],
+     [
+      "6~8주 지켜보기",
+      "6~8주",
+      "그대로면 피부과 상담.",
+      "🩺"
+     ]
+    ],
+    "note": "AAD: 마찰 여드름은 보통 일반 여드름보다 빨리 좋아짐, 운동은 계속해도 됨"
+   },
+   {
+    "type": "cta",
+    "headline": "운동은 계속\n트러블은 그만",
+    "sub": "저장 🔖 하고 라이딩 메이트 태그\n깊고 아프면 피부과 상담",
+    "emoji": "🚲"
+   }
+  ]
+ },
+ {
+  "id": "03_tranexamic_acid_guide",
+  "caption": "잡티 세럼 성분표에 요즘 자주 보이는 트라넥삼산.\n바르고 일주일 만에 판단하면 안 되는 이유.\n\n✔️ 피부과 의사들이 피부 톤을 밝히는 성분으로 꼽음, 진정(항염) 효과도. 보통 2~5% 제품\n✔️ 기미 연구에선 3%·5%를 하루 2번, 12주 발라 비교 성분(하이드로퀴논)과 비슷한 개선, 부작용은 더 적었다\n✔️ 세안 후 세럼 → 보습제 → 아침엔 선크림 필수. 처음엔 손목에 패치 테스트, 피부 장벽 약하면 따가울 수 있음\n\n잡티 신경 쓰는 친구 태그 🫵\n성분표 볼 때 꺼내 보게 저장 🔖\n\n※ 연구는 기미가 있는 여성 대상입니다. 잡티가 넓거나 점점 진해지면 피부과 상담을 받아보세요.\n\n(출처: NBC News Select 'The best tranexamic acid serums, according to derms'(2026), 피부과 전문의 인터뷰 / Ebrahimi & Naeini, Journal of Research in Medical Sciences(2014) / Atefi 외, Dermatology and Therapy(2017))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#트라넥삼산 #잡티 #기미 #성분정리 #피부톤 #세럼 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“트라넥삼산,\n12주는 발라봐야”",
+    "sub": "잡티 세럼 단골 성분 정리",
+    "big": "TXA",
+    "emoji": "🧪",
+    "emoji2": "✨",
+    "photo_prompt": "A minimalist bathroom shelf with an unlabeled amber glass dropper bottle and a plain white tube in soft morning window light, clean tiles, no text, no person visible."
+   },
+   {
+    "type": "steps",
+    "title": "트라넥삼산이 뭐냐면",
+    "items": [
+     [
+      "톤 밝히는 성분",
+      "",
+      "피부과 의사들이 톤 개선 성분으로 꼽음.",
+      "✨"
+     ],
+     [
+      "진정 효과도",
+      "",
+      "염증을 가라앉히는 효과도 있음.",
+      "🌿"
+     ],
+     [
+      "보통 2~5%",
+      "2~5%",
+      "제품 농도는 이 범위가 일반적.",
+      "🧪"
+     ]
+    ],
+    "note": "NBC News Select(2026), 피부과 전문의 Brendan Camp·Anna Chacon 인터뷰"
+   },
+   {
+    "type": "stat",
+    "title": "12주 발라봤더니",
+    "emoji": "📊",
+    "bars": [
+     [
+      "트라넥삼산 5%",
+      33.3,
+      "만족 33.3%"
+     ],
+     [
+      "하이드로퀴논 2%",
+      6.7,
+      "만족 6.7%",
+      true
+     ]
+    ],
+    "note": "Atefi 외, Dermatology and Therapy(2017): 기미 여성 60명, 하루 2번 12주. 개선 정도는 두 그룹 비슷, '높은 만족' 응답 비율"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "세럼 → 보습 → 선크림",
+      "",
+      "세안 후 세럼, 아침엔 선크림 필수.",
+      "🧴"
+     ],
+     [
+      "손목 패치 테스트",
+      "하루",
+      "손목 안쪽에 발라보고 하루 대기.",
+      "🩹"
+     ],
+     [
+      "장벽 약하면 주의",
+      "",
+      "습진·민감 피부는 따가울 수 있음.",
+      "⚠️"
+     ],
+     [
+      "최소 12주",
+      "12주",
+      "연구도 12주 꾸준히 발랐다.",
+      "📅"
+     ]
+    ],
+    "note": "NBC News Select(2026) / Ebrahimi & Naeini, JRMS(2014): 3% 하루 2번 12주"
+   },
+   {
+    "type": "cta",
+    "headline": "잡티 세럼은\n12주 + 선크림",
+    "sub": "저장 🔖 하고 잡티 고민 친구 태그\n넓거나 진해지면 피부과 상담",
+    "emoji": "✅"
+   }
+  ]
+ }
+]
