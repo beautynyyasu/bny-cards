@@ -1,0 +1,323 @@
+[
+ {
+  "id": "01_cold_ointment_frostbite",
+  "caption": "혹한기 훈련, 겨울 새벽 러닝, 스키장 가기 전에\n얼굴에 보습크림·연고 두껍게 바르면 동상 막아줄까? 오히려 반대일 수 있다.\n\n✔️ 핀란드 군인 830명 설문: 머리 47%, 귀 42%, 얼굴 23%가 동상 경험. 추위 대비 연고를 써본 사람이 볼·턱 얼굴 동상이 더 잦았다\n✔️ 얼굴 반쪽에만 연고를 바른 한파 실험(46회): 바른 쪽이 따뜻해지기보다 식는 경우가 더 많았고, 바셀린류는 '따뜻한 느낌'만 줘서 방심하게 만들 수 있다. 수분 크림은 증발하면서 약 40분간 피부를 식혔다(피부 모델 실험)\n✔️ 미국 야생의학회 동상 가이드: 보습제는 동상을 막지 못하고 위험을 높일 수 있다 → 넥워머로 바람 막기, 젖은 마스크·장갑은 바로 교체, 혹한 속 음주 금지\n\n※ 건조함 관리용 보습은 필요해요. 대신 귀가 후·자기 전에 실내에서. 피부가 하얗게 굳거나 감각이 없으면 문지르지 말고 바로 진료를 받으세요.\n\n혹한기 앞둔 군인 친구, 새벽 러닝러 태그 🫵\n저장해두고 나가기 전에 확인 🔖\n\n(출처: Lehmuskallio, 'Cold Protecting Ointments and Frostbite: A Questionnaire Study of 830 Conscripts in Finland', Acta Dermato-Venereologica(1999) / Lehmuskallio 외, 'Thermal Effects of Emollients on Facial Skin in the Cold', Acta Derm Venereol(2000) / Lehmuskallio·Anttonen, 'Thermophysical Effects of Ointments in Cold', Acta Derm Venereol(1999) / Wilderness Medical Society 동상 예방·치료 권고, American Family Physician(2020))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#동상 #혹한기 #군대 #겨울러닝 #스키장 #겨울피부 #보습크림 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[혹한기 × 피부]",
+    "headline": "“얼굴에 크림 바르면\n동상 막아준다?”",
+    "sub": "핀란드 군인 830명 조사 결과",
+    "big": "COLD",
+    "emoji": "🥶",
+    "emoji2": "🪖",
+    "photo_prompt": "A young Korean man in his twenties jogging alone on a snowy riverside path at dawn in deep winter, breath visible in the cold air, wearing a plain dark beanie and plain dark jacket, soft blue morning light, no text, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "군인 830명 동상 경험",
+    "emoji": "📊",
+    "bars": [
+     [
+      "머리",
+      47,
+      "47%"
+     ],
+     [
+      "귀",
+      42,
+      "42%"
+     ],
+     [
+      "얼굴",
+      23,
+      "23%"
+     ]
+    ],
+    "note": "Lehmuskallio, Acta Dermato-Venereologica(1999): 핀란드 징집병 830명 설문(누적 경험)"
+   },
+   {
+    "type": "steps",
+    "title": "보습제의 배신",
+    "items": [
+     [
+      "얼굴 동상 더 잦음",
+      "",
+      "추위용 연고 써본 군인이 볼·턱 동상 더 많음.",
+      "⚠️"
+     ],
+     [
+      "오히려 식는다",
+      "46회",
+      "한파 실험, 바른 쪽이 식는 경우가 더 많았다.",
+      "🌡️"
+     ],
+     [
+      "크림은 40분 냉각",
+      "",
+      "수분이 증발하며 피부를 식힘(피부 모델).",
+      "💧"
+     ],
+     [
+      "따뜻한 착각",
+      "",
+      "바셀린류는 느낌만 따뜻 → 방심 금물.",
+      "🫠"
+     ]
+    ],
+    "note": "Lehmuskallio 외, Acta Derm Venereol(1999·2000)"
+   },
+   {
+    "type": "steps",
+    "title": "진짜 방한법",
+    "items": [
+     [
+      "넥워머로 가리기",
+      "",
+      "볼·턱·코를 바람에서 차단.",
+      "🧣"
+     ],
+     [
+      "젖으면 바로 교체",
+      "",
+      "땀·눈에 젖은 마스크는 열을 뺏는다.",
+      "💦"
+     ],
+     [
+      "혹한 속 술 X",
+      "",
+      "음주는 동상 위험 요인.",
+      "🍺"
+     ],
+     [
+      "보습은 실내에서",
+      "",
+      "건조함은 귀가 후·자기 전에 관리.",
+      "🏠"
+     ]
+    ],
+    "note": "Wilderness Medical Society 동상 권고(American Family Physician, 2020)"
+   },
+   {
+    "type": "cta",
+    "headline": "보습은 방에서\n방한은 넥워머로",
+    "sub": "저장 🔖 하고 혹한기 앞둔 친구 태그\n하얗게 굳고 감각 없으면 바로 진료",
+    "emoji": "🧣"
+   }
+  ],
+  "narration": [
+   "[excited] 얼굴에 크림 바르면 동상 막아준다?",
+   "핀란드 군인 팔백삼십 명을 조사해 봤어.",
+   "[emphatic] 군인 팔백삼십 명의 동상 경험.",
+   "머리 사십칠 퍼센트, 귀 사십이, 얼굴도 이십삼 퍼센트!",
+   "[emphatic] 그런데 보습제의 배신!",
+   "추위용 연고 써본 사람이 얼굴 동상이 더 많았어.",
+   "한파 실험에선 바른 쪽이 오히려 더 자주 식었고",
+   "수분 크림은 증발하면서 사십 분 동안 피부를 식혀.",
+   "바셀린은 따뜻한 느낌만 줘서 방심하게 만들어.",
+   "[emphatic] 진짜 방한법!",
+   "넥워머로 볼이랑 턱, 코를 바람에서 막고",
+   "땀이나 눈에 젖은 마스크는 바로 갈아.",
+   "추운 데서 술은 절대 금지.",
+   "보습은 집에 와서, 자기 전에 해.",
+   "[excited] 보습은 방에서, 방한은 넥워머로!",
+   "[excited] 저장하고 혹한기 앞둔 친구 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_face_wash_frequency_balance",
+  "caption": "아침엔 귀찮아서 물만 묻히는 파 vs 번들거려서 틈만 나면 씻는 파\n세수 횟수, 너는 어느 쪽이야?\n\n✔️ 여드름 있는 남성 대상 6주 무작위 실험: 하루 1번 씻은 그룹은 붉은기·뾰루지 등 염증성 여드름이 늘었다\n✔️ 하루 2번 그룹은 블랙헤드 등 비염증성 여드름이 의미 있게 줄었고, 4번 그룹은 2번보다 뚜렷한 추가 이득이 없었다 → 연구진 결론: 순한 클렌저로 하루 2번\n✔️ 미국피부과학회 세안법: 아침·밤 2번 + 땀 흘리거나 헬멧·모자 쓴 뒤엔 바로 한 번. 미지근한 물, 손끝으로, 문지르지 말고, 부드러운 수건으로 톡톡\n\n※ 소규모 연구라 사람마다 다를 수 있어요. 여드름이 심하면 피부과 상담을 받아보세요.\n\n댓글로 너는 하루 몇 번 씻는지 남겨줘 👇\n세수 대충 하는 친구 태그 🫵\n\n(출처: Choi 외, 'A single-blinded, randomized, controlled clinical trial evaluating the effect of face washing on acne vulgaris', Pediatric Dermatology(2006) / American Academy of Dermatology 'Face washing 101')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#세안 #세수 #세안법 #여드름 #폼클렌저 #밸런스게임 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“세수 하루 1번\nVS 하루 4번”",
+    "sub": "남자 여드름 6주 실험 결과는?",
+    "big": "WASH",
+    "emoji": "🧼",
+    "emoji2": "💦",
+    "photo_prompt": "A young Korean man in his twenties washing his face with water at a plain white bathroom sink in the morning, splashing water, soft natural window light, plain unlabeled soap bottle, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 어느 쪽?",
+    "a_title": "1번",
+    "a_lines": [
+     "귀찮아서",
+     "자기 전만"
+    ],
+    "a_res": "여드름↑",
+    "a_emoji": "😴",
+    "b_title": "4번",
+    "b_lines": [
+     "번들거려서",
+     "틈만 나면"
+    ],
+    "b_res": "추가효과 X",
+    "b_emoji": "🧽",
+    "note": "Choi 외, Pediatric Dermatology(2006)"
+   },
+   {
+    "type": "steps",
+    "title": "6주 실험 결과",
+    "items": [
+     [
+      "하루 1번",
+      "악화",
+      "붉은기·뾰루지 등 염증성 여드름 증가.",
+      "📉"
+     ],
+     [
+      "하루 2번",
+      "개선",
+      "블랙헤드 등 비염증성 여드름 감소.",
+      "📈"
+     ],
+     [
+      "하루 4번",
+      "",
+      "2번보다 뚜렷한 추가 이득 없음.",
+      "🤷"
+     ]
+    ],
+    "note": "Choi 외, Pediatric Dermatology(2006): 경증~중등도 여드름 남성, 순한 클렌저, 6주 무작위 배정"
+   },
+   {
+    "type": "steps",
+    "title": "정답 세안법",
+    "items": [
+     [
+      "아침·밤 2번",
+      "2회",
+      "땀 흘리거나 헬멧 쓴 뒤엔 바로 1번 더.",
+      "⏰"
+     ],
+     [
+      "미지근한 물",
+      "",
+      "적실 때도, 헹굴 때도 미지근하게.",
+      "🌡️"
+     ],
+     [
+      "손끝으로",
+      "",
+      "타월·스펀지 X. 문지르지 말기.",
+      "👆"
+     ],
+     [
+      "톡톡 말리기",
+      "",
+      "부드러운 수건으로 눌러서.",
+      "🧻"
+     ]
+    ],
+    "note": "American Academy of Dermatology 'Face washing 101'"
+   },
+   {
+    "type": "cta",
+    "headline": "정답은\n아침·밤 2번",
+    "sub": "댓글로 너는 하루 몇 번? 👇\n저장 🔖 하고 친구 태그",
+    "emoji": "🧼"
+   }
+  ]
+ },
+ {
+  "id": "03_adenosine_guide",
+  "caption": "레티놀은 따갑고 무서운데 주름은 신경 쓰인다면?\n식약처 주름개선 고시 성분, 아데노신부터 알아두자.\n\n✔️ 아데노신은 식약처 '기능성화장품 심사에 관한 규정'의 주름개선 고시 성분. 기준 함량 0.04%. 다만 0.04% 들었다고 다 기능성은 아니고, 심사·보고를 거쳐 용기에 '주름개선 기능성화장품' 표시가 있어야 한다\n✔️ 빛 민감성이 없어 낮에도 쓸 수 있고 자극이 거의 없어 민감 피부·레티놀 입문 전 단계로 많이 쓰인다. 레티놀은 밤에, 적응기가 필요\n✔️ 쓰는 법: 아침·저녁 크림 단계에. 눈가 주름 임상도 8주 동안 꾸준히 발랐다. 낮엔 선크림까지 같이\n\n※ 화장품은 주름 개선에 '도움'을 주는 수준이에요. 시술 같은 효과를 기대하진 마세요. 시술 여부는 전문의 상담 후 결정.\n\n저장해두고 화장품 살 때 용기 뒷면 확인 🔖\n피부 늙는 거 걱정하는 친구 태그 🫵\n\n(출처: 식품의약품안전처 「기능성화장품 심사에 관한 규정」 별표 4(주름개선 고시 성분 아데노신 0.04%) / Kang 외, 'Adenosine-loaded dissolving microneedle patches to improve skin wrinkles, dermal density, elasticity and hydration', International Journal of Cosmetic Science(2018) / GQ Korea '피부과 안 가고 꿀피부 만드는 강력한 성분 5'(2026))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#아데노신 #주름개선 #기능성화장품 #레티놀 #안티에이징 #눈가주름 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“레티놀 무서우면\n아데노신부터”",
+    "sub": "식약처 주름개선 고시 성분",
+    "big": "0.04%",
+    "emoji": "🧴",
+    "emoji2": "🧪",
+    "photo_prompt": "Close-up of a few plain unlabeled white and frosted glass skincare cream jars and a dropper bottle on a light grey stone bathroom shelf, soft morning light, minimal clean mood, absolutely no text, no labels, no logos."
+   },
+   {
+    "type": "steps",
+    "title": "아데노신 기본기",
+    "items": [
+     [
+      "주름개선 고시",
+      "0.04%",
+      "식약처 기능성 심사 기준 함량.",
+      "📜"
+     ],
+     [
+      "용기부터 확인",
+      "",
+      "'주름개선 기능성화장품' 문구가 있는지.",
+      "🔍"
+     ],
+     [
+      "함량만으론 X",
+      "",
+      "심사·보고를 거쳐야 기능성 표시 가능.",
+      "⚠️"
+     ]
+    ],
+    "note": "식품의약품안전처 「기능성화장품 심사에 관한 규정」 별표 4"
+   },
+   {
+    "type": "versus",
+    "title": "아데노신 VS 레티놀",
+    "a_title": "순함",
+    "a_lines": [
+     "아데노신",
+     "낮에도 OK",
+     "자극 거의 X"
+    ],
+    "a_res": "입문용",
+    "a_emoji": "🐢",
+    "b_title": "강함",
+    "b_lines": [
+     "레티놀",
+     "밤에만",
+     "적응기 필요"
+    ],
+    "b_res": "고수용",
+    "b_emoji": "🔥",
+    "note": "GQ Korea(2026) 성분 정리 참고"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "아침·저녁",
+      "2회",
+      "세안 후 크림 단계에 얇게.",
+      "⏰"
+     ],
+     [
+      "8주는 꾸준히",
+      "8주",
+      "눈가 주름 임상도 8주 발랐다.",
+      "📅"
+     ],
+     [
+      "낮엔 선크림",
+      "",
+      "주름 막는 기본은 자외선 차단.",
+      "☀️"
+     ],
+     [
+      "눈가는 살살",
+      "",
+      "문지르지 말고 톡톡 두드리기.",
+      "👀"
+     ]
+    ],
+    "note": "Kang 외, Int J Cosmet Sci(2018) · 시술 여부는 전문의 상담 후 결정"
+   },
+   {
+    "type": "cta",
+    "headline": "주름 걱정되면\n뒷면부터 확인",
+    "sub": "저장 🔖 하고 화장품 살 때 체크\n피부 늙는 거 걱정하는 친구 태그",
+    "emoji": "🧴"
+   }
+  ]
+ }
+]
