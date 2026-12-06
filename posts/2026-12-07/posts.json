@@ -1,0 +1,376 @@
+[
+ {
+  "id": "01_antiperspirant_night",
+  "caption": "면접 날, 데이트 날 셔츠 겨드랑이 땀자국 때문에 팔 못 드는 사람?\n땀억제제, 아침에 바르고 있었다면 타이밍부터 틀렸다.\n\n✔️ 데오드란트는 냄새만 잡고, 땀을 줄이는 건 알루미늄염이 든 '땀억제제(antiperspirant)'. 성분이 땀관 안에 마개(플러그)를 만들어 땀이 못 나오게 막는다\n✔️ 그래서 땀이 적은 밤, 완전히 마른 피부에 바르는 게 정석. 아침엔 땀에 희석돼 농도가 떨어진다. 국제다한증학회: 한 번만 바를 거면 무조건 자기 전\n✔️ 마개가 생기는 데 약 10일, 끊어도 약 14일 유지(피부과 전문의 Draelos). 2~3일 써보고 '효과 없네' 하고 버리지 말 것. 냄새는 아침에 데오드란트로\n\n※ 따갑거나 붉어지면 사용을 멈추고, 무향 제품을 고르세요. 땀이 일상에 지장을 줄 정도면 피부과 상담을 받아보세요.\n\n면접·소개팅 앞둔 친구 태그 🫵\n저장해두고 오늘 밤부터 바꿔봐 🔖\n\n(출처: American Academy of Dermatology 'Hyperhidrosis: Self-care' / International Hyperhidrosis Society 'Antiperspirants: Tips for best results' / Draelos, 'Why are antiperspirants best applied at bedtime?', Dermatology Times(2015) / DermNet 'Antiperspirant')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#땀억제제 #데오드란트 #겨드랑이땀 #땀자국 #다한증 #면접 #남자그루밍 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[면접·데이트 × 땀]",
+    "headline": "“땀억제제는\n밤에 발라라”",
+    "sub": "셔츠 겨드랑이 땀자국 끝내는 법",
+    "big": "NIGHT",
+    "emoji": "🌙",
+    "emoji2": "👔",
+    "photo_prompt": "A young Korean man in his twenties in a plain light blue dress shirt standing by an office window, arms relaxed, calm confident mood, soft daylight, minimal background, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "데오 VS 땀억제제",
+    "a_title": "데오",
+    "a_lines": [
+     "냄새만 잡음",
+     "땀은 그대로"
+    ],
+    "a_res": "냄새↓",
+    "a_emoji": "🌸",
+    "b_title": "억제",
+    "b_lines": [
+     "땀구멍 막음",
+     "알루미늄염"
+    ],
+    "b_res": "땀↓",
+    "b_emoji": "🛡️",
+    "note": "AAD · International Hyperhidrosis Society"
+   },
+   {
+    "type": "steps",
+    "title": "왜 하필 밤이야?",
+    "items": [
+     [
+      "밤엔 땀이 적다",
+      "",
+      "활동이 줄어 성분이 오래 머문다.",
+      "🌙"
+     ],
+     [
+      "아침엔 희석",
+      "",
+      "땀에 묽어져 효과가 떨어진다.",
+      "💦"
+     ],
+     [
+      "땀관에 마개",
+      "",
+      "성분이 땀관을 막는 플러그를 만든다.",
+      "🔒"
+     ],
+     [
+      "아침 샤워 OK",
+      "",
+      "밤에 발랐으면 아침엔 씻어도 된다.",
+      "🚿"
+     ]
+    ],
+    "note": "Draelos, Dermatology Times(2015) · DermNet 'Antiperspirant'"
+   },
+   {
+    "type": "stat",
+    "title": "효과는 10일 걸린다",
+    "emoji": "⏳",
+    "bars": [
+     [
+      "마개 생기기까지",
+      10,
+      "약 10일"
+     ],
+     [
+      "끊어도 유지",
+      14,
+      "약 14일"
+     ]
+    ],
+    "note": "Draelos(피부과 전문의), Dermatology Times(2015)"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 발라",
+    "items": [
+     [
+      "완전히 말리고",
+      "",
+      "젖은 피부엔 따가움. 드라이기 찬바람.",
+      "💨"
+     ],
+     [
+      "자기 전 얇게",
+      "1회",
+      "한 번만 바를 거면 무조건 밤.",
+      "🛏️"
+     ],
+     [
+      "10일은 꾸준히",
+      "10일",
+      "2~3일 써보고 포기 X.",
+      "📅"
+     ],
+     [
+      "냄새는 아침에",
+      "",
+      "아침엔 데오드란트로 마무리.",
+      "🌸"
+     ]
+    ],
+    "note": "International Hyperhidrosis Society · AAD"
+   },
+   {
+    "type": "cta",
+    "headline": "땀은 밤에 막고\n냄새는 아침에",
+    "sub": "저장 🔖 하고 면접 앞둔 친구 태그\n따갑거나 붉어지면 사용 중단",
+    "emoji": "👔"
+   }
+  ],
+  "narration": [
+   "[excited] 땀억제제, 밤에 발라야 된다!",
+   "셔츠 겨드랑이 땀자국, 이걸로 끝내.",
+   "[emphatic] 데오드란트랑 땀억제제, 달라!",
+   "데오드란트는 냄새만 잡고 땀은 그대로.",
+   "땀억제제는 알루미늄염이 땀구멍을 막아.",
+   "냄새 따로, 땀 따로!",
+   "[emphatic] 근데 왜 하필 밤이냐?",
+   "밤엔 땀이 적어서 성분이 오래 머물고",
+   "아침에 바르면 땀에 묽어져서 효과가 떨어져.",
+   "성분이 땀관 안에 마개를 만들거든.",
+   "밤에 발랐으면 아침 샤워해도 괜찮아.",
+   "[emphatic] 효과는 바로 안 와!",
+   "마개 생기는 데 약 십 일, 끊어도 십사 일 정도 가.",
+   "[excited] 이렇게 발라!",
+   "샤워하고 완전히 말린 다음에",
+   "자기 전에 얇게. 한 번만 바를 거면 무조건 밤.",
+   "이삼 일 써보고 포기하지 말고 십 일은 꾸준히.",
+   "냄새는 아침에 데오드란트로.",
+   "[excited] 땀은 밤에 막고, 냄새는 아침에!",
+   "[excited] 저장하고 면접 앞둔 친구 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_bangs_forehead_acne_balance",
+  "caption": "왁스 발라 앞머리 내린 파 vs 이마 시원하게 깐 파\n이마 여드름 생각하면 어느 쪽이 유리할까?\n\n✔️ 1970년 피부과 연구: 흑인 남성 735명을 조사했더니 머리에 기름진 포마드를 오래 쓴 사람의 약 70%가 이마·관자놀이에 좁쌀 같은 닫힌 면포(여드름)가 있었다. 이른바 '포마드 여드름'\n✔️ 미국피부과학회: 머리카락의 기름도 이마 여드름을 부를 수 있다 → 지성 두피면 더 자주 감고, 머리카락이 얼굴에 늘어지지 않게. 왁스·젤·스프레이·샴푸·린스에도 기름이 들어 있을 수 있다\n✔️ 쓰려면 '논코메도제닉·오일프리' 표시 확인. 베개·모자·헤어밴드도 세탁(잔여물이 옮겨감). 원인 제품을 끊어도 좋아지는 데 4~6주, 6주가 지나도 그대로면 피부과로\n\n※ 앞머리 자체가 나쁜 게 아니라 '기름진 제품 + 이마에 닿는 머리카락' 조합이 문제예요. 사람마다 다를 수 있어요.\n\n댓글로 너는 내림파? 깐머리파? 👇\n이마 뾰루지 달고 사는 친구 태그 🫵\n\n(출처: Plewig·Fulton·Kligman, 'Pomade Acne', Archives of Dermatology(1970) / American Academy of Dermatology 'Are your hair care products causing breakouts?' · 'Acne: Tips for managing')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#이마여드름 #포마드 #헤어왁스 #앞머리 #깐머리 #밸런스게임 #여드름 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“앞머리 내림\nVS 깐머리”",
+    "sub": "이마 여드름엔 누가 유리할까?",
+    "big": "HAIR",
+    "emoji": "💇‍♂️",
+    "emoji2": "🤔",
+    "photo_prompt": "A young Korean man in his twenties styling his short black hair with his fingers in front of a plain bathroom mirror, an unlabeled small jar of hair wax on the counter, soft morning light, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 어느 쪽?",
+    "a_title": "내림",
+    "a_lines": [
+     "왁스 바르고",
+     "이마 덮음"
+    ],
+    "a_res": "트러블↑",
+    "a_emoji": "💇‍♂️",
+    "b_title": "올림",
+    "b_lines": [
+     "이마 노출",
+     "깐머리 스타일"
+    ],
+    "b_res": "이마 유리",
+    "b_emoji": "😎",
+    "note": "AAD: 머리카락의 기름도 이마 여드름을 부를 수 있다"
+   },
+   {
+    "type": "steps",
+    "title": "포마드 여드름 연구",
+    "items": [
+     [
+      "735명 조사",
+      "1970",
+      "피부과 학술지에 실린 남성 조사.",
+      "🔬"
+     ],
+     [
+      "장기 사용자 70%",
+      "70%",
+      "이마·관자놀이에 여드름이 있었다.",
+      "📊"
+     ],
+     [
+      "좁쌀 여드름",
+      "",
+      "주로 오돌토돌한 닫힌 면포.",
+      "🔍"
+     ]
+    ],
+    "note": "Plewig·Fulton·Kligman, Archives of Dermatology(1970)"
+   },
+   {
+    "type": "steps",
+    "title": "앞머리 지키는 법",
+    "items": [
+     [
+      "라벨 확인",
+      "",
+      "'논코메도제닉·오일프리' 표시.",
+      "🏷️"
+     ],
+     [
+      "이마에 늘어뜨리기 X",
+      "",
+      "지성 두피면 더 자주 감기.",
+      "🚿"
+     ],
+     [
+      "베개·모자 세탁",
+      "",
+      "제품 잔여물이 옮겨 붙는다.",
+      "🧢"
+     ],
+     [
+      "4~6주 기다리기",
+      "6주",
+      "그래도 그대로면 피부과로.",
+      "📅"
+     ]
+    ],
+    "note": "American Academy of Dermatology"
+   },
+   {
+    "type": "cta",
+    "headline": "앞머리 내릴 거면\n라벨부터 봐",
+    "sub": "댓글로 너는 내림? 깐머리? 👇\n저장 🔖 하고 친구 태그",
+    "emoji": "🏷️"
+   }
+  ]
+ },
+ {
+  "id": "03_mole_removal_winter_guide",
+  "caption": "점 빼기, 왜 다들 겨울에 할까?\n빼기 전에 '이 점, 그냥 빼도 되는 점인지'부터 확인하자.\n\n✔️ 겨울은 연중 자외선이 가장 약한 시기라 레이저 후 회복 기간에 자외선 노출이 줄어 색소침착 위험을 낮추는 데 유리하다는 게 피부과 전문의 설명\n✔️ 빼기 전 ABCDE 체크: 비대칭, 경계가 울퉁불퉁, 색이 여러 개, 지름 6mm 이상, 크기·색·모양이 변함 → 하나라도 해당되면 레이저보다 진료·조직검사가 먼저. 국내 피부암 환자는 연 8천 명을 넘는다\n✔️ 집에서 셀프 제거 금지: 흑색종이면 암세포가 남아 퍼질 수 있고, 감염·흉터·불완전 제거 위험. 시술 후엔 상처 보호 → 아문 뒤 선크림을 두 달 이상 꼼꼼히\n\n※ 시술 여부와 방법은 전문의 상담 후 결정하세요. 시술 후 관리는 시술 방식마다 달라 시술받은 곳의 안내를 우선하세요.\n\n점 빼려고 벼르던 친구 태그 🫵\n저장해두고 예약 전에 체크 🔖\n\n(출처: 하이닥 '흑자 제거 고민, 레이저 시술 가장 좋은 시기는 언제?'(2026.1) / 머니투데이 '이게 점이야 암이야?…흑색종 구분하는 ABCDE'(2026.7) / Skin Cancer Foundation 'DIY Don'ts: Why At-Home Mole Removal Is a Bad Idea' / 코메디닷컴 피부과 시술 후 관리(경희대병원 피부과))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#점빼기 #점제거 #피부과시술 #겨울시술 #흑색종 #색소침착 #선크림 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[시술 정리]",
+    "headline": "“점 빼기는\n겨울이 적기?”",
+    "sub": "빼기 전에 이건 꼭 체크",
+    "big": "MOLE",
+    "emoji": "🔍",
+    "emoji2": "❄️",
+    "photo_prompt": "A young Korean man in his twenties looking closely at his cheek in a plain bathroom mirror on a winter morning, snowy window in the background, calm curious expression, soft cool light, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "왜 겨울이야?",
+    "items": [
+     [
+      "자외선 최저",
+      "",
+      "연중 자외선이 가장 약한 시기.",
+      "❄️"
+     ],
+     [
+      "색소침착 위험↓",
+      "",
+      "회복 중 자외선 노출이 줄어든다.",
+      "🟤"
+     ],
+     [
+      "관리하기 쉬움",
+      "",
+      "실내 생활이 많아 차단·보습 유지 쉬움.",
+      "🏠"
+     ]
+    ],
+    "note": "하이닥(2026.1) 피부과 전문의 설명"
+   },
+   {
+    "type": "steps",
+    "title": "빼기 전 ABCDE",
+    "items": [
+     [
+      "비대칭·울퉁 경계",
+      "A·B",
+      "모양이 짝짝이, 테두리가 불규칙.",
+      "🔍"
+     ],
+     [
+      "색이 여러 개",
+      "C",
+      "한 점에 여러 색이 섞임.",
+      "🎨"
+     ],
+     [
+      "지름 6mm 이상",
+      "D",
+      "연필 지우개보다 크면 주의.",
+      "📏"
+     ],
+     [
+      "점점 변한다",
+      "E",
+      "크기·색·모양 변화, 피·가려움.",
+      "🔄"
+     ]
+    ],
+    "note": "머니투데이(2026.7) · 해당되면 진료부터"
+   },
+   {
+    "type": "steps",
+    "title": "셀프 점빼기 X",
+    "items": [
+     [
+      "암세포가 남는다",
+      "",
+      "흑색종이면 남은 세포가 퍼질 수 있다.",
+      "⚠️"
+     ],
+     [
+      "감염·흉터",
+      "",
+      "소독·관리 부족으로 패인 흉터.",
+      "🩹"
+     ],
+     [
+      "덜 빠진다",
+      "",
+      "뿌리가 남아 결과도, 재치료도 꼬인다.",
+      "🚫"
+     ]
+    ],
+    "note": "Skin Cancer Foundation 'DIY Don'ts'"
+   },
+   {
+    "type": "steps",
+    "title": "빼고 나서",
+    "items": [
+     [
+      "상처 보호",
+      "1~3일",
+      "피부색 습윤 테이프로 덮기.",
+      "🩹"
+     ],
+     [
+      "연고 단계",
+      "4~6일",
+      "아물 때까지 연고로 관리.",
+      "🧴"
+     ],
+     [
+      "아문 뒤 선크림",
+      "1주",
+      "덜 아문 상처엔 바르지 않기.",
+      "☀️"
+     ],
+     [
+      "2달은 꼼꼼히",
+      "2개월",
+      "매일 두껍게, 색소침착 예방.",
+      "📅"
+     ]
+    ],
+    "note": "코메디닷컴(경희대병원 피부과) · 시술받은 곳 안내 우선"
+   },
+   {
+    "type": "cta",
+    "headline": "빼기 전엔 체크\n뺀 후엔 선크림",
+    "sub": "저장 🔖 하고 점 빼려던 친구 태그\n시술 여부는 전문의 상담 후 결정",
+    "emoji": "☀️"
+   }
+  ]
+ }
+]
