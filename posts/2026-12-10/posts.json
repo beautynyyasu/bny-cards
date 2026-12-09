@@ -1,0 +1,118 @@
+[
+ {
+  "id": "01_runner_nipple_chafing",
+  "caption": "러닝크루 형들, 10km 뛰고 셔츠 가슴에 빨간 줄 생긴 적 있지?\n그거 땀 아니고 피다. 러너스 니플(유두 쓸림)이야.\n\n✔️ 브라질 도로 러너 76명 피부 검사(2014): 물집 50%, 쓸림 42.1%, 굳은살 34.2%. 주 65km 넘게 뛰는 러너는 유두 쓸림이 유의하게 더 많았고, 클리블랜드 클리닉은 주 65km 이상 러너의 약 36%가 유두 쓸림을 겪었다고 소개\n✔️ 뛰기 전: 유두·허벅지 안쪽·겨드랑이에 페트롤라툼(바셀린류) 연고를 얇게. 면 티는 땀을 머금어 쓸림↑ → 흡습 기능성 소재, 몸에 맞는 핏. 유두엔 피부용 밴드(청테이프 X), 허벅지는 안쪽 솔기 없는 쫀쫀한 쇼츠\n✔️ 물집: 나일론·흡습 양말(안 되면 2겹), 맞는 신발, 빨개지거나 아프면 바로 멈추기. 쓸렸으면 따뜻한 물수건 5분 → 두드려 말리고 연고, 하루 2~3번. 물집은 터뜨리지 말고 덮어두면 보통 1~2주\n\n※ 고름·붓기·통증이 심해지면 진료를 받으세요.\n\n같이 뛰는 러닝크루 멤버 태그 🫵\n저장해두고 다음 러닝 전에 연고부터 🔖\n\n(출처: Purim & Leite, 'Sports-related dermatoses among road runners in Southern Brazil', An Bras Dermatol(2014) / Cleveland Clinic 'What's Jogger's Nipple and How Can You Avoid It?' / 미국피부과학회(AAD) 물집 예방·치료 팁(News-Medical 2016) / Consumer Reports, 스포츠 피부과 전문의 Brian Adams 조언)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#러닝 #러닝크루 #마라톤 #러너스니플 #쓸림 #물집 #운동후관리 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {"type": "cover", "tag": "[러닝 × 피부]", "headline": "“달리다 셔츠에\n피 묻는 이유”", "sub": "러너스 니플·쓸림 막는 법", "big": "RUN", "emoji": "🏃", "emoji2": "🩹",
+    "photo_prompt": "A quiet Korean riverside running path at dawn in winter, a pair of plain unbranded running shoes and a folded grey technical running shirt on a bench, cold blue light and city bridge in the distance, no people, no text, no logos anywhere."},
+   {"type": "stat", "title": "러너 76명 피부 검사했더니", "emoji": "🏃",
+    "bars": [["물집", 50, "50%"], ["쓸림", 42.1, "42.1%"], ["굳은살", 34.2, "34.2%"]],
+    "note": "Purim & Leite, An Bras Dermatol(2014)"},
+   {"type": "steps", "title": "뛰기 전에",
+    "items": [
+     ["마찰 부위 연고", "", "유두·허벅지·겨드랑이에 얇게.", "🧴"],
+     ["면 티 X", "", "땀 머금어 쓸림↑ 기능성 소재로.", "👕"],
+     ["유두 밴드", "", "피부용 밴드로. 청테이프 X.", "🩹"],
+     ["쫀쫀한 쇼츠", "", "허벅지 안쪽 솔기 없는 걸로.", "🩳"]],
+    "note": "Cleveland Clinic · Consumer Reports(Brian Adams, MD)"},
+   {"type": "steps", "title": "물집 막기",
+    "items": [
+     ["흡습 양말", "2겹", "나일론·기능성, 안 되면 두 겹.", "🧦"],
+     ["신발 사이즈", "", "너무 꽉 끼거나 헐렁하면 X.", "👟"],
+     ["빨개지면 멈춤", "", "아프거나 붉어지면 바로 중단.", "🛑"]],
+    "note": "미국피부과학회(AAD) 물집 예방 팁"},
+   {"type": "steps", "title": "이미 쓸렸으면",
+    "items": [
+     ["물수건 찜질", "5분", "두드려 말리고 연고, 하루 2~3번.", "🧽"],
+     ["물집 그대로", "1~2주", "터뜨리지 말고 밴드로 덮기.", "🩹"],
+     ["고름·붓기", "", "심해지면 바로 진료.", "🏥"]],
+    "note": "Consumer Reports · 미국피부과학회(AAD)"},
+   {"type": "cta", "headline": "뛰기 전에\n연고 한 겹", "sub": "저장 🔖 하고 러닝크루 태그\n고름·붓기 보이면 진료", "emoji": "🏃"}
+  ],
+  "narration": [
+   "[excited] 달리다 셔츠에 피 묻는 이유!",
+   "러너스 니플, 쓸림 막는 법 알려줄게.",
+   "[emphatic] 러너 칠십육 명 피부를 검사했더니",
+   "물집 오십 퍼센트, 쓸림 사십이 퍼센트, 굳은살 삼십사 퍼센트!",
+   "[excited] 뛰기 전에 이것부터!",
+   "유두, 허벅지, 겨드랑이에 연고 얇게.",
+   "면 티는 땀 먹어서 더 쓸려. 기능성으로.",
+   "유두엔 피부용 밴드. 청테이프는 절대 안 돼.",
+   "허벅지는 솔기 없는 쫀쫀한 쇼츠로.",
+   "[emphatic] 물집 막으려면",
+   "흡습 양말, 안 되면 두 겹.",
+   "신발은 너무 꽉 끼지도 헐렁하지도 않게.",
+   "빨개지거나 아프면 바로 멈춰.",
+   "[emphatic] 이미 쓸렸으면",
+   "따뜻한 물수건 오 분, 말리고 연고.",
+   "물집은 터뜨리지 말고 덮어 둬.",
+   "고름이나 붓기 있으면 바로 병원.",
+   "[excited] 뛰기 전에, 연고 한 겹!",
+   "[excited] 저장하고 러닝크루 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_mineral_vs_chemical_sunscreen",
+  "caption": "선크림 무기자차파 vs 유기자차파\n겨울에도 바르는 형들, 너는 어느 쪽이야?\n\n✔️ 무기자차(무자차) = 징크옥사이드·티타늄디옥사이드가 피부 위에서 자외선을 튕겨냄. 자극이 적어 민감 피부·얼굴에 유리, 대신 백탁이 있고 두껍고 고르게 발라야 빈틈이 안 생긴다. 미국 FDA가 '안전·효과 인정(GRASE)'으로 분류한 선크림 성분은 이 두 가지뿐\n✔️ 유기자차(유자차) = 자외선을 흡수해 열로 바꾸는 방식. 백탁 없이 가볍게 발려 매일 쓰기 편함. 나가기 20분 전에 바를 것. 열 반응 때문에 예민한 피부는 따가울 수 있음. FDA는 흡수 영향에 대해 '데이터가 더 필요하다'는 입장(해롭다는 증거가 나온 건 아님)\n✔️ 결론: 제일 좋은 선크림은 매일 바르게 되는 선크림. 예민하면 얼굴은 무자차, 몸은 유자차로 섞어 써도 OK. 흐린 날·겨울에도 노출 부위엔 바르기\n\n※ 바른 뒤 따갑거나 붉어지면 사용을 멈추고, 증상이 계속되면 피부과 진료를 받으세요.\n\n댓글로 너는 무자차? 유자차? 👇\n아직도 선크림 안 바르는 친구 태그 🫵\n\n(출처: Houston Methodist 'Mineral vs. Chemical Sunscreen: Does It Matter Which You Use?'(2022) / Yale Medicine 'Which Sunscreen Is Best?'(2019))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#선크림 #무기자차 #유기자차 #자외선차단 #겨울선크림 #밸런스게임 #민감피부 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {"type": "cover", "tag": "[밸런스 게임]", "headline": "“무기자차 VS\n유기자차”", "sub": "내 피부엔 뭐가 맞을까?", "big": "SPF", "emoji": "🧴", "emoji2": "☀️",
+    "photo_prompt": "Two plain unlabeled sunscreen tubes, one white and one light blue, lying on a bathroom shelf next to a small mirror, crisp winter morning sunlight through a window casting sharp shadows, no people, no text, no logos anywhere."},
+   {"type": "versus", "title": "너는 어느 쪽?",
+    "a_title": "무기", "a_lines": ["빛 튕겨냄", "자극 적음"], "a_res": "백탁 주의", "a_emoji": "🪞",
+    "b_title": "유기", "b_lines": ["빛 흡수", "발림 가벼움"], "b_res": "20분 전 발라", "b_emoji": "🧪",
+    "note": "Houston Methodist(2022) · Yale Medicine(2019)"},
+   {"type": "steps", "title": "무기자차 정체",
+    "items": [
+     ["징크·티타늄", "", "성분표에 이 두 개면 무자차.", "🔍"],
+     ["위에서 튕겨냄", "", "피부 위에서 자외선 반사.", "🪞"],
+     ["민감 피부 유리", "", "자극이 적어 얼굴에 추천.", "🌿"],
+     ["두껍게 고르게", "", "빈틈 생기면 거기만 탄다.", "🧴"]],
+    "note": "Houston Methodist(2022)"},
+   {"type": "steps", "title": "유기자차 정체",
+    "items": [
+     ["흡수해서 열로", "", "자외선을 흡수해 바꾼다.", "🔥"],
+     ["백탁 없음", "", "가볍게 발려 매일 쓰기 편함.", "💧"],
+     ["나가기 전", "20분", "20분 전에 발라둘 것.", "⏱️"],
+     ["따가우면 교체", "", "열 반응에 예민 피부는 자극.", "⚠️"]],
+    "note": "Houston Methodist(2022) · Yale Medicine(2019)"},
+   {"type": "steps", "title": "그래서 결론은",
+    "items": [
+     ["매일 바를 놈", "", "제일 좋은 건 매일 쓰는 선크림.", "🏅"],
+     ["섞어 써도 OK", "", "얼굴은 무자차, 몸은 유자차.", "🔄"],
+     ["겨울·흐린 날도", "", "노출 부위엔 그대로 바르기.", "❄️"]],
+    "note": "Houston Methodist(2022)"},
+   {"type": "cta", "headline": "정답은\n매일 바르는 쪽", "sub": "댓글로 너는 무자차? 유자차? 👇\n저장 🔖 하고 친구 태그", "emoji": "☀️"}
+  ]
+ },
+ {
+  "id": "03_centella_cica_guide",
+  "caption": "면도 후 붉고, 난방에 당기고, 찬바람에 화끈?\n요즘 크림마다 써 있는 '시카' 정체 정리해줄게.\n\n✔️ 시카 = 병풀(센텔라 아시아티카, 호랑이풀). 핵심 성분은 마데카소사이드·아시아티코사이드·아시아틱애씨드·마데카식애씨드 4가지. 피부가 수분을 붙잡게 돕고 붉은기·염증을 가라앉히는 쪽으로 쓰인다(클리블랜드 클리닉)\n✔️ 연구에선: 건강한 성인 25명이 병풀추출물 5% 크림을 하루 2번 4주 바르자 수분 25%↑, 수분 손실 18%↓(2.5% 크림 10%↓, 기본 크림 5%↓). 화상·상처 회복을 도운 임상도 있지만 화장품 근거는 아직 소규모\n✔️ 쓰는 법: 씻어내는 것보다 크림·세럼처럼 바르고 두는 제형. 성분표에서 병풀추출물·센텔라·마데카소사이드 확인. 레티놀 같은 센 성분 쓸 때 같이 쓰면 좋다. 처음엔 팔 안쪽에 발라 24시간 지켜보기\n\n※ 사람마다 효과는 다를 수 있어요. 드물게 따가움·접촉피부염이 생기니 이상하면 바로 중단하세요.\n\n면도 후 늘 벌건 친구 태그 🫵\n저장해두고 크림 살 때 성분표 확인 🔖\n\n(출처: Cleveland Clinic 'Centella Asiatica: The Most Popular Skin Care Ingredient You've Never Heard Of'(2023) / Ratz-Łyko 외, Indian J Pharm Sci(2016) / Park, Evid Based Complement Alternat Med(2021) 리뷰)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#시카 #병풀 #센텔라 #마데카소사이드 #진정크림 #성분정리 #민감피부 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {"type": "cover", "tag": "[성분 정리]", "headline": "“호랑이풀 시카,\n진짜 효과 있어?”", "sub": "병풀 성분 쉽게 정리", "big": "CICA", "emoji": "🌿", "emoji2": "🐯",
+    "photo_prompt": "Fresh green centella leaves scattered beside an unlabeled white cream jar on a stone bathroom counter, soft diffused winter daylight, calm minimal mood, no people, no text, no logos anywhere."},
+   {"type": "steps", "title": "시카가 뭔데?",
+    "items": [
+     ["병풀 = 시카", "", "센텔라·호랑이풀 다 같은 풀.", "🌿"],
+     ["핵심 성분", "4종", "마데카소사이드 등 4가지.", "🧪"],
+     ["하는 일", "", "수분 붙잡고 붉은기 진정.", "💧"]],
+    "note": "Cleveland Clinic(2023)"},
+   {"type": "stat", "title": "4주 뒤 수분 손실 감소", "emoji": "💧",
+    "bars": [["병풀 5% 크림", 18, "-18%"], ["병풀 2.5% 크림", 10, "-10%"], ["기본 크림", 5, "-5%", true]],
+    "note": "Ratz-Łyko 외, Indian J Pharm Sci(2016) · 25명, 하루 2번"},
+   {"type": "steps", "title": "이럴 때 써",
+    "items": [
+     ["예민·건조할 때", "", "붉고 당길 때 보습 단계에.", "🌿"],
+     ["겨울 온도차", "", "난방·찬바람에 화끈할 때.", "❄️"],
+     ["센 성분이랑", "", "레티놀 등 쓸 때 자극 완화.", "🧴"]],
+    "note": "Cleveland Clinic(2023)"},
+   {"type": "steps", "title": "고를 때·쓸 때",
+    "items": [
+     ["바르고 두는 제형", "", "크림·세럼이 씻는 것보다 유리.", "🧴"],
+     ["이름 확인", "", "병풀추출물·센텔라·마데카소사이드.", "🔍"],
+     ["팔 안쪽 테스트", "24시간", "얼굴 전에 먼저 발라보기.", "⏱️"],
+     ["따가우면 중단", "", "드물게 접촉피부염 생길 수.", "⚠️"]],
+    "note": "Cleveland Clinic(2023)"},
+   {"type": "cta", "headline": "예민할 땐\n시카 한 겹", "sub": "저장 🔖 하고 크림 성분표 확인\n따갑거나 붉어지면 사용 중단", "emoji": "🌿"}
+  ]
+ }
+]
