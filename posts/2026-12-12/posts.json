@@ -1,0 +1,112 @@
+[
+ {
+  "id": "01_gym_hand_callus",
+  "caption": "헬스 형들, 데드·턱걸이 하다가 손바닥 굳은살 '쫙' 찢어진 적 있지?\n굳은살은 훈장이 아니라 관리 대상이다. 두껍게 방치하면 바에 걸려서 찢어진다.\n\n✔️ 왜 찢어질까: 너무 두꺼워진 굳은살이 바에 걸려 뜯기고, 건조한 손일수록 더 잘 찢어진다. 손에 남은 초크 뭉침도 마찰을 키움(크로스핏 공식 가이드)\n✔️ 다듬는 법(미국피부과학회): 따뜻한 물에 5~10분 담가 불리기 → 젖은 부석(풋파일)으로 원 그리듯·옆으로 살살 → 너무 많이 깎아내지 말기(피·감염 위험) → 매일 요소·살리실산·젖산암모늄 들어간 크림으로 보습. 운동 볼륨 큰 날은 그립·테이프로 보호\n✔️ 이미 찢어졌으면: 초크·땀·먼지를 순한 비누와 미지근한 물로 씻고 → 너덜한 죽은 살만 깨끗한 가위로 정리 → 바셀린 바르고 밴드로 덮기(밴드는 매일 교체) → 새살이 단단해지고 안 아플 때 바 운동 복귀\n\n※ 붓기·고름·열감이 생기거나 잘 낫지 않으면 진료를 받으세요. 당뇨가 있다면 굳은살을 직접 깎지 마세요.\n\n같이 운동하는 헬스 메이트 태그 🫵\n저장해두고 손바닥 쓰라릴 때 꺼내 보기 🔖\n\n(출처: 미국피부과학회(AAD) 'How to treat corns and calluses' · 'How to treat minor cuts' / CrossFit 'Stop Ripping Your Hands: Prevention and Treatment for CrossFit Athletes'(2026))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#헬스 #헬스타그램 #굳은살 #손굳은살 #데드리프트 #턱걸이 #크로스핏 #손관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {"type": "cover", "tag": "[헬스 × 손 관리]", "headline": "“헬스장 굳은살,\n방치하면 찢어진다”", "sub": "손바닥 굳은살 관리법", "big": "GRIP", "emoji": "🏋️", "emoji2": "✋",
+    "photo_prompt": "Close-up of a plain unbranded steel barbell with knurled grip resting on a rack in a dim, moody gym at night, a little white chalk dust on the bar, a rolled towel nearby, no people, no text, no logos anywhere."},
+   {"type": "steps", "title": "왜 찢어질까",
+    "items": [
+     ["두꺼운 굳은살", "", "바에 걸려 한 번에 뜯김.", "🏋️"],
+     ["건조한 손", "", "마른 피부일수록 잘 찢어짐.", "🏜️"],
+     ["초크 뭉침", "", "남은 초크가 마찰을 키움.", "🤲"]],
+    "note": "CrossFit 'Stop Ripping Your Hands'(2026)"},
+   {"type": "steps", "title": "굳은살 이렇게 다듬어",
+    "items": [
+     ["물에 불리기", "5~10분", "따뜻한 물에 담가 부드럽게.", "🛁"],
+     ["부석으로 살살", "", "원 그리듯, 옆으로 문지르기.", "🪨"],
+     ["많이 깎기 X", "", "피 나고 감염될 수 있음.", "⚠️"],
+     ["매일 보습", "", "요소·살리실산 크림 바르기.", "🧴"]],
+    "note": "미국피부과학회(AAD) 'How to treat corns and calluses'"},
+   {"type": "steps", "title": "이미 찢어졌으면",
+    "items": [
+     ["깨끗이 씻기", "", "초크·땀·먼지 순한 비누로.", "🚿"],
+     ["너덜한 살 정리", "", "죽은 살만 깨끗한 가위로.", "✂️"],
+     ["바셀린 + 밴드", "", "촉촉하게 덮고 매일 교체.", "🩹"],
+     ["복귀는 천천히", "", "새살 단단, 안 아플 때 바 운동.", "💪"]],
+    "note": "AAD 'How to treat minor cuts' · CrossFit(2026)"},
+   {"type": "cta", "headline": "굳은살은\n깎지 말고 다듬어", "sub": "저장 🔖 하고 헬스 메이트 태그\n붓기·고름 보이면 진료", "emoji": "🏋️"}
+  ],
+  "narration": [
+   "[excited] 헬스장 굳은살, 방치하면 찢어진다!",
+   "손바닥 굳은살 관리법 알려줄게.",
+   "[emphatic] 왜 찢어질까?",
+   "두꺼운 굳은살이 바에 걸려서 한 번에 뜯겨.",
+   "손이 건조할수록 더 잘 찢어져.",
+   "손에 남은 초크 뭉침도 마찰을 키워.",
+   "[emphatic] 굳은살 이렇게 다듬어!",
+   "따뜻한 물에 오 분에서 십 분 불리고",
+   "부석으로 원 그리듯 살살 문질러.",
+   "너무 많이 깎으면 피 나고 감염돼.",
+   "매일 요소 크림으로 보습해.",
+   "[emphatic] 이미 찢어졌으면",
+   "순한 비누로 깨끗이 씻고",
+   "너덜한 죽은 살만 가위로 정리해.",
+   "바셀린 바르고 밴드는 매일 갈아.",
+   "새살 단단해지면 그때 바 잡아.",
+   "[excited] 굳은살은 깎지 말고 다듬어!",
+   "[excited] 저장하고 헬스 메이트 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_sauna_vs_shower_balance",
+  "caption": "추운 날 사우나 가서 땀 쫙 빼는 파 vs 집에서 샤워만 하는 파\n너는 어느 쪽이야? 피부 입장에선 의외의 연구가 있다.\n\n✔️ 연구(2008, Dermatology): 20~49세 41명 비교. 정기적으로 사우나 하는 사람은 80℃ 핀란드식 사우나 15분씩 2번 뒤 각질층 수분이 더 높았고, 수분 손실·피부 pH가 더 빨리 회복됐다. 이마 피지량도 줄었음. 다만 소규모 연구라 '사우나 = 피부 개선'으로 단정하긴 이르다\n✔️ 이런 사람은 조심: 미국 주사협회 설문(431명)에서 얼굴 붉어지는 주사 환자의 54%가 뜨거운 목욕, 56%가 과한 실내 난방에 증상이 심해졌다고 답함. 사우나·증기탕도 악화 요인으로 꼽힘\n✔️ 사우나 갈 거면: 한 번에 오래 버티지 말고 끊어서(연구도 15분씩), 나오면 물기 남아 있을 때 바로 보습, 수건은 박박 말고 톡톡. 샤워파는 미지근한 물로 5~10분 컷(미국피부과학회)\n\n※ 심혈관 질환이 있거나 음주 후라면 사우나는 피하세요. 홍조·따가움이 심해지면 열 노출을 줄이고 진료를 받으세요.\n\n댓글로 너는 사우나파? 샤워파? 👇\n주말마다 사우나 가는 친구 태그 🫵\n\n(출처: Kowatzki 외, 'Effect of Regular Sauna on Epidermal Barrier Function and Stratum Corneum Water-Holding Capacity in vivo in Humans', Dermatology 217(2)(2008) / National Rosacea Society 열 노출 설문(2010) / 미국피부과학회(AAD) 'Dermatologists' top tips for relieving dry skin')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#사우나 #찜질방 #샤워루틴 #겨울피부 #건조피부 #안면홍조 #밸런스게임 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {"type": "cover", "tag": "[밸런스 게임]", "headline": "“사우나 간다\nVS 샤워만 한다”", "sub": "겨울 피부엔 뭐가 나을까", "big": "SAUNA", "emoji": "🧖", "emoji2": "🔥",
+    "photo_prompt": "Interior of an empty traditional wooden Finnish sauna with warm amber light, a wooden bucket and ladle on the bench, soft steam rising, a folded white towel, no people, no text, no logos anywhere."},
+   {"type": "versus", "title": "너는 어느 쪽?",
+    "a_title": "찜질", "a_lines": ["땀 쫙 빼고", "개운하게"], "a_res": "나오면 보습", "a_emoji": "🧖",
+    "b_title": "샤워", "b_lines": ["5~10분 컷", "미지근하게"], "b_res": "건조함 덜게", "b_emoji": "🚿",
+    "note": "Kowatzki 외, Dermatology(2008) · AAD"},
+   {"type": "steps", "title": "연구에선 이랬다",
+    "items": [
+     ["41명 비교", "", "정기 사우나파 vs 안 하는 사람.", "📅"],
+     ["수분 ↑", "", "각질층 수분이 더 높았음.", "💧"],
+     ["회복 빨라", "", "수분 손실·pH가 빨리 돌아옴.", "🌡️"],
+     ["이마 기름 ↓", "", "이마 피지량이 줄었음.", "🫧"]],
+    "note": "Kowatzki 외, Dermatology(2008) · 80℃ 15분×2회 · 소규모 연구"},
+   {"type": "stat", "title": "얼굴 홍조 악화 요인", "emoji": "🔥",
+    "bars": [["더운 날씨", 80, "80%"], ["실내 난방", 56, "56%"], ["뜨거운 목욕", 54, "54%"]],
+    "note": "National Rosacea Society(2010) · 주사 환자 431명 · 사우나·증기탕도 악화 요인"},
+   {"type": "steps", "title": "사우나 갈 거면",
+    "items": [
+     ["끊어서 하기", "15분", "연구도 한 번에 15분씩.", "⏱️"],
+     ["바로 보습", "", "물기 남았을 때 크림 바르기.", "🧴"],
+     ["수건은 톡톡", "", "박박 문지르지 말기.", "🤲"],
+     ["얼굴 잘 빨개지면", "", "열 노출 줄이기.", "🔥"]],
+    "note": "AAD · National Rosacea Society · Kowatzki 외(2008)"},
+   {"type": "cta", "headline": "사우나 후엔\n바로 보습", "sub": "댓글로 너는 사우나파? 샤워파? 👇\n저장 🔖 하고 친구 태그", "emoji": "🧖"}
+  ]
+ },
+ {
+  "id": "03_aha_glycolic_guide",
+  "caption": "각질 녹여준다는 AHA 토너·세럼, 바르고 낮에 그냥 나가지?\n그러면 햇빛에 더 잘 탄다. 미국 FDA가 직접 경고한 내용이다.\n\n✔️ AHA = 오래된 각질을 떼어내는 산. 대표가 글리콜산(사탕수수 유래, AHA 중 분자가 가장 작아 잘 스며듦)과 젖산. 성분표에서 이 둘을 찾으면 된다\n✔️ FDA 자료: AHA를 4주 쓴 사람은 햇빛에 붉어지는 민감도가 18% 올라갔고, 자외선에 의한 피부 세포 손상은 평균 약 2배였다(개인차 큼). 대신 끊고 1주 지나면 차이가 사라짐. 일반 화장품은 농도 10% 이하, pH 3.5 이상이 안전 기준(CIR 전문가 패널)\n✔️ 쓰는 법: 주 1~2번 밤에 시작해서 괜찮으면 매일 밤까지 늘리기. 처음엔 레티놀·비타민C·BHA 같은 다른 각질 성분과 겹치지 말기. 낮엔 SPF30 이상 선크림, 2시간마다 덧바르기. 쓰다 끊어도 1주는 자외선 차단 계속\n\n※ 사람마다 효과는 다를 수 있어요. 민감·건성 피부, 홍조·습진이 있다면 신중히 쓰고, 따갑거나 붉어지면 바로 중단하세요.\n\n각질 토너 매일 닦는 친구 태그 🫵\n저장해두고 성분표 확인할 때 꺼내 보기 🔖\n\n(출처: 미국 FDA 'Alpha Hydroxy Acids' / Kaidbey 외, 'Topical glycolic acid enhances photodamage by ultraviolet light', Photodermatol Photoimmunol Photomed(2003) / Cleveland Clinic 'Glycolic Acid'(2025), Angela Wei MD)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#AHA #글리콜산 #각질제거 #각질토너 #성분정리 #선크림 #피부결 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {"type": "cover", "tag": "[성분 정리]", "headline": "“AHA 바르면\n햇빛에 더 탄다”", "sub": "글리콜산 제대로 쓰는 법", "big": "AHA", "emoji": "🧪", "emoji2": "☀️",
+    "photo_prompt": "A small unlabeled frosted glass bottle of clear liquid and a few cotton pads on a white bathroom counter, bright winter sunlight streaming through a window casting sharp shadows, minimal clean mood, no people, no text, no logos anywhere."},
+   {"type": "steps", "title": "AHA가 뭔데?",
+    "items": [
+     ["각질 떼는 산", "", "오래된 각질을 떼어내는 성분.", "🧪"],
+     ["글리콜산", "", "사탕수수 유래, 분자가 제일 작음.", "🍬"],
+     ["젖산", "", "글리콜산과 함께 가장 흔한 AHA.", "🥛"]],
+    "note": "미국 FDA · Cleveland Clinic(2025)"},
+   {"type": "stat", "title": "4주 쓰면 햇빛 민감도↑", "emoji": "☀️",
+    "bars": [["AHA 4주 사용", 118, "+18%"], ["사용 전", 100, "기준", true]],
+    "note": "미국 FDA 'Alpha Hydroxy Acids' · 끊고 1주 뒤엔 차이 사라짐"},
+   {"type": "steps", "title": "고를 때 기준",
+    "items": [
+     ["농도", "10%↓", "일반 화장품은 10% 이하.", "🔍"],
+     ["산도", "pH 3.5↑", "최종 제품 pH 3.5 이상.", "🧪"],
+     ["경고 문구", "", "라벨 주의사항 꼭 읽기.", "⚠️"]],
+    "note": "미국 FDA · CIR 전문가 패널"},
+   {"type": "steps", "title": "쓰는 법",
+    "items": [
+     ["주 1~2번부터", "", "괜찮으면 매일 밤까지 늘리기.", "📅"],
+     ["밤에만", "", "처음엔 레티놀·비타민C와 따로.", "🌙"],
+     ["낮엔 선크림", "SPF30↑", "2시간마다 덧바르기.", "☀️"],
+     ["끊어도 1주", "", "1주는 자외선 차단 계속.", "🚫"]],
+    "note": "Cleveland Clinic(2025, Angela Wei MD) · 미국 FDA"},
+   {"type": "cta", "headline": "AHA 쓰면\n선크림은 필수", "sub": "저장 🔖 하고 성분표 확인\n따갑거나 붉어지면 사용 중단", "emoji": "☀️"}
+  ]
+ }
+]
