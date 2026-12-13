@@ -1,0 +1,356 @@
+[
+ {
+  "id": "01_gamer_butt_folliculitis",
+  "caption": "게임·업무로 하루 종일 의자에 앉아 있는 형들, 엉덩이에 오돌토돌 올라온 거 있지?\n그거 대부분 여드름이 아니다. 클리블랜드 클리닉 피부과 설명으로는 주로 '모낭염'이다.\n\n✔️ 정체: 털구멍에 균(주로 황색포도알균)이 들어간 모낭염, 각질이 털구멍을 막는 모공각화증(건조한 겨울에 더 도드라짐), 더 깊어진 종기. 진짜 여드름은 오히려 드문 편\n✔️ 만드는 습관: 오래 앉아서 눌리고 쓸리는 마찰, 땀 젖은 운동복 그대로 앉아 있기, 꽉 끼는 합성섬유 바지, 면도·왁싱. 마찰은 피부가 덥고 축축할 때 가장 잘 생긴다(AAD)\n✔️ 잡는 법: 운동 끝나면 바로 갈아입고 샤워 → 순한 비누로도 안 되면 벤조일퍼옥사이드·살리실산 세정제(건조해질 수 있으니 매일 쓰면 논코메도제닉 보습제) → 따뜻한 찜질 15~20분씩 하루 3~4번 → 면도·왁싱이 원인이면 30일 쉬기(AAD)\n\n※ 종기는 절대 직접 짜지 마세요. 아프거나 오래가면 피부과 진료를 받으세요.\n\n맨날 의자랑 한 몸인 겜친구 태그 🫵\n저장해두고 엉덩이 간지러울 때 꺼내 보기 🔖\n\n(출처: Cleveland Clinic 'Butt Acne: Causes, Treatment and Prevention'(2023), Lauren Zamborsky CNP / 미국피부과학회(AAD) 'Folliculitis')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#엉덩이여드름 #모낭염 #모공각화증 #게이머 #직장인 #운동하는남자 #바디케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[게임 × 피부]",
+    "headline": "“엉덩이 여드름,\n사실 여드름 아니다”",
+    "sub": "오래 앉는 겜돌이·직장인 필독",
+    "big": "SIT",
+    "emoji": "🎮",
+    "emoji2": "🪑",
+    "photo_prompt": "A gaming desk setup in a dim room at night with an empty padded black gaming chair, a keyboard and headset on the desk, the monitor turned off with a soft blue ambient glow behind it, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "정체는 대부분",
+    "items": [
+     [
+      "모낭염",
+      "",
+      "털구멍에 균이 들어간 염증.",
+      "🦠"
+     ],
+     [
+      "모공각화증",
+      "겨울↑",
+      "각질이 털구멍 막아 오돌토돌.",
+      "❄️"
+     ],
+     [
+      "종기",
+      "",
+      "더 깊은 모낭염. 짜지 말 것.",
+      "⚠️"
+     ]
+    ],
+    "note": "Cleveland Clinic 'Butt Acne'(2023) · AAD"
+   },
+   {
+    "type": "steps",
+    "title": "만드는 습관",
+    "items": [
+     [
+      "오래 앉기",
+      "",
+      "눌리고 쓸리는 마찰.",
+      "🪑"
+     ],
+     [
+      "땀 찬 옷",
+      "",
+      "젖은 운동복 그대로 앉기.",
+      "💦"
+     ],
+     [
+      "꽉 끼는 바지",
+      "",
+      "합성섬유 + 마찰.",
+      "👖"
+     ],
+     [
+      "면도·왁싱",
+      "",
+      "털구멍에 상처.",
+      "🪒"
+     ]
+    ],
+    "note": "Cleveland Clinic(2023) · AAD 'Folliculitis'"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 잡아",
+    "items": [
+     [
+      "운동 후 바로",
+      "",
+      "갈아입고 샤워부터.",
+      "🚿"
+     ],
+     [
+      "여드름 세정제",
+      "",
+      "벤조일퍼옥사이드·살리실산.",
+      "🧴"
+     ],
+     [
+      "따뜻한 찜질",
+      "15~20분",
+      "하루 3~4번.",
+      "♨️"
+     ],
+     [
+      "면도 쉬기",
+      "30일",
+      "면도·왁싱이 원인이면.",
+      "🪒"
+     ]
+    ],
+    "note": "AAD 'Folliculitis' · Cleveland Clinic(2023)"
+   },
+   {
+    "type": "cta",
+    "headline": "엉덩이도\n피부다",
+    "sub": "저장 🔖 하고 겜친구 태그\n아프거나 오래가면 진료",
+    "emoji": "🎮"
+   }
+  ],
+  "narration": [
+   "[excited] 엉덩이 여드름, 사실 여드름 아니다!",
+   "오래 앉는 겜돌이, 직장인 필독!",
+   "[emphatic] 정체는 대부분 이거야.",
+   "모낭염! 털구멍에 균이 들어간 거야.",
+   "모공각화증, 겨울에 더 오돌토돌해져.",
+   "종기는 더 깊은 거라 절대 짜지 마.",
+   "[emphatic] 이런 습관이 만든다!",
+   "오래 앉아서 눌리고 쓸리는 마찰.",
+   "땀 젖은 운동복 그대로 앉아 있기.",
+   "꽉 끼는 합성섬유 바지.",
+   "면도랑 왁싱도 털구멍에 상처 내.",
+   "[emphatic] 이렇게 잡아!",
+   "운동 끝나면 바로 갈아입고 샤워.",
+   "벤조일퍼옥사이드나 살리실산 세정제.",
+   "따뜻한 찜질 십오 분씩, 하루 서너 번.",
+   "면도가 원인이면 삼십 일 쉬어.",
+   "[excited] 엉덩이도 피부다!",
+   "[excited] 저장하고 겜친구 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_nose_hair_pluck_vs_trim_balance",
+  "caption": "콧털 쏙 뽑는 파 vs 가위로 자르는 파\n너는 어느 쪽이야? 이비인후과 전문의들은 한목소리로 '자르라'고 한다.\n\n✔️ 콧털 역할: 먼지·꽃가루를 걸러내는 공기 필터. 콧털에 묻은 점액이 입자를 붙잡는다(클리블랜드 클리닉 이비인후과)\n✔️ 뽑으면: 털구멍에 상처가 나서 균이 들어가고 인그로운 헤어·감염이 생길 수 있다. 콧구멍 입구 염증(비전정염) 환자 연구에서 콧털 뽑기가 주요 위험 요인으로 꼽혔다. 코 파기도 비전정염 원인\n✔️ 콧속 뾰루지가 났다면: 대부분 포도알균 감염이고 코끝까지 번질 수 있다. 드물지만 머리 안쪽 정맥 혈전(해면정맥동 혈전증)으로 이어질 수 있다고 의학 교과서(MSD 매뉴얼)도 다룬다. 짜지 말고 진료\n✔️ 다듬는 법: 끝이 둥근 전용 가위나 콧속 전용 전동 트리머로, 밖으로 삐져나온 것만 자르기\n\n댓글로 너는 뽑파? 자르파? 👇\n콧털 뽑는 습관 있는 친구 태그 🫵\n\n(출처: Cleveland Clinic 'Should You Trim Your Nose Hair?'(2022), Michael Benninger MD / Ohio State Wexner Medical Center 'Should I trim my nose hair?', Eugene Chio MD / MSD Manual Professional 'Bacterial Nasal Infections'(2025))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#콧털 #코털 #코털정리 #남자그루밍 #그루밍 #코관리 #밸런스게임 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“콧털 뽑는다\nVS 자른다”",
+    "sub": "뽑는 순간 생기는 일",
+    "big": "NOSE",
+    "emoji": "👃",
+    "emoji2": "✂️",
+    "photo_prompt": "A clean bathroom sink counter with a small pair of round-tipped grooming scissors and a compact unbranded electric trimmer resting on a folded white towel, a blurred mirror behind, soft morning light, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 어느 쪽?",
+    "a_title": "뽑기",
+    "a_lines": [
+     "시원하게",
+     "쏙 뽑기"
+    ],
+    "a_res": "감염 위험↑",
+    "a_emoji": "😖",
+    "b_title": "가위",
+    "b_lines": [
+     "밖에 나온",
+     "것만 컷"
+    ],
+    "b_res": "전문의 추천",
+    "b_emoji": "✂️",
+    "note": "Cleveland Clinic(2022) · OSU Wexner Medical Center"
+   },
+   {
+    "type": "steps",
+    "title": "뽑으면 생기는 일",
+    "items": [
+     [
+      "필터가 사라짐",
+      "",
+      "먼지·꽃가루 거르는 털.",
+      "🌬️"
+     ],
+     [
+      "털구멍 상처",
+      "",
+      "균 침투, 인그로운 헤어.",
+      "🦠"
+     ],
+     [
+      "콧구멍 염증",
+      "",
+      "비전정염 주요 위험 요인.",
+      "👃"
+     ]
+    ],
+    "note": "Cleveland Clinic(2022, Michael Benninger MD)"
+   },
+   {
+    "type": "steps",
+    "title": "콧속 뾰루지 났다면",
+    "items": [
+     [
+      "포도알균 감염",
+      "",
+      "코끝까지 번질 수 있음.",
+      "⚠️"
+     ],
+     [
+      "드물지만 위험",
+      "",
+      "깊은 정맥 혈전까지 갈 수도.",
+      "🧠"
+     ],
+     [
+      "짜지 말고 진료",
+      "",
+      "병원 치료가 기본.",
+      "🏥"
+     ]
+    ],
+    "note": "MSD Manual Professional 'Bacterial Nasal Infections'(2025)"
+   },
+   {
+    "type": "steps",
+    "title": "안전하게 다듬기",
+    "items": [
+     [
+      "둥근 날 가위",
+      "",
+      "끝이 둥근 전용 가위.",
+      "✂️"
+     ],
+     [
+      "전동 트리머",
+      "",
+      "콧속 전용 제품.",
+      "🪒"
+     ],
+     [
+      "보이는 것만",
+      "",
+      "밖으로 나온 털만 컷.",
+      "👀"
+     ],
+     [
+      "코 파지 않기",
+      "",
+      "코 파기도 염증 원인.",
+      "🚫"
+     ]
+    ],
+    "note": "OSU Wexner(Eugene Chio MD) · Cleveland Clinic · MSD Manual"
+   },
+   {
+    "type": "cta",
+    "headline": "콧털은\n뽑지 말고 잘라",
+    "sub": "댓글로 너는 뽑파? 자르파? 👇\n저장 🔖 하고 친구 태그",
+    "emoji": "✂️"
+   }
+  ]
+ },
+ {
+  "id": "03_colloidal_oatmeal_guide",
+  "caption": "겨울만 되면 정강이·팔이 하얗게 일어나고 밤에 박박 긁지?\n보습제 성분표에서 '콜로이드 오트밀' 찾아봐. 미국 FDA가 피부 보호 성분으로 인정한 귀리다.\n\n✔️ 이게 뭔데: 귀리를 아주 곱게 갈아 끓여서 성분을 뽑아낸 것. 2003년 미국 FDA가 건조·가려움 완화용 피부 보호제(일반의약품) 성분으로 인정했고, 기준 농도는 0.007% 이상. 핵심은 염증을 가라앉히는 아베난쓰라마이드와 수분을 붙잡는 베타글루칸\n✔️ 연구 숫자: 1% 오트밀 크림을 하루 2번 바른 습진 연구에서 3일 만에 53.6%가 증상 점수 20% 이상 개선. 2,291명 패치 테스트에서 일시적 자극 반응은 1.0%\n✔️ 쓰는 법: 크림은 가렵고 건조한 곳에 하루 2번. 콜로이드 오트밀 목욕은 15분 정도. 면도 후 자극 진정에도 쓰인다. 피부가 예민하면 팔에 먼저 발라 24~48시간 지켜보기. 귀리 알레르기가 있으면 쓰지 말 것\n\n※ 화장품은 질병을 치료하지 않으며 사람마다 효과는 다를 수 있어요. 가려움이 심하거나 오래가면 피부과 진료를 받으세요.\n\n맨날 다리 긁는 친구 태그 🫵\n저장해두고 보습제 살 때 성분표 확인 🔖\n\n(출처: 미국 연방규정 21 CFR 347.10 / Cleveland Clinic 'Colloidal Oatmeal'(2025), Gowri Kabbur MD / Wu JJ 외, Practical Dermatology 'Colloidal Oatmeal in the Treatment of Atopic Dermatitis' / Clin Cosmet Investig Dermatol 5:183-93(2012))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#콜로이드오트밀 #오트밀 #겨울보습 #건조피부 #가려움 #바디로션 #성분정리 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“겨울 가려움엔\n오트밀 성분”",
+    "sub": "콜로이드 오트밀 쉽게 정리",
+    "big": "OAT",
+    "emoji": "🌾",
+    "emoji2": "🧴",
+    "photo_prompt": "A wooden bowl of finely ground pale oat powder beside a small plain white unlabeled cream jar on a beige linen towel, a few whole oat grains scattered, warm soft winter window light, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "이게 뭔데",
+    "items": [
+     [
+      "곱게 간 귀리",
+      "",
+      "갈아서 끓여 성분을 뽑은 것.",
+      "🌾"
+     ],
+     [
+      "FDA 인정",
+      "2003년",
+      "피부 보호제 성분으로 인정.",
+      "🏛️"
+     ],
+     [
+      "핵심 성분",
+      "",
+      "아베난쓰라마이드·베타글루칸.",
+      "🔬"
+     ]
+    ],
+    "note": "Practical Dermatology · Cleveland Clinic(2025)"
+   },
+   {
+    "type": "steps",
+    "title": "숫자로 보면",
+    "items": [
+     [
+      "3일 만에",
+      "53.6%",
+      "1% 크림, 습진 증상 20%↑ 개선.",
+      "📈"
+     ],
+     [
+      "자극 반응",
+      "1.0%",
+      "2,291명 패치 테스트, 일시적.",
+      "🧪"
+     ],
+     [
+      "기준 농도",
+      "0.007%",
+      "FDA 최소 농도 이상.",
+      "📏"
+     ]
+    ],
+    "note": "Wu 외, Practical Dermatology · CCID(2012) · 21 CFR 347.10"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "크림",
+      "하루 2번",
+      "가렵고 건조한 곳에.",
+      "🧴"
+     ],
+     [
+      "오트밀 목욕",
+      "15분",
+      "콜로이드 오트밀 풀어서.",
+      "🛁"
+     ],
+     [
+      "면도 후",
+      "",
+      "면도 자극 진정에도.",
+      "🪒"
+     ],
+     [
+      "패치 테스트",
+      "24~48시간",
+      "예민하면 팔에 먼저.",
+      "🩹"
+     ]
+    ],
+    "note": "Cleveland Clinic 'Colloidal Oatmeal'(2025, Gowri Kabbur MD)"
+   },
+   {
+    "type": "cta",
+    "headline": "긁지 말고\n오트밀 발라",
+    "sub": "저장 🔖 하고 건조한 친구 태그\n귀리 알레르기면 사용 금지",
+    "emoji": "🌾"
+   }
+  ]
+ }
+]
