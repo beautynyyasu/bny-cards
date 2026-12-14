@@ -1,0 +1,419 @@
+[
+ {
+  "id": "01_pitted_keratolysis_foot_odor",
+  "caption": "축구화·군화·안전화 벗었는데 발냄새가 유독 지독하고, 발바닥에 작은 구멍이 뽕뽕 나 있다?\n그거 무좀이 아니라 '점상각질융해증'이라는 세균 감염일 수 있다.\n\n✔️ 정체: 땀에 불은 발바닥에서 세균(키토코쿠스 세덴타리우스 등)이 각질을 파먹어 작은 구멍이 생기고, 세균이 만드는 황 화합물 때문에 냄새가 지독해진다. 젖으면 더 잘 보임\n✔️ 잘 걸리는 사람: 남자에게 가장 흔하고, 통풍 안 되는 꽉 끼는 신발·발 땀(다한증)·오래 서 있는 일이 위험 요인. 군인·운동선수·농업·산업 현장 근로자에게 흔하다(클리블랜드 클리닉)\n✔️ 잡는 법: 젖은 양말·신발은 바로 교체, 매일 마른 신발로 번갈아 신기, 신발 벗으면 비누로 발 씻기, 통기성 좋은 신발과 면양말, 발 땀은 땀 억제제로. 치료는 피부과에서 바르는 항생제를 처방받고 벤조일퍼옥사이드를 함께 쓰기도 한다. 보통 2~3일이면 좋아지기 시작하고 3~4주면 대부분 낫는다\n\n※ 1주일이 지나도 그대로면 피부과 진료를 받으세요.\n\n발냄새로 라커룸 초토화시키는 축구친구 태그 🫵\n저장해두고 신발 벗을 때 체크 🔖\n\n(출처: Cleveland Clinic 'Pitted Keratolysis'(2022) / Fernández-Crehuet P, Ruiz-Villaverde R. 'Pitted keratolysis: an infective cause of foot odour', CMAJ 187(7):519(2015) / American Family Physician 'Unpleasant Foot Odor and Skin Changes'(2019))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#발냄새 #점상각질융해증 #풋케어 #조기축구 #축구화 #군대 #운동하는남자 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[축구 × 발]",
+    "headline": "“발바닥 구멍 뽕뽕,\n발냄새 범인이다”",
+    "sub": "축구화·군화·안전화 신는 형 필독",
+    "big": "FEET",
+    "emoji": "🦶",
+    "emoji2": "⚽",
+    "photo_prompt": "A pair of worn black football boots and rolled-up sports socks lying on a wooden locker room bench, a folded white towel beside them, moody overhead light, no people, no text, no logos or brand marks anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "정체는 세균",
+    "items": [
+     [
+      "작은 구멍",
+      "젖으면↑",
+      "발바닥에 오목한 구멍이 뽕뽕.",
+      "🔍"
+     ],
+     [
+      "지독한 냄새",
+      "황 화합물",
+      "세균이 만드는 황 냄새.",
+      "🦨"
+     ],
+     [
+      "무좀 아님",
+      "세균 감염",
+      "곰팡이가 아니라 세균.",
+      "🦠"
+     ]
+    ],
+    "note": "Cleveland Clinic 'Pitted Keratolysis'(2022) · CMAJ(2015)"
+   },
+   {
+    "type": "steps",
+    "title": "잘 걸리는 사람",
+    "items": [
+     [
+      "운동선수",
+      "",
+      "땀 차는 축구화·운동화.",
+      "⚽"
+     ],
+     [
+      "군인",
+      "",
+      "통풍 안 되는 군화.",
+      "🥾"
+     ],
+     [
+      "서서 일하는 직업",
+      "",
+      "종일 신는 안전화.",
+      "👷"
+     ],
+     [
+      "발 땀 많은 형",
+      "",
+      "땀에 불은 발바닥이 시작.",
+      "💦"
+     ]
+    ],
+    "note": "Cleveland Clinic(2022) · American Family Physician(2019)"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 잡아",
+    "items": [
+     [
+      "양말 바로 교체",
+      "젖으면",
+      "땀·물에 젖으면 즉시.",
+      "🧦"
+     ],
+     [
+      "신발 번갈아",
+      "매일",
+      "마른 신발로 돌려 신기.",
+      "👟"
+     ],
+     [
+      "벗으면 발 씻기",
+      "",
+      "신발 벗고 비누로.",
+      "🧼"
+     ],
+     [
+      "발 땀 잡기",
+      "",
+      "땀 억제제 사용.",
+      "🧴"
+     ]
+    ],
+    "note": "Cleveland Clinic(2022) · AFP(2019) · CMAJ(2015)"
+   },
+   {
+    "type": "steps",
+    "title": "치료는 이렇게",
+    "items": [
+     [
+      "바르는 항생제",
+      "처방",
+      "피부과 진료 후 처방.",
+      "💊"
+     ],
+     [
+      "벤조일퍼옥사이드",
+      "",
+      "함께 쓰면 도움.",
+      "🧴"
+     ],
+     [
+      "2~3일",
+      "",
+      "보통 이때부터 좋아짐.",
+      "📅"
+     ],
+     [
+      "1주 그대로면",
+      "",
+      "다시 진료.",
+      "🏥"
+     ]
+    ],
+    "note": "Cleveland Clinic(2022) · CMAJ(2015): 보통 3~4주면 회복"
+   },
+   {
+    "type": "cta",
+    "headline": "발냄새도\n치료된다",
+    "sub": "저장 🔖 하고 축구친구 태그\n1주 넘으면 피부과 진료",
+    "emoji": "🦶"
+   }
+  ],
+  "narration": [
+   "[excited] 발바닥에 구멍 뽕뽕? 그게 발냄새 범인이다!",
+   "축구화, 군화, 안전화 신는 형들 필독!",
+   "[emphatic] 정체는 세균이야.",
+   "발바닥에 작은 구멍이 뽕뽕, 젖으면 더 잘 보여.",
+   "세균이 황 화합물을 만들어서 냄새가 지독해.",
+   "무좀이 아니라 세균 감염이야.",
+   "[emphatic] 이런 사람이 잘 걸려!",
+   "땀 차는 축구화 신는 운동선수.",
+   "통풍 안 되는 군화 신는 군인.",
+   "종일 안전화 신고 서서 일하는 형.",
+   "발 땀 많은 형, 땀에 불은 발바닥이 시작이야.",
+   "[emphatic] 이렇게 잡아!",
+   "양말 젖으면 바로 갈아 신어.",
+   "신발은 매일 마른 걸로 번갈아.",
+   "신발 벗으면 비누로 발 씻기.",
+   "발 땀은 땀 억제제로 잡아.",
+   "[emphatic] 치료는 이렇게!",
+   "피부과에서 바르는 항생제 처방.",
+   "벤조일퍼옥사이드 같이 쓰면 도움.",
+   "보통 이삼 일이면 좋아지기 시작해.",
+   "일주일 그대로면 다시 진료!",
+   "[excited] 발냄새도 치료된다!",
+   "[excited] 저장하고 축구친구 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_perfume_skin_vs_clothes_balance",
+  "caption": "데이트 전에 향수 목·손목에 칙칙 뿌리는 파 vs 옷에 뿌리는 파\n너는 어느 쪽이야? 피부가 예민하다면 답은 정해져 있다.\n\n✔️ 향료 알레르기: 유럽연합 과학위원회(SCCS)에 따르면 향료 접촉 알레르기는 일반인의 1~3%, 피부염으로 패치 테스트를 받는 환자의 6~14%에서 나타난다. 잘 생기는 곳은 얼굴·목, 겨드랑이, 귀 뒤·손목처럼 향수를 뿌리는 자리. 남자는 애프터셰이브 때문에 수염 부위와 목에 습진이 생기기도 한다\n✔️ 시트러스 향 + 햇빛: 드물지만 베르가못 오일 속 성분(베르갑텐)이 햇빛을 받으면 뿌린 자리에 줄무늬 갈색 얼룩이 생기는 '베를로크 피부염'이 생길 수 있다. 얼룩은 몇 주에서 몇 달 갈 수 있다\n✔️ 안전하게: 피부 대신 옷에 뿌리기. 향료 알레르기 환자에게 피부과 의사들은 면봉에 묻혀 옷에 소량만 톡톡 바르는 방법을 권한다. 시트러스 향은 햇빛 닿는 피부를 피하고, 빨갛게 가렵거나 얼룩이 남으면 사용을 멈추고 피부과로\n\n댓글로 너는 피부파? 옷파? 👇\n향수 샤워하는 친구 태그 🫵\n\n(출처: European Commission SCCS 'Perfume allergies' 소비자용 요약 / Rodriguez I 외, 'A Whiff of Trouble: Navigating Allergic Contact Dermatitis to Fragrance', Cutis 114(2):41-45(2024) / Altmeyers Encyclopedia 'Berloque dermatitis' / Healthline 'Phytophotodermatitis'(2023, Suzanne Falck MD 감수))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#향수 #남자향수 #향수뿌리는법 #데이트 #향료알레르기 #그루밍 #밸런스게임 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“향수 목에 뿌린다\nVS 옷에 뿌린다”",
+    "sub": "데이트 전 필독",
+    "big": "SCENT",
+    "emoji": "💐",
+    "emoji2": "👔",
+    "photo_prompt": "A plain unlabeled glass perfume bottle with a simple silver cap standing on a dark wooden dresser next to a neatly folded white dress shirt and a wristwatch with a blank face, warm evening lamp light, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 어느 쪽?",
+    "a_title": "피부",
+    "a_lines": [
+     "목·손목에",
+     "칙칙"
+    ],
+    "a_res": "자극·얼룩↑",
+    "a_emoji": "😬",
+    "b_title": "옷에",
+    "b_lines": [
+     "셔츠 위에",
+     "살짝"
+    ],
+    "b_res": "피부 안전",
+    "b_emoji": "👕",
+    "note": "EU SCCS · Cutis(2024)"
+   },
+   {
+    "type": "stat",
+    "title": "향료 알레르기 비율",
+    "emoji": "🧪",
+    "bars": [
+     [
+      "일반인",
+      3,
+      "1~3%",
+      true
+     ],
+     [
+      "피부염 검사 환자",
+      14,
+      "6~14%",
+      false
+     ]
+    ],
+    "note": "European Commission SCCS 'Perfume allergies'"
+   },
+   {
+    "type": "steps",
+    "title": "피부에 뿌리면",
+    "items": [
+     [
+      "향료 알레르기",
+      "",
+      "목·귀 뒤·손목에 습진.",
+      "🔴"
+     ],
+     [
+      "애프터셰이브",
+      "남자",
+      "수염 부위·목 습진.",
+      "🪒"
+     ],
+     [
+      "시트러스+햇빛",
+      "드묾",
+      "베르가못 성분이 줄무늬 얼룩.",
+      "☀️"
+     ],
+     [
+      "얼룩은 오래",
+      "몇 달",
+      "몇 주~몇 달 남기도.",
+      "⏳"
+     ]
+    ],
+    "note": "EU SCCS · Altmeyers 'Berloque dermatitis' · Healthline(2023)"
+   },
+   {
+    "type": "steps",
+    "title": "안전하게 뿌리기",
+    "items": [
+     [
+      "옷에 뿌리기",
+      "",
+      "셔츠·재킷 위에.",
+      "👔"
+     ],
+     [
+      "면봉으로 톡톡",
+      "예민하면",
+      "옷에 소량만.",
+      "✨"
+     ],
+     [
+      "시트러스 향",
+      "",
+      "햇빛 닿는 피부 피하기.",
+      "🍋"
+     ],
+     [
+      "빨개지면 중단",
+      "",
+      "계속되면 피부과.",
+      "🏥"
+     ]
+    ],
+    "note": "Cutis 114(2)(2024) · Healthline(2023)"
+   },
+   {
+    "type": "cta",
+    "headline": "향수는\n옷에 입혀",
+    "sub": "댓글로 너는 피부파? 옷파? 👇\n저장 🔖 하고 친구 태그",
+    "emoji": "💐"
+   }
+  ]
+ },
+ {
+  "id": "03_petrolatum_guide",
+  "caption": "겨울에 비싼 크림 바르는데도 손등·정강이·입술이 계속 튼다고?\n약국에서 파는 그 흔한 흰 연고, '페트롤라툼'이 답일 수 있다.\n\n✔️ 이게 뭔데: 석유에서 정제한 반고체 연고(흔히 '바셀린류'). 피부 위에 막을 씌워 수분이 날아가는 걸 막는 밀폐 보습제. 1992년 미국피부과학회지 연구에서는 각질층 사이로 스며들어 망가진 피부 장벽의 회복을 빠르게 했다\n✔️ 숫자: 오일 계열 보습제 중 수분 증발(TEWL)을 가장 잘 줄여 98% 감소, 다른 것들은 20~30% 수준(Cutis 리뷰)\n✔️ 쓰는 법(미국피부과학회): 샤워 직후 물기 있을 때 얇게, 입술·눈가처럼 건조한 곳엔 소량, 작은 상처는 깨끗이 씻고 촉촉하게 덮어 회복 돕기, 발·허벅지처럼 쓸리는 곳에 발라 쓸림 방지\n✔️ 주의: 여드름 잘 나는 피부는 얼굴에 바르면 트러블이 날 수 있다(AAD). 얼굴에 두껍게 덮고 자는 '슬러깅'은 레티놀·각질제거제(AHA·BHA)를 바른 날 피하고, 매일 밤 루틴으로는 비추. 감염되거나 진물 나는 상처엔 쓰지 말 것(클리블랜드 클리닉)\n\n※ 화장품·연고는 질병을 치료하지 않으며 사람마다 효과는 다를 수 있어요. 증상이 심하거나 오래가면 피부과 진료를 받으세요.\n\n맨날 손 트는 친구 태그 🫵\n저장해두고 보습제 살 때 성분표 확인 🔖\n\n(출처: 미국피부과학회(AAD) '5 ways to use petroleum jelly for skin care' / Malave GS, James WD. Cutis 110(4):175-176(2022) / Ghadially R 외, 'Effects of petrolatum on stratum corneum structure and function', J Am Acad Dermatol 26(3):387-96(1992) / Cleveland Clinic 'Slugging'(2024), Amy Kassouf MD)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#페트롤라툼 #바셀린 #슬러깅 #겨울보습 #건조피부 #입술각질 #성분정리 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“그 흔한 연고가\n수분 98% 잠근다”",
+    "sub": "페트롤라툼 쉽게 정리",
+    "big": "98%",
+    "emoji": "🫙",
+    "emoji2": "💧",
+    "photo_prompt": "A small open round tin of clear glossy white petroleum ointment on a bathroom shelf beside a folded grey towel, soft frosty winter window light, shallow depth of field, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "이게 뭔데",
+    "items": [
+     [
+      "페트롤라툼",
+      "",
+      "석유에서 정제한 반고체 연고.",
+      "🫙"
+     ],
+     [
+      "밀폐 보습",
+      "",
+      "막을 씌워 수분을 가둠.",
+      "🛡️"
+     ],
+     [
+      "장벽 회복",
+      "1992 연구",
+      "각질층에 스며 회복 빨라짐.",
+      "🧱"
+     ]
+    ],
+    "note": "AAD · Ghadially 외, J Am Acad Dermatol(1992)"
+   },
+   {
+    "type": "stat",
+    "title": "수분 증발 줄이는 정도",
+    "emoji": "💧",
+    "bars": [
+     [
+      "페트롤라툼",
+      98,
+      "98%",
+      false
+     ],
+     [
+      "다른 오일 보습제",
+      30,
+      "20~30%",
+      true
+     ]
+    ],
+    "note": "Malave & James, Cutis 110(4)(2022)"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "샤워 직후",
+      "젖은 피부",
+      "물기 있을 때 얇게.",
+      "🚿"
+     ],
+     [
+      "입술·눈가",
+      "소량",
+      "건조한 곳만 콕.",
+      "👄"
+     ],
+     [
+      "작은 상처",
+      "",
+      "씻고 촉촉하게 덮기.",
+      "🩹"
+     ],
+     [
+      "쓸림 방지",
+      "",
+      "발·허벅지 쓸리는 곳.",
+      "🦵"
+     ]
+    ],
+    "note": "미국피부과학회(AAD) 'Petroleum jelly'"
+   },
+   {
+    "type": "steps",
+    "title": "주의할 점",
+    "items": [
+     [
+      "여드름 피부",
+      "얼굴 X",
+      "트러블 날 수 있음.",
+      "⚠️"
+     ],
+     [
+      "레티놀·필링 날",
+      "X",
+      "막 아래서 자극↑.",
+      "🚫"
+     ],
+     [
+      "슬러깅",
+      "가끔만",
+      "매일 밤 루틴은 비추.",
+      "🌙"
+     ],
+     [
+      "감염된 상처",
+      "X",
+      "진물 나면 진료부터.",
+      "🏥"
+     ]
+    ],
+    "note": "AAD · Cleveland Clinic 'Slugging'(2024)"
+   },
+   {
+    "type": "cta",
+    "headline": "건조하면\n얇게 덮어",
+    "sub": "저장 🔖 하고 손 트는 친구 태그\n여드름 피부는 얼굴 주의",
+    "emoji": "🫙"
+   }
+  ]
+ }
+]
