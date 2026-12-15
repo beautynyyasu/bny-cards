@@ -1,0 +1,318 @@
+[
+ {
+  "id": "01_sunscreen_amount_spf",
+  "caption": "선크림 SPF50 발랐으니 안심? 얇게 슥 펴 바르면 실제 차단력은 SPF 3~9 수준까지 떨어질 수 있다.\n숫자보다 중요한 건 '얼마나 발랐냐'다.\n\n✔️ 기준 두께: 라벨의 SPF는 피부 1㎠당 2mg을 발랐을 때 잰 숫자. 아시아인 피부 실험에서도 2mg/㎠에서만 라벨 SPF가 나왔고, 양을 줄일수록 SPF가 기하급수적으로 뚝 떨어졌다\n✔️ 실제로 바른 양: 덴마크 연구에서 사람들이 바른 양은 한 번 바를 때 약 0.6~0.8mg/㎠. 이 양이면 SPF50 제품의 실제 효과는 약 3.2, 두 번 겹쳐 발라도 약 8.6 수준으로 추정됐다(모델 계산 추정치)\n✔️ 제대로 바르기: 얼굴엔 동전 크기 한 덩이(미국 피부암재단), 한 번 펴 바르고 한 번 더 '두 겹'. 2시간마다, 땀 흘리면 더 빨리 덧바르기. SPF30은 UVB 약 97%, SPF50은 약 98%를 막으니 30 이상을 충분히 바르는 게 핵심\n\n선크림 대충 찍어 바르는 친구 태그 🫵\n저장해두고 내일 아침 두 겹 도전 🔖\n\n(출처: Heerfordt IM 외, 'Sunscreen use optimized by two consecutive applications', PLoS ONE 13(3):e0193916(2018) / Kim SM 외, 'The relation between the amount of sunscreen applied and the sun protection factor in Asian skin', J Am Acad Dermatol(2010) / The Skin Cancer Foundation 'How much sunscreen should I be using on my face and body?'(Elizabeth K. Hale MD) / MD Anderson Cancer Center 'What SPF should I use?'(2025))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#선크림 #선크림바르는법 #자외선차단제 #SPF #남자선크림 #겨울자외선 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[저장 필수]",
+    "headline": "“선크림 SPF50,\n대충 바르면 SPF3”",
+    "sub": "바른 양이 숫자를 정한다",
+    "big": "SPF50",
+    "emoji": "🧴",
+    "emoji2": "☀️",
+    "photo_prompt": "A plain unlabeled white sunscreen tube lying on a bathroom sink counter next to a small dollop of white cream on a fingertip-sized glass dish, soft winter morning light through a frosted window, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "SPF50 실제 효과",
+    "emoji": "📉",
+    "bars": [
+     [
+      "라벨 기준 2mg/㎠",
+      50,
+      "SPF 50",
+      true
+     ],
+     [
+      "한 겹 대충",
+      3.2,
+      "약 3.2",
+      false
+     ],
+     [
+      "두 겹",
+      8.6,
+      "약 8.6",
+      false
+     ]
+    ],
+    "note": "Heerfordt 외, PLoS ONE(2018) · 실제 바른 양 기준 모델 추정치"
+   },
+   {
+    "type": "steps",
+    "title": "왜 이렇게 떨어져?",
+    "items": [
+     [
+      "기준은 2mg/㎠",
+      "시험 기준",
+      "SPF는 이 두께로 잰 숫자.",
+      "📏"
+     ],
+     [
+      "실제론 절반도 안 돼",
+      "1/3 수준",
+      "실제론 0.6~0.8mg만 발라.",
+      "🤏"
+     ],
+     [
+      "양 줄면 급락",
+      "",
+      "덜 바르면 SPF가 기하급수로 뚝.",
+      "📉"
+     ]
+    ],
+    "note": "Kim 외, J Am Acad Dermatol(2010, 아시아인 피부) · PLoS ONE(2018)"
+   },
+   {
+    "type": "steps",
+    "title": "제대로 바르는 법",
+    "items": [
+     [
+      "동전 크기 한 덩이",
+      "얼굴",
+      "얼굴엔 이만큼은 짜야 해.",
+      "🪙"
+     ],
+     [
+      "두 겹 바르기",
+      "2번",
+      "한 번 펴 바르고 한 번 더.",
+      "✌️"
+     ],
+     [
+      "2시간마다",
+      "덧바름",
+      "땀 흘리면 더 빨리.",
+      "⏰"
+     ],
+     [
+      "SPF30도 OK",
+      "97%",
+      "양만 지키면 30 이상 충분.",
+      "👍"
+     ]
+    ],
+    "note": "Skin Cancer Foundation · MD Anderson(2025): SPF30 97%, SPF50 98%"
+   },
+   {
+    "type": "cta",
+    "headline": "숫자보다\n바르는 양",
+    "sub": "저장 🔖 하고 친구 태그\n두 겹 + 2시간마다",
+    "emoji": "🧴"
+   }
+  ],
+  "narration": [
+   "[excited] 선크림 에스피에프 오십, 대충 바르면 에스피에프 삼이다!",
+   "바른 양이 숫자를 정해!",
+   "[emphatic] 에스피에프 오십, 실제 효과는?",
+   "한 겹이면 삼 점 이, 두 겹 발라도 팔 점 육 수준!",
+   "[emphatic] 왜 이렇게 떨어질까?",
+   "에스피에프는 제곱센티미터당 이 밀리그램 두께로 잰 숫자야.",
+   "근데 실제로는 그 절반도 안 발라.",
+   "양이 줄면 효과는 뚝 떨어져.",
+   "[emphatic] 제대로 바르는 법!",
+   "얼굴엔 동전 크기 한 덩이.",
+   "한 번 펴 바르고, 한 번 더! 두 겹이야.",
+   "두 시간마다 덧발라. 땀 흘리면 더 빨리.",
+   "양만 지키면 에스피에프 삼십도 구십칠 퍼센트 막아.",
+   "[excited] 숫자보다 바르는 양!",
+   "[excited] 저장하고 친구 태그해! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_earbuds_ear_canal_otitis",
+  "caption": "헬스할 때, 출퇴근할 때, 게임할 때 이어폰 하루 종일 끼고 있지?\n귀 속이 간질간질하고 귓불 당길 때 아프다면 '외이도염' 신호일 수 있다.\n\n✔️ 국내 연구: 이어폰 사용자 481명 설문에서 21%가 외이도염을 겪은 적이 있었다. 권장 사용 시간(하루 1시간 미만)을 잘 지키는 편인 사람은 거의 안 지키는 사람보다 외이도염 위험이 약 56% 낮았다(오즈비 0.44). 반면 이어폰을 청소하는지 여부는 차이가 없었다 → 핵심은 '얼마나 오래 끼느냐'\n✔️ 왜?: 이어폰이 귀 구멍을 막으면 안이 따뜻하고 습해져 세균·곰팡이가 자라기 좋은 환경이 된다(연구진 설명). 운동으로 땀까지 차면 더 습해진다\n✔️ 막는 법: 오래 끼지 말고 중간중간 빼기, 운동·샤워 뒤 귀를 말리기(드라이기는 가장 약한 온도로), 면봉으로 세게 후비지 않기(귀지가 습기를 막는 보호막), 통증·진물이 있으면 멎을 때까지 이어폰 쉬기. 증상: 귀 속 가려움, 귓불을 당기거나 씹을 때 통증, 먹먹함\n\n※ 설문 연구라 원인이 확정된 건 아니에요. 아프거나 진물이 나면 이비인후과 진료를 받으세요.\n\n헬스장에서 이어폰 안 빼는 운동 메이트 태그 🫵\n저장해두고 오늘 운동 끝나면 귀부터 말리기 🔖\n\n(출처: Kim GY, Jo M, Cho YS, Moon IJ. 'Earphone use and otitis externa' 설문 연구, Journal of Audiology & Otology 29(2):103-109(2025) / American Academy of Otolaryngology–Head and Neck Surgery Foundation, 급성 외이도염 진료지침 환자용 요약)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#이어폰 #외이도염 #귀가려움 #헬스 #운동하는남자 #출퇴근 #게이머 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[운동 × 귀]",
+    "headline": "“이어폰 끼고 헬스,\n귀 속에 염증 난다”",
+    "sub": "출퇴근·게임 헤드셋도 해당",
+    "big": "EARS",
+    "emoji": "🎧",
+    "emoji2": "🏋️",
+    "photo_prompt": "A pair of plain white wireless earbuds with no logos resting on a folded grey gym towel on a wooden bench, dumbbells softly blurred in the background, moody gym lighting, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "하루 1시간 지키면",
+    "emoji": "⏱️",
+    "bars": [
+     [
+      "권장 시간 안 지킴",
+      100,
+      "기준",
+      true
+     ],
+     [
+      "지키는 편",
+      44,
+      "위험 56%↓",
+      false
+     ]
+    ],
+    "note": "Kim 외, J Audiol Otol(2025) · 국내 이어폰 사용자 481명 설문 · 오즈비 0.44"
+   },
+   {
+    "type": "steps",
+    "title": "외이도염 신호",
+    "items": [
+     [
+      "귀 속 가려움",
+      "",
+      "간질간질, 긁으면 더 악화.",
+      "👂"
+     ],
+     [
+      "귓불 당기면 통증",
+      "",
+      "씹을 때 아파도 의심.",
+      "😣"
+     ],
+     [
+      "먹먹함",
+      "",
+      "꽉 찬 느낌, 잘 안 들림.",
+      "🔇"
+     ]
+    ],
+    "note": "AAO-HNSF 급성 외이도염 진료지침 환자용 요약"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 막아",
+    "items": [
+     [
+      "오래 끼지 마",
+      "1시간",
+      "중간중간 빼서 환기.",
+      "⏱️"
+     ],
+     [
+      "운동 끝나면 말리기",
+      "",
+      "드라이기는 약한 온도로.",
+      "💨"
+     ],
+     [
+      "면봉 후비기 금지",
+      "",
+      "귀지가 습기 막는 보호막.",
+      "🚫"
+     ],
+     [
+      "아프면 이어폰 쉬기",
+      "",
+      "통증·진물 멎을 때까지.",
+      "🩺"
+     ]
+    ],
+    "note": "J Audiol Otol(2025) · AAO-HNSF"
+   },
+   {
+    "type": "cta",
+    "headline": "귀 속도\n피부다",
+    "sub": "저장 🔖 하고 운동 메이트 태그\n아프면 이비인후과로",
+    "emoji": "🎧"
+   }
+  ]
+ },
+ {
+  "id": "03_pha_gluconolactone_guide",
+  "caption": "AHA(글리콜산) 바르고 따갑고 화끈거려서 포기했다면?\n같은 각질 케어 계열인데 훨씬 순한 'PHA'가 있다.\n\n✔️ PHA란: 글루코노락톤·락토비온산 같은 폴리하이드록시산. AHA와 비슷하게 각질을 정리하지만 자극이 덜하고, 수분을 붙잡는 보습(습윤) 효과와 항산화 작용도 있다\n✔️ 여드름 비교 연구: 여드름 환자 150명 이중맹검 연구에서 14% 글루코노락톤 로션과 5% 벤조일퍼옥사이드 로션 모두 염증성·비염증성 여드름을 유의하게 줄였고, 글루코노락톤 쪽이 부작용이 더 적었다\n✔️ 햇빛: 소규모 연구(11명)에서 8% 글리콜산은 자외선에 의한 화상세포를 늘렸지만 8% 글루코노락톤은 늘리지 않았다. 그래도 각질 케어 중엔 선크림은 매일\n✔️ 쓰는 법: 처음엔 팔 안쪽 등 동전 크기 부위에 하루 2번, 7~10일 테스트(미국피부과학회). 따갑고 붉어지면 바로 중단\n\n피부 예민해서 산 성분 못 쓰는 친구 태그 🫵\n저장해두고 각질 제품 고를 때 성분표 확인 🔖\n\n(출처: Hunt MJ, Barnetson RS. 'A comparative study of gluconolactone versus benzoyl peroxide in the treatment of acne', Australas J Dermatol 33(3):131-134(1992) / Kornhauser A 외, 'Applications of hydroxy acids: classification, mechanisms, and photoactivity', Clin Cosmet Investig Dermatol 3:135-142(2010) / 미국피부과학회 AAD 'How to test skin care products')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#PHA #글루코노락톤 #각질제거 #민감성피부 #여드름 #성분정리 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“AHA 따가웠다면\nPHA부터 써봐”",
+    "sub": "순한 각질 케어 성분 정리",
+    "big": "PHA",
+    "emoji": "🧪",
+    "emoji2": "🌿",
+    "photo_prompt": "A small unlabeled clear glass dropper bottle with a pale liquid on a light stone bathroom shelf beside a green leaf and a folded white face towel, soft diffused daylight, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "PHA가 뭐야?",
+    "items": [
+     [
+      "글루코노락톤",
+      "대표",
+      "락토비온산도 같은 계열.",
+      "🧪"
+     ],
+     [
+      "각질 정리",
+      "AHA처럼",
+      "효과는 비슷, 자극은 덜.",
+      "✨"
+     ],
+     [
+      "보습·항산화",
+      "",
+      "수분을 붙잡는 습윤 효과.",
+      "💧"
+     ]
+    ],
+    "note": "Kornhauser 외, Clin Cosmet Investig Dermatol(2010)"
+   },
+   {
+    "type": "versus",
+    "title": "여드름 150명 비교",
+    "a_title": "PHA",
+    "a_lines": [
+     "14% 로션",
+     "여드름 감소"
+    ],
+    "a_res": "부작용 적음",
+    "a_emoji": "🌿",
+    "b_title": "BPO",
+    "b_lines": [
+     "5% 로션",
+     "여드름 감소"
+    ],
+    "b_res": "부작용 더 많음",
+    "b_emoji": "🧫",
+    "note": "Hunt & Barnetson, Australas J Dermatol(1992) · 이중맹검"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "팔 안쪽 테스트",
+      "7~10일",
+      "하루 2번, 동전 크기에.",
+      "💪"
+     ],
+     [
+      "햇빛 민감 덜해",
+      "8% 연구",
+      "글리콜산과 달리 화상세포↑ 없음.",
+      "☀️"
+     ],
+     [
+      "선크림은 매일",
+      "",
+      "각질 케어 중엔 필수.",
+      "🧴"
+     ],
+     [
+      "따갑고 붉으면 중단",
+      "",
+      "계속되면 피부과 상담.",
+      "🛑"
+     ]
+    ],
+    "note": "AAD 'How to test skin care products' · CCID(2010, 11명)"
+   },
+   {
+    "type": "cta",
+    "headline": "순하게\n각질 정리",
+    "sub": "저장 🔖 하고 친구 태그\n따가우면 바로 중단",
+    "emoji": "🧪"
+   }
+  ]
+ }
+]
