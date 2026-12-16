@@ -1,0 +1,305 @@
+[
+ {
+  "id": "01_gym_bulking_stretch_marks",
+  "caption": "벌크업 좀 했더니 어깨·겨드랑이 앞쪽에 빨간 줄이 쭉?\n그거 근육 선이 아니라 '튼살' 시작이다. 빨갈 때가 골든타임.\n\n✔️ 왜 생겨: 근육이 빨리 커지면 피부가 못 따라가 늘어나면서 콜라겐·엘라스틴이 끊어진다. 미국피부과학회는 '근력운동으로 인한 빠른 근육 성장'과 급격한 체중 변화를 대표 원인으로 꼽는다. 바르는 스테로이드 연고를 오래 써도 생길 수 있다\n✔️ 빨간 초기에 잡아라: 초기 튼살에 0.1% 트레티노인 크림을 6개월 바른 이중맹검 연구에서 10명 중 8명(80%)이 뚜렷하게 좋아졌고, 가짜 크림 쪽은 12명 중 1명(8%)뿐이었다. 가짜 크림 쪽 튼살은 오히려 길이 10%, 폭 24% 커졌다. 단 트레티노인은 전문의약품이라 피부과 처방이 필요하다\n✔️ 집에서 할 수 있는 것: 초기 튼살엔 히알루론산을 매일 마사지하듯 바르기(대규모 연구 2건에서 덜 보이게 함). 결과는 몇 주 뒤에 나온다. 하얗게 굳은 오래된 튼살은 바르는 것으로는 효과가 거의 없고, 레이저 등 시술도 '덜 보이게'까지다. 아몬드오일·코코아버터·비타민E는 연구에서 효과가 없었다\n\n※ 시술·처방 여부는 전문의 상담 후 결정하세요.\n\n벌크업 중인 헬스 메이트 태그 🫵\n저장해두고 오늘 샤워 후 어깨부터 체크 🔖\n\n(출처: 미국피부과학회 AAD 'Stretch marks: Why they appear and how to get rid of them' · 'Stretch marks: Dermatologists' tips' / Kang S 외, 'Topical tretinoin (retinoic acid) improves early stretch marks', Arch Dermatol 132(5):519-526(1996) / Primary Care Dermatology Society 'Striae')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#튼살 #벌크업 #헬스 #어깨운동 #헬스타그램 #운동하는남자 #남자피부관리 #남자스킨케어 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[헬스 × 피부]",
+    "headline": "“벌크업 어깨 빨간 줄,\n튼살 시작이다”",
+    "sub": "빨갈 때가 골든타임",
+    "big": "BULK",
+    "emoji": "🏋️",
+    "emoji2": "💪",
+    "photo_prompt": "A dimly lit home gym corner with a loaded barbell on a rack, a plain grey towel and a plain white unlabeled lotion bottle on a wooden bench, moody cinematic lighting, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "왜 생겨?",
+    "items": [
+     [
+      "근육 급성장",
+      "",
+      "피부가 못 따라가 콜라겐이 끊겨.",
+      "💪"
+     ],
+     [
+      "급격한 체중 변화",
+      "벌크·컷",
+      "빨리 찌우고 빼면 더 잘 생겨.",
+      "⚖️"
+     ],
+     [
+      "스테로이드 연고",
+      "장기 사용",
+      "바르는 스테로이드 오래 써도.",
+      "🧴"
+     ]
+    ],
+    "note": "미국피부과학회(AAD) · Primary Care Dermatology Society"
+   },
+   {
+    "type": "stat",
+    "title": "6개월 바르면",
+    "emoji": "📈",
+    "bars": [
+     [
+      "가짜 크림",
+      8,
+      "8% 호전",
+      true
+     ],
+     [
+      "트레티노인 0.1%",
+      80,
+      "80% 호전",
+      false
+     ]
+    ],
+    "note": "Kang 외, Arch Dermatol(1996) · 초기 튼살 22명 이중맹검 · 트레티노인은 처방 필요"
+   },
+   {
+    "type": "steps",
+    "title": "빨갈 때 잡아",
+    "items": [
+     [
+      "빨간 초기에",
+      "골든타임",
+      "하얘지면 바르는 건 효과 미미.",
+      "🚨"
+     ],
+     [
+      "히알루론산",
+      "매일",
+      "초기 튼살 덜 보이게(연구 2건).",
+      "💧"
+     ],
+     [
+      "마사지하듯",
+      "수 주",
+      "결과는 몇 주 뒤에 보여.",
+      "👐"
+     ],
+     [
+      "처방은 피부과",
+      "상담",
+      "트레티노인은 전문의약품.",
+      "🩺"
+     ]
+    ],
+    "note": "AAD 'Stretch marks: Dermatologists' tips' · 시술 여부는 전문의 상담 후 결정"
+   },
+   {
+    "type": "cta",
+    "headline": "튼살은\n빨갈 때 잡아",
+    "sub": "저장 🔖 하고 헬스 메이트 태그\n벌크는 천천히",
+    "emoji": "🏋️"
+   }
+  ],
+  "narration": [
+   "[excited] 벌크업하다 어깨에 빨간 줄? 그거 튼살 시작이야!",
+   "빨갈 때가 골든타임!",
+   "[emphatic] 왜 생길까?",
+   "근육이 너무 빨리 크면, 피부가 못 따라가서 콜라겐이 끊겨.",
+   "벌크, 컷! 체중이 확 바뀌어도 잘 생겨.",
+   "스테로이드 연고를 오래 발라도 생길 수 있어.",
+   "[emphatic] 초기 튼살에 육 개월 바르면?",
+   "처방 크림 바른 쪽은 팔십 퍼센트가 좋아졌어!",
+   "[emphatic] 빨갈 때 잡아!",
+   "하얗게 굳으면 바르는 건 거의 안 먹혀.",
+   "초기엔 히알루론산을 매일 발라.",
+   "마사지하듯 바르고, 몇 주는 기다려.",
+   "처방 크림은 피부과에서 상담받아.",
+   "[excited] 튼살은 빨갈 때 잡아!",
+   "[excited] 저장하고 헬스 메이트 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_shampoo_daily_vs_alternate_balance",
+  "caption": "샴푸 매일 감는다 VS 이틀에 한 번 감는다. 너는 어느 쪽?\n'매일 감으면 두피 상한다'는 말, 연구는 반대쪽 손을 들었다.\n\n✔️ 대규모 관찰: 중국 성인 1,500명을 감는 횟수별로 나눠 봤더니, 자주 감을수록 두피 각질(비듬)·가려움·건조함이 유의하게 줄었다. '머리 잘된 날'은 주 2회 이하로 감는 사람이 주 3일 미만, 매일 감는 사람은 주 5일 이상\n✔️ 추가 실험: 평소 주 2회 이하로 감던 60명에게 4주간 매일 감게 했더니 두피 피지·산화된 기름 성분·각질·냄새가 줄었다\n✔️ 결론은 두피 타입: 미국피부과학회도 직모에 두피가 기름지면 매일 감으라고 권한다. 곱슬·건조·숱 많은 머리는 필요할 때(최소 2~3주에 한 번). 샴푸는 두피에만 문지르고 머리끝은 거품만 흘려보내기\n\n※ 아시아인(직모) 대상, 샴푸 제조사(P&G) 지원 연구예요. 곱슬머리엔 그대로 적용하기 어려울 수 있어요.\n\n'머리 이틀에 한 번' 고집하는 친구 태그 🫵\n저장해두고 두피 타입 체크 🔖\n\n(출처: Punyani S 외, 'The Impact of Shampoo Wash Frequency on Scalp and Hair Conditions', Skin Appendage Disorders 7(3):183-193(2021) / 미국피부과학회 AAD 'Tips for healthy hair')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#샴푸 #머리감기 #두피관리 #비듬 #지성두피 #남자헤어 #남자머리 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“샴푸 매일 VS\n이틀에 한 번”",
+    "sub": "두피 연구는 이쪽 손 들었다",
+    "big": "WASH",
+    "emoji": "🚿",
+    "emoji2": "🫧",
+    "photo_prompt": "A clean modern bathroom shower corner with steam, a plain white unlabeled shampoo bottle on a stone shelf and soap foam on the tiles, soft warm light, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 어느 쪽?",
+    "a_title": "매일",
+    "a_lines": [
+     "기름 덜 껴",
+     "냄새 덜 남"
+    ],
+    "a_res": "개운파",
+    "a_emoji": "🚿",
+    "b_title": "격일",
+    "b_lines": [
+     "두피 건조?",
+     "덜 상할 듯"
+    ],
+    "b_res": "아끼자파",
+    "b_emoji": "📅"
+   },
+   {
+    "type": "stat",
+    "title": "'머리 잘된 날' 주당",
+    "emoji": "💇",
+    "bars": [
+     [
+      "주 2회 이하 감기",
+      3,
+      "3일 미만",
+      true
+     ],
+     [
+      "매일 감기",
+      5,
+      "5일 이상",
+      false
+     ]
+    ],
+    "note": "Punyani 외, Skin Appendage Disord(2021) · 중국 성인 1,500명 · P&G 지원"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 두피대로",
+    "items": [
+     [
+      "기름진 직모",
+      "매일",
+      "미국피부과학회도 매일 권장.",
+      "🚿"
+     ],
+     [
+      "비듬·가려움",
+      "↓",
+      "자주 감을수록 각질·가려움 줄어.",
+      "🫧"
+     ],
+     [
+      "샴푸는 두피에만",
+      "",
+      "머리끝은 거품만 흘려.",
+      "🧴"
+     ],
+     [
+      "곱슬·건조 모발",
+      "필요할 때",
+      "매일 안 감아도 OK.",
+      "💇"
+     ]
+    ],
+    "note": "AAD 'Tips for healthy hair' · Skin Appendage Disord(2021)"
+   },
+   {
+    "type": "cta",
+    "headline": "기름지면\n매일 감아",
+    "sub": "저장 🔖 하고 친구 태그\n두피는 매일, 끝은 살살",
+    "emoji": "🚿"
+   }
+  ]
+ },
+ {
+  "id": "03_glycerin_guide",
+  "caption": "스킨·로션 성분표 앞쪽에 꼭 있는 '글리세린'. 흔해서 무시했지?\n싸고 흔한데 보습 근거는 제일 탄탄한 성분이다.\n\n✔️ 정체: 공기와 피부 속 수분을 끌어와 붙잡는 습윤제. 원래 피부 각질층에도 있는 성분으로, 피부 수분·장벽 기능에 관여한다. 연구에서 손상된 피부 장벽의 회복을 빠르게 했다\n✔️ 수치: 20% 글리세린 크림을 10일 바른 이중맹검 비교(17명)에서 피부 수분도가 크림 베이스만 바른 쪽보다 유의하게 올라갔다\n✔️ 손소독제 속 글리세린: WHO 손소독제 처방엔 글리세린이 들어간다(1.45%). 중환자실 의료진 연구에서 글리세린을 아예 뺀 제품은 손 피부 상태가 확실히 나빴다 → 손소독제 자주 쓰면 글리세린 든 걸로\n✔️ 쓰는 법: 샤워 직후 물기 있을 때 바르고, 로션보다 크림·연고로 마무리(미국피부과학회 건조 피부 팁)\n\n성분표 안 보고 제품 사는 친구 태그 🫵\n저장해두고 오늘 쓰는 로션 성분표 확인 🔖\n\n(출처: Fluhr JW, Darlenski R, Surber C. 'Glycerol and the skin: holistic approach to its origin and functions', Br J Dermatol 159(1):23-34(2008) / Fluhr JW 외, 'Glycerol accelerates recovery of barrier function in vivo', Acta Derm Venereol 79:418-421(1999) / Breternitz M 외, 'The influence of a cream containing 20% glycerin and its vehicle on skin barrier properties', Int J Cosmet Sci(2008) / Menegueti MG 외, 'Glycerol content within the WHO ethanol-based handrub formulation', Antimicrob Resist Infect Control 8:109(2019) / 미국피부과학회 AAD 'Dermatologists' tips for relieving dry skin')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#글리세린 #보습 #성분정리 #건성피부 #겨울피부 #손소독제 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“제일 흔한 글리세린,\n보습은 에이스”",
+    "sub": "싸고 흔한데 근거는 탄탄",
+    "big": "GLY",
+    "emoji": "💧",
+    "emoji2": "🧴",
+    "photo_prompt": "A small clear unlabeled glass bottle of thick transparent liquid next to a white ceramic dish on a bathroom counter, water droplets on the surface, soft morning daylight, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "글리세린이 뭐야?",
+    "items": [
+     [
+      "수분 끌어오는 습윤제",
+      "",
+      "공기·피부 속 물을 붙잡아.",
+      "💧"
+     ],
+     [
+      "원래 피부에도 있어",
+      "천연",
+      "각질층 수분·장벽에 관여.",
+      "✨"
+     ],
+     [
+      "장벽 회복 도움",
+      "연구",
+      "손상된 장벽 회복이 빨라져.",
+      "🧱"
+     ]
+    ],
+    "note": "Fluhr 외, Br J Dermatol(2008) · Acta Derm Venereol(1999)"
+   },
+   {
+    "type": "versus",
+    "title": "손소독제 속 글리세린",
+    "a_title": "있음",
+    "a_lines": [
+     "WHO 처방",
+     "손 덜 거칠"
+    ],
+    "a_res": "피부 점수 OK",
+    "a_emoji": "🤲",
+    "b_title": "없음",
+    "b_lines": [
+     "알코올만",
+     "더 거칠어"
+    ],
+    "b_res": "피부 점수↓",
+    "b_emoji": "🧯",
+    "note": "Menegueti 외, Antimicrob Resist Infect Control(2019) · ICU 의료진 연구"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "물기 있을 때",
+      "샤워 직후",
+      "촉촉할 때 바르기.",
+      "💦"
+     ],
+     [
+      "크림으로 마무리",
+      "",
+      "로션보다 크림·연고가 보습↑.",
+      "🔒"
+     ],
+     [
+      "손소독제도 골라",
+      "",
+      "글리세린 든 걸로.",
+      "🤲"
+     ],
+     [
+      "20% 크림 10일",
+      "연구",
+      "피부 수분도 유의하게↑.",
+      "📈"
+     ]
+    ],
+    "note": "AAD 건조 피부 팁 · Breternitz 외, Int J Cosmet Sci(2008, 17명)"
+   },
+   {
+    "type": "cta",
+    "headline": "흔하다고\n무시 말자",
+    "sub": "저장 🔖 하고 친구 태그\n물기 있을 때 바르기",
+    "emoji": "💧"
+   }
+  ]
+ }
+]
