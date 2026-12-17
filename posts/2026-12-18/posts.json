@@ -1,0 +1,345 @@
+[
+ {
+  "id": "01_late_night_snack_acne",
+  "caption": "밤새 게임하면서, 야근하면서 집어먹는 감튀·콜라·도넛.\n다음 주에 올라오는 여드름, 그 야식이 원인일 수 있다.\n\n✔️ 왜: 혈당을 빠르게 올리는 음식(고혈당 음식)은 염증과 피지를 늘려 여드름을 부를 수 있다는 게 미국피부과학회 설명. 대표 음식은 흰빵·흰쌀밥·감자칩·감튀·도넛·밀크셰이크 같은 단 음료\n✔️ 실제 실험: 한국 20~27세 32명이 10주, 호주 15~25세 남자 43명이 12주 동안 저혈당 식단을 했더니 평소대로 먹은 쪽보다 여드름이 유의하게 줄었다. 미국에서 체중감량용 저혈당 식단을 한 2,258명 중 87%가 여드름이 줄었다고 답했고 91%는 여드름 약을 덜 썼다(자가보고)\n✔️ 바꾸는 법: 야식은 견과류·채소처럼 혈당 덜 올리는 걸로, 흰쌀은 잡곡·콩·통귀리로, 단 음료는 끊기. 연구자는 빠르면 4주, 길면 12주는 봐야 한다고 말한다\n\n※ 식단과 여드름의 연관이 없다는 연구도 있어요. 여드름이 심하면 피부과 진료를 받으세요.\n\n밤샘 겜 메이트·야근 동기 태그 🫵\n저장해두고 오늘 야식부터 바꿔보기 🔖\n\n(출처: 미국피부과학회 AAD 'Can the right diet get rid of acne?' · 'Growing evidence suggests possible link between diet and acne' / Kwon HH 외, Acta Derm Venereol 92(3):241-246(2012) / Smith RN 외, Am J Clin Nutr 86(1):107-115(2007) / MDedge Dermatology 'Cut simple carbs to clear acne')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#여드름 #야식 #혈당 #게이머 #야근 #남자여드름 #남자피부관리 #남자스킨케어 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[겜·야근 × 피부]",
+    "headline": "“밤샘 야식,\n여드름 부른다”",
+    "sub": "혈당 튀는 감튀·콜라가 범인",
+    "big": "SNACK",
+    "emoji": "🍟",
+    "emoji2": "🥤",
+    "photo_prompt": "A dark room lit only by a glowing computer monitor, a desk with a paper tray of french fries and a plain unlabeled paper cup of cola beside a keyboard, late night mood, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "왜 여드름?",
+    "items": [
+     [
+      "혈당 급상승",
+      "",
+      "혈당이 튀면 염증·피지가 늘 수 있어.",
+      "📈"
+     ],
+     [
+      "고혈당 음식",
+      "",
+      "흰빵·흰쌀밥·감튀·도넛·단 음료.",
+      "🍩"
+     ],
+     [
+      "밤샘 야식",
+      "",
+      "게임하며 집어먹는 게 딱 이 조합.",
+      "🎮"
+     ]
+    ],
+    "note": "미국피부과학회(AAD) · 연관 없다는 연구도 있음"
+   },
+   {
+    "type": "stat",
+    "title": "저혈당 식단 했더니",
+    "emoji": "📉",
+    "bars": [
+     [
+      "여드름 줄었다",
+      87,
+      "87%",
+      false
+     ],
+     [
+      "여드름 약 덜 썼다",
+      91,
+      "91%",
+      false
+     ]
+    ],
+    "note": "AAD 인용 · 미국 2,258명, 체중감량용 저혈당 식단 · 자가보고"
+   },
+   {
+    "type": "steps",
+    "title": "실제 실험",
+    "items": [
+     [
+      "한국 20대 32명",
+      "10주",
+      "평소 식단보다 여드름 유의하게↓",
+      "🥗"
+     ],
+     [
+      "호주 남자 43명",
+      "12주",
+      "저혈당 식단 쪽 여드름 유의하게↓",
+      "🔬"
+     ]
+    ],
+    "note": "Kwon 외, Acta Derm Venereol(2012) · Smith 외, Am J Clin Nutr(2007)"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 바꿔",
+    "items": [
+     [
+      "감튀 대신 견과",
+      "",
+      "야식은 혈당 덜 올리는 걸로.",
+      "🥜"
+     ],
+     [
+      "흰쌀 → 잡곡",
+      "",
+      "현미·콩·통귀리로 바꾸기.",
+      "🍚"
+     ],
+     [
+      "단 음료 끊기",
+      "",
+      "콜라·밀크셰이크가 대표 고혈당.",
+      "🥤"
+     ],
+     [
+      "최소 몇 주",
+      "4~12주",
+      "효과 보는 데 시간 걸려.",
+      "⏱️"
+     ]
+    ],
+    "note": "AAD · MDedge Dermatology · 여드름이 심하면 피부과 진료"
+   },
+   {
+    "type": "cta",
+    "headline": "야식이\n여드름 된다",
+    "sub": "저장 🔖 하고 겜 메이트 태그\n감튀 대신 견과",
+    "emoji": "🎮"
+   }
+  ],
+  "narration": [
+   "[excited] 밤샘 야식, 그거 여드름 부른다!",
+   "혈당 튀는 감튀, 콜라가 범인이야!",
+   "[emphatic] 왜 여드름이 날까?",
+   "혈당이 확 오르면, 염증이랑 피지가 늘 수 있어.",
+   "흰빵, 흰쌀밥, 감튀, 도넛, 단 음료!",
+   "게임하면서 집어먹는 게 딱 이 조합이야.",
+   "[emphatic] 저혈당 식단으로 바꿨더니?",
+   "구십일 퍼센트가 여드름 약을 덜 썼어!",
+   "[emphatic] 실제 실험도 있어.",
+   "한국 이십대 삼십이 명, 십 주 만에 여드름이 줄었어.",
+   "호주 남자 사십삼 명도, 십이 주 만에 줄었어!",
+   "[emphatic] 이렇게 바꿔!",
+   "야식은 감튀 대신 견과류.",
+   "흰쌀 대신 잡곡으로.",
+   "콜라 같은 단 음료는 끊고.",
+   "효과는 최소 사 주에서 십이 주는 봐야 해.",
+   "[excited] 야식이 여드름 된다!",
+   "[excited] 저장하고 겜 메이트 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_bar_soap_vs_body_wash_balance",
+  "caption": "샤워할 때 고체 비누 VS 바디워시. 너는 어느 쪽?\n뽀득한 비누파 많지? 피부 pH 연구는 반대쪽 손을 들었다.\n\n✔️ 건강한 피부는 약산성: 330명의 팔 피부를 잰 연구에서 원래 피부 pH는 평균 4.7 정도로 추정됐고, pH 5 아래인 피부가 장벽 기능·보습이 더 좋고 각질이 덜했다\n✔️ 비누는 알칼리: 세정제 33종을 잰 연구에서 고체 비누는 평균 pH 10.3, 합성 세정제(신데트)는 평균 pH 6.0이었다\n✔️ 회복 시간 차이: 같은 연구팀 실험에서 비누로 씻은 피부는 6시간이 지나도 원래 pH로 돌아오지 않았고, pH 6 샤워젤은 처음에 올랐다가 4시간쯤 뒤 돌아왔다\n✔️ 결론: 비누파라면 '약산성' 또는 '중성'이라고 적힌 세정바(신데트 바)로. 일반 비누는 손·발 정도로만\n\n※ 팔 피부 측정 결과이고 제품마다 pH는 달라요. 피부질환이 있으면 피부과 상담을 받으세요.\n\n아직도 빨래비누로 세수하는 친구 태그 🫵\n저장해두고 오늘 샤워할 때 라벨 확인 🔖\n\n(출처: Lambers H 외, 'Natural skin surface pH is on average below 5, which is beneficial for its resident flora', Int J Cosmet Sci 28(5):359-370(2006) / 'Exploring pH levels and environmental impacts on handwash products in Riyadh, Saudi Arabia', J Family Med Prim Care 13(1):230-234(2024))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#비누 #바디워시 #약산성 #피부pH #샤워루틴 #건성피부 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“고체 비누 VS\n바디워시”",
+    "sub": "피부 pH는 이쪽 손 들었다",
+    "big": "pH",
+    "emoji": "🧼",
+    "emoji2": "🫧",
+    "photo_prompt": "A bathroom sink counter with a plain white bar of soap on a wooden soap dish next to a plain unlabeled white pump bottle, soft daylight, water droplets, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 어느 쪽?",
+    "a_title": "비누",
+    "a_lines": [
+     "뽀득 개운",
+     "싸고 오래"
+    ],
+    "a_res": "비누파",
+    "a_emoji": "🧼",
+    "b_title": "워시",
+    "b_lines": [
+     "거품 풍성",
+     "향도 좋아"
+    ],
+    "b_res": "바디워시파",
+    "b_emoji": "🧴"
+   },
+   {
+    "type": "stat",
+    "title": "pH 비교",
+    "emoji": "🧪",
+    "bars": [
+     [
+      "건강한 피부",
+      4.7,
+      "pH 4.7",
+      true
+     ],
+     [
+      "합성 세정제 평균",
+      6.0,
+      "pH 6.0",
+      false
+     ],
+     [
+      "고체 비누 평균",
+      10.3,
+      "pH 10.3",
+      false
+     ]
+    ],
+    "note": "Lambers 외, Int J Cosmet Sci(2006) · 세정제 33종, J Family Med Prim Care(2024)"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 회복 시간",
+    "items": [
+     [
+      "일반 비누",
+      "6시간+",
+      "6시간 지나도 pH 원상복귀 X.",
+      "🧼"
+     ],
+     [
+      "pH 6 샤워젤",
+      "4시간",
+      "올랐다가 4시간쯤 돌아와.",
+      "🧴"
+     ],
+     [
+      "pH 5 아래 피부",
+      "",
+      "장벽·보습 좋고 각질 덜해.",
+      "🛡️"
+     ],
+     [
+      "비누파라면",
+      "약산성",
+      "'약산성·중성' 세정바로.",
+      "🫧"
+     ]
+    ],
+    "note": "Lambers 외, Int J Cosmet Sci 28:359(2006) · 팔 피부 측정"
+   },
+   {
+    "type": "cta",
+    "headline": "비누 쓸 거면\n약산성으로",
+    "sub": "저장 🔖 하고 비누파 친구 태그\n라벨에 '약산성' 확인",
+    "emoji": "🧼"
+   }
+  ]
+ },
+ {
+  "id": "03_peptide_guide",
+  "caption": "크림 이름에 요즘 꼭 붙는 '펩타이드'. 정확히 뭔지 알아?\n종류 3개랑 연구 수준만 알면 낚이지 않는다.\n\n✔️ 정체: 아미노산이 몇 개 이어진 짧은 단백질 조각. 피부에서 어떤 일을 하느냐로 나뉜다. ① 신호 펩타이드: 콜라겐·엘라스틴 만들라고 신호 ② 구리 펩타이드: 구리를 실어 날라 회복·콜라겐 생성을 도움 ③ 표정주름용 펩타이드: 근육 수축 신호를 줄이는 쪽\n✔️ 연구: 35~55세 93명이 신호 펩타이드(3ppm) 보습크림을 12주 바른 이중맹검 연구에서 위약 크림보다 주름·잔주름이 유의하게 개선됐고 자극 문제는 없었다\n✔️ 한계: 분자가 커서 피부 속으로 잘 안 들어가는 게 최대 약점. 2025년 리뷰도 실험실 결과가 대부분이고 사람 대상 임상은 적다고 정리했다\n✔️ 쓰는 법: 레티놀이 따가우면 대안으로, 보습크림 형태로 12주는 꾸준히. '주름 삭제'가 아니라 잔주름 개선 정도로 기대하기\n\n성분표에 펩타이드 있으면 비싼 줄 아는 친구 태그 🫵\n저장해두고 다음 크림 살 때 체크 🔖\n\n(출처: Robinson LR 외, 'Topical palmitoyl pentapeptide provides improvement in photoaged human facial skin', Int J Cosmet Sci 27(3):155-160(2005) / Pintea A 외, 'Peptides: Emerging Candidates for the Prevention and Treatment of Skin Senescence: A Review', Biomolecules 15(1):88(2025))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#펩타이드 #펩타이드크림 #성분정리 #안티에이징 #잔주름 #레티놀 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“펩타이드 크림,\n뭐가 다른데?”",
+    "sub": "종류 3개만 알면 끝",
+    "big": "PEP",
+    "emoji": "🧬",
+    "emoji2": "🧪",
+    "photo_prompt": "A minimalist bathroom shelf with a small plain white unlabeled cream jar and a clear glass dropper bottle on a light stone surface, soft morning light, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "펩타이드가 뭐야?",
+    "items": [
+     [
+      "아미노산 사슬",
+      "",
+      "짧은 단백질 조각. 피부에 신호를 줘.",
+      "🧬"
+     ],
+     [
+      "신호 펩타이드",
+      "콜라겐",
+      "콜라겐 만들라고 신호.",
+      "✨"
+     ],
+     [
+      "구리 펩타이드",
+      "운반",
+      "구리 실어 날라 회복 도와.",
+      "🧪"
+     ],
+     [
+      "표정주름용",
+      "",
+      "근육 수축 신호를 줄이는 쪽.",
+      "😬"
+     ]
+    ],
+    "note": "Pintea 외, Biomolecules 15(1):88(2025) 리뷰"
+   },
+   {
+    "type": "steps",
+    "title": "연구는?",
+    "items": [
+     [
+      "35~55세 93명",
+      "12주",
+      "잔주름 유의하게 개선(위약 대비).",
+      "📈"
+     ],
+     [
+      "약점: 흡수",
+      "",
+      "분자가 커서 침투가 약해.",
+      "🧱"
+     ],
+     [
+      "임상 아직 적음",
+      "",
+      "대부분 실험실 결과야.",
+      "🔬"
+     ]
+    ],
+    "note": "Robinson 외, Int J Cosmet Sci 27(3):155(2005) · 이중맹검"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "레티놀 따가우면",
+      "대안",
+      "연구에서 자극 문제 없었어.",
+      "🙂"
+     ],
+     [
+      "보습크림 형태로",
+      "",
+      "연구도 보습크림에 넣어 썼어.",
+      "🧴"
+     ],
+     [
+      "최소 12주",
+      "",
+      "연구 기간이 12주. 꾸준히.",
+      "⏱️"
+     ],
+     [
+      "기대치 조절",
+      "",
+      "주름 삭제 X, 잔주름 개선.",
+      "🎯"
+     ]
+    ],
+    "note": "Robinson 외(2005) · Pintea 외(2025)"
+   },
+   {
+    "type": "cta",
+    "headline": "펩타이드는\n꾸준함이 답",
+    "sub": "저장 🔖 하고 친구 태그\n12주는 써보기",
+    "emoji": "🧬"
+   }
+  ]
+ }
+]
