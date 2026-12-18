@@ -1,0 +1,337 @@
+[
+ {
+  "id": "01_flight_uva_dry_skin",
+  "caption": "연말 해외여행, 출장 비행기 탈 때 선크림 바르는 사람?\n조종석에서 잰 연구에선 3만 피트 1시간 비행이 태닝기 20분과 맞먹는 UVA였다.\n\n✔️ UVA: 미국 UCSF 연구팀이 비행 중 조종석에서 자외선을 쟀더니, 3만 피트(약 9km)에서 56.6분 비행하면 태닝기 20분과 같은 양의 UVA를 받았다. 지상 127 → 3만 피트 242μW/㎠로 약 2배. 비행기 창은 UVB는 거의 막지만 UVA는 통과한다\n✔️ 건조: 장거리 비행 측정 연구에서 기내 습도는 이륙 2시간 안에 10% 아래로 떨어졌고, 볼 피부 수분은 최대 37%까지 줄었다\n✔️ 이렇게 타: 창가석이면 해 드는 쪽 가림막 내리기, SPF30 이상 선크림은 장거리면 2시간마다 덧바르기, 보습크림 두껍게, AHA·BHA·레티놀은 비행 24~48시간 전부터 쉬기\n\n※ 조종석 측정 결과로 승객석 노출량은 좌석·창 가림 여부에 따라 달라요. 조종사·승무원의 흑색종 발생률이 일반인의 약 2배라는 19개 연구 분석도 있습니다.\n\n출장 잦은 동기·여행 메이트 태그 🫵\n저장해두고 다음 비행 때 꺼내보기 🔖\n\n(출처: Sanlorenzo M 외, 'The Risk of Melanoma in Pilots and Cabin Crew: UV Measurements in Flying Airplanes', JAMA Dermatol 151(4):450-452(2015) / Guéhenneux S 외, 'Skin surface hydration decreases rapidly during long distance flights', Skin Res Technol 18(2):238-240(2012) / Ohio State Wexner Medical Center 'Sun damage and air travel'(2026) / Irish News 'What happens to your skin on a flight' 피부과 전문의 Bernard Ho 인터뷰)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#비행기 #해외여행 #출장 #자외선 #선크림 #기내건조 #남자피부관리 #남자스킨케어 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[출장·여행 × 피부]",
+    "headline": "“비행기 1시간,\n태닝기 20분급”",
+    "sub": "조종석 UVA 측정 결과, 창가석도 주의",
+    "big": "UVA",
+    "emoji": "✈️",
+    "emoji2": "☀️",
+    "photo_prompt": "View from an airplane window seat above bright white clouds with strong sunlight streaming in onto an empty seat armrest, a small plain unlabeled travel tube on the tray table, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "3만 피트 올라가면 UVA",
+    "emoji": "☀️",
+    "bars": [
+     [
+      "지상",
+      127,
+      "127",
+      true
+     ],
+     [
+      "3만 피트 조종석",
+      242,
+      "242 (약 2배)",
+      false
+     ]
+    ],
+    "note": "단위 μW/㎠ · Sanlorenzo 외, JAMA Dermatol 151(4):450(2015)"
+   },
+   {
+    "type": "steps",
+    "title": "왜 피부에 안 좋아?",
+    "items": [
+     [
+      "창은 UVA 통과",
+      "UVB만↓",
+      "UVB는 거의 막아도 UVA는 들어와.",
+      "🪟"
+     ],
+     [
+      "습도 10% 아래",
+      "2시간",
+      "이륙 2시간 안에 10% 밑으로.",
+      "💧"
+     ],
+     [
+      "볼 수분 -37%",
+      "",
+      "장거리 비행 중 볼 수분 최대 37%↓.",
+      "😖"
+     ]
+    ],
+    "note": "Sanlorenzo 외(2015) · Guéhenneux 외, Skin Res Technol 18(2):238(2012)"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 타",
+    "items": [
+     [
+      "창가면 가림막",
+      "",
+      "해 드는 쪽 창은 내리기.",
+      "🕶️"
+     ],
+     [
+      "선크림 덧바르기",
+      "2시간",
+      "SPF30+, 장거리면 기내에서 또.",
+      "🧴"
+     ],
+     [
+      "보습크림 두껍게",
+      "",
+      "탑승 전·기내에서 수분 잠그기.",
+      "💧"
+     ],
+     [
+      "각질제거 쉬기",
+      "24~48h",
+      "AHA·BHA·레티놀은 비행 전 쉬기.",
+      "🧳"
+     ]
+    ],
+    "note": "OSU Wexner Medical Center(2026) · 피부과 전문의 Bernard Ho(Irish News)"
+   },
+   {
+    "type": "cta",
+    "headline": "비행기에서도\n선크림 발라",
+    "sub": "저장 🔖 하고 출장 동기 태그\n창가석이면 가림막",
+    "emoji": "✈️"
+   }
+  ],
+  "narration": [
+   "[excited] 비행기 한 시간, 태닝기 이십 분급이다!",
+   "조종석에서 잰 결과야. 창가석도 조심해!",
+   "[emphatic] 삼만 피트 올라가면 자외선 A가?",
+   "지상보다 거의 두 배!",
+   "[emphatic] 왜 피부에 안 좋을까?",
+   "비행기 창은 자외선 B는 막아도, A는 통과해.",
+   "기내 습도는 이륙 두 시간 안에 십 퍼센트 밑으로!",
+   "볼 수분이 최대 삼십칠 퍼센트 줄었어.",
+   "[emphatic] 그러니까 이렇게 타!",
+   "창가석이면 해 드는 쪽 가림막 내리고.",
+   "선크림은 장거리면 두 시간마다 덧발라.",
+   "보습크림은 두껍게 발라서 수분 잠그고.",
+   "각질제거, 레티놀은 비행 하루 이틀 전부터 쉬어.",
+   "[excited] 비행기에서도 선크림 발라!",
+   "[excited] 저장하고 출장 동기 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_wool_knit_vs_fleece_balance",
+  "caption": "겨울 데이트룩, 울 니트 VS 기모 맨투맨. 너는 어느 쪽?\n니트 입으면 따가워서 못 입는다는 사람, 울 알레르기가 아니라 '털 굵기' 문제일 수 있다.\n\n✔️ 따가운 이유: 니트 표면에 튀어나온 굵은 섬유 끝이 피부를 찌르는 것. 호주 울 교육자료(Woolwise)는 약 30~32㎛보다 굵은 섬유 끝이 따가움의 핵심이고, 평균 굵기 22㎛를 넘으면 불편함이 생기기 시작한다고 정리한다\n✔️ 굵기 차이: 니트 상의 착용감 평가에서 평균 20.5㎛ 울은 약 90%가 '괜찮다', 23.5㎛는 약 50%로 떨어졌다. 3㎛ 차이로 절반이 갈린다\n✔️ 결론: 니트파라면 라벨에 '메리노·엑스트라파인·슈퍼파인'(18㎛ 안팎)을 확인. 아토피 피부염 연구에서도 이 굵기(17.5㎛ 이하) 메리노 옷이 쓰였다. 굵은 니트는 면 티를 받쳐 입기\n\n※ 피부가 심하게 가렵거나 발진이 생기면 피부과 상담을 받으세요.\n\n니트 입고 목 벅벅 긁는 친구 태그 🫵\n저장해두고 니트 살 때 라벨 확인 🔖\n\n(출처: Woolwise(Australian Wool Innovation) 'Comfortable next to skin wool' 교육자료 / Fowler JF 외, 'Effects of Merino Wool on Atopic Dermatitis Using Clinical, Quality of Life, and Physiological Outcome Measures', Dermatitis(2019) / Su JC 외, 'Determining Effects of Superfine Sheep wool in INfantile Eczema (DESSINE)', Br J Dermatol 177(1):125-133(2017))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#니트 #메리노울 #겨울코디 #데이트룩 #민감성피부 #피부가려움 #남자패션 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“울 니트 VS\n기모 맨투맨”",
+    "sub": "니트가 따가운 진짜 이유",
+    "big": "WOOL",
+    "emoji": "🧶",
+    "emoji2": "🧥",
+    "photo_prompt": "A neatly folded chunky cream wool knit sweater next to a folded plain grey fleece sweatshirt on a wooden bench, warm winter window light, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "겨울 데이트룩?",
+    "a_title": "니트",
+    "a_lines": [
+     "분위기 남자",
+     "근데 따가워"
+    ],
+    "a_res": "니트파",
+    "a_emoji": "🧶",
+    "b_title": "기모",
+    "b_lines": [
+     "편하고 따뜻",
+     "대신 캐주얼"
+    ],
+    "b_res": "맨투맨파",
+    "b_emoji": "👕"
+   },
+   {
+    "type": "steps",
+    "title": "따가운 건 굵기 탓",
+    "items": [
+     [
+      "알레르기 아님",
+      "",
+      "튀어나온 털 끝이 피부를 찔러.",
+      "📏"
+     ],
+     [
+      "30㎛ 넘는 털",
+      "주범",
+      "굵은 섬유 끝이 따가움 핵심.",
+      "🔬"
+     ],
+     [
+      "평균 22㎛ 넘으면",
+      "",
+      "이때부터 불편함 시작.",
+      "😖"
+     ]
+    ],
+    "note": "Woolwise(Australian Wool Innovation) 교육자료"
+   },
+   {
+    "type": "stat",
+    "title": "'안 따갑다' 비율",
+    "emoji": "🧶",
+    "bars": [
+     [
+      "평균 20.5㎛ 울",
+      90,
+      "약 90%",
+      false
+     ],
+     [
+      "평균 23.5㎛ 울",
+      50,
+      "약 50%",
+      false
+     ]
+    ],
+    "note": "Woolwise · 니트 상의 착용감 평가 · 3㎛ 차이로 절반이 갈림"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 이렇게 골라",
+    "items": [
+     [
+      "라벨 확인",
+      "메리노",
+      "메리노·엑스트라파인 표기.",
+      "🏷️"
+     ],
+     [
+      "18㎛ 안팎",
+      "슈퍼파인",
+      "아토피 연구에도 쓰인 굵기.",
+      "🐑"
+     ],
+     [
+      "굵은 니트면",
+      "면 이너",
+      "면 티 받쳐 입기.",
+      "👕"
+     ]
+    ],
+    "note": "Fowler 외, Dermatitis(2019) · Su 외, Br J Dermatol 177:125(2017)"
+   },
+   {
+    "type": "cta",
+    "headline": "니트는\n굵기가 답",
+    "sub": "저장 🔖 하고 니트파 친구 태그\n라벨에 메리노 확인",
+    "emoji": "🧶"
+   }
+  ]
+ },
+ {
+  "id": "03_squalane_guide",
+  "caption": "오일인데 모공 안 막는다는 '스쿠알란'. 정체가 뭔지 알아?\n원래 네 피지 속에 들어 있는 성분이랑 형제다.\n\n✔️ 정체: 사람 피지의 평균 12%(10~14%)가 스쿠알렌. 피부가 직접 만드는 기름이다. 그런데 스쿠알렌은 자외선 등에 산화되기 쉽고, 산화물이 모공을 막는다는 보고가 있다\n✔️ 스쿠알란(a)은 스쿠알렌(e)에 수소를 붙여 안 상하게 만든 안정형. 모공을 막지 않는(논코메도제닉) 성분이라 지성 피부도 쓸 수 있고, 수분이 날아가지 않게 위를 덮어준다. 피부가 만드는 스쿠알렌은 나이 들수록 줄어든다\n✔️ 쓰는 법: 가벼운 것(토너·세럼) 먼저, 스쿠알란은 그 위에 몇 방울. 낮 보습제 대신 쓰거나 크림에 섞어도 된다. 향료·색소 같은 다른 첨가물은 트러블 원인이 될 수 있으니 성분표 확인\n\n얼굴에 오일은 무조건 안 된다는 친구 태그 🫵\n저장해두고 겨울 보습템 고를 때 체크 🔖\n\n(출처: Pappas A, 'Epidermal surface lipids', Dermato-Endocrinology 1(2):72-76(2009) / Cleveland Clinic 'Squalane: What It Is and Why It's in Your Skin Care' 피부과 전문의 Alok Vij(2022))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#스쿠알란 #페이스오일 #보습 #성분정리 #건성피부 #지성피부 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“스쿠알란,\n내 피지 속 성분”",
+    "sub": "오일인데 모공 안 막는 이유",
+    "big": "SQ",
+    "emoji": "💧",
+    "emoji2": "🫒",
+    "photo_prompt": "A clear glass dropper bottle with golden transparent oil and a single oil drop falling onto a smooth light stone surface, a small olive branch beside it, soft morning light, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "피지 성분 비율",
+    "emoji": "💧",
+    "bars": [
+     [
+      "트리글리세라이드",
+      45,
+      "45%",
+      true
+     ],
+     [
+      "왁스 에스테르",
+      25,
+      "25%",
+      true
+     ],
+     [
+      "스쿠알렌",
+      12,
+      "12%",
+      false
+     ]
+    ],
+    "note": "평균값 · Pappas, Dermato-Endocrinology 1(2):72(2009)"
+   },
+   {
+    "type": "steps",
+    "title": "스쿠알렌 vs 스쿠알란",
+    "items": [
+     [
+      "스쿠알렌(e)",
+      "피지",
+      "피부가 직접 만드는 기름.",
+      "💧"
+     ],
+     [
+      "산화되면 문제",
+      "",
+      "산화물이 모공 막는다는 보고.",
+      "☀️"
+     ],
+     [
+      "스쿠알란(a)",
+      "안정형",
+      "수소 붙여 안 상하게 만든 것.",
+      "🧪"
+     ],
+     [
+      "나이 들면 감소",
+      "",
+      "피부가 만드는 양이 줄어 건조.",
+      "🌙"
+     ]
+    ],
+    "note": "Pappas(2009) · Cleveland Clinic, 피부과 전문의 Alok Vij(2022)"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "가벼운 것 먼저",
+      "",
+      "토너·세럼 → 스쿠알란 순서.",
+      "🧴"
+     ],
+     [
+      "몇 방울로 덮기",
+      "",
+      "크림 대신 또는 크림에 섞어.",
+      "🤲"
+     ],
+     [
+      "지성도 OK",
+      "논코메도",
+      "모공 안 막는 성분.",
+      "👍"
+     ],
+     [
+      "첨가물 확인",
+      "",
+      "향료·색소는 트러블 원인 될 수도.",
+      "🏷️"
+     ]
+    ],
+    "note": "Cleveland Clinic(2022)"
+   },
+   {
+    "type": "cta",
+    "headline": "건조하면\n스쿠알란",
+    "sub": "저장 🔖 하고 친구 태그\n세럼 다음에 한 겹",
+    "emoji": "💧"
+   }
+  ]
+ }
+]
