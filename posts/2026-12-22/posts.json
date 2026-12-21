@@ -1,0 +1,201 @@
+[
+ {
+  "id": "01_workout_flush_rosacea",
+  "caption": "운동만 하면 얼굴이 시뻘게지고, 샤워하고 나서도 볼·코 붉은기가 안 빠진다면?\n그냥 열 많은 체질이 아니라 '주사(로사세아, 흔히 딸기코)' 신호일 수 있다.\n\n✔️ 숫자: 미국 로사세아학회(NRS) 설문에서 주사 환자 83%가 운동 후 악화를 겪었다고 답했다. 악화 종목은 러닝 41%, 걷기 37%, 자전거 28%, 웨이트 18% 순\n✔️ 의심 신호: 쉽게 확 달아오름, 볼·코 붉은기가 계속 남음, 실핏줄이 비침, 화장품만 발라도 화끈·따가움(미국피부과학회)\n✔️ 운동은 계속하되: 강도 낮추기(설문에서 가장 많이 쓴 방법, 51%), 에어컨 되는 서늘한 곳·시간대, 찬물 적신 수건을 목에, 운동을 짧게 나누기. 겨울엔 뜨거운 샤워·뜨거운 음료·찬바람(목도리로 눈 밑까지, 울은 피하기)도 조심하고 SPF30 이상 선크림 매일\n\n※ 주사 진단과 치료는 피부과 전문의 상담 후 결정하세요.\n\n운동 끝나면 얼굴 시뻘건 헬스 메이트 태그 🫵\n저장해두고 운동 전에 체크 🔖\n\n(출처: National Rosacea Society 운동 설문(환자 561명)·라이프스타일 팁(환자 1,261명 설문 83%) / American Academy of Dermatology 'How to prevent rosacea flare-ups')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#헬스 #러닝 #운동 #홍조 #안면홍조 #주사피부염 #딸기코 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[운동 × 피부]",
+    "headline": "“운동하면 시뻘건 얼굴,\n딸기코 신호일 수도”",
+    "sub": "주사 환자 83%가 운동 후 더 빨개진다",
+    "big": "FLUSH",
+    "emoji": "🏃",
+    "emoji2": "🔥",
+    "photo_prompt": "A modern gym at night with a treadmill and dumbbells under warm moody lights, a white towel and a cold water bottle with condensation resting on a bench in the foreground, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "이러면 의심해 봐",
+    "items": [
+     ["확 달아오름", "", "열·운동에 얼굴이 쉽게 붉어져.", "🔥"],
+     ["붉은기 지속", "", "볼·코 붉은기가 계속 남아.", "😳"],
+     ["실핏줄 보임", "", "코·볼에 가는 혈관이 비쳐.", "🔍"],
+     ["화끈·따가움", "", "화장품만 발라도 따가워.", "⚠️"]
+    ],
+    "note": "AAD(미국피부과학회) 주사 증상 · 진단은 피부과 전문의에게"
+   },
+   {
+    "type": "stat",
+    "title": "운동 중 악화 종목",
+    "emoji": "🏃",
+    "bars": [
+     ["러닝", 41, "41%", true],
+     ["걷기", 37, "37%", false],
+     ["자전거", 28, "28%", false],
+     ["웨이트", 18, "18%", false]
+    ],
+    "note": "미국 로사세아학회(NRS) 주사 환자 561명 설문"
+   },
+   {
+    "type": "steps",
+    "title": "운동은 이렇게",
+    "items": [
+     ["강도 낮추기", "1위", "설문에서 가장 많이 쓴 방법(51%).", "📉"],
+     ["서늘한 곳에서", "", "에어컨 헬스장, 시원한 시간대.", "❄️"],
+     ["찬 수건 목에", "", "찬물 적신 수건·찬물 병 챙기기.", "🧊"],
+     ["짧게 나누기", "", "운동 시간을 줄이거나 쪼개기.", "⏱️"]
+    ],
+    "note": "NRS 설문 · AAD 'How to prevent rosacea flare-ups'"
+   },
+   {
+    "type": "steps",
+    "title": "겨울엔 이것도",
+    "items": [
+     ["뜨거운 샤워 X", "", "따뜻한 물로, 히터 앞도 피하기.", "🚿"],
+     ["음료는 식혀서", "", "뜨거운 음료의 열이 홍조를 불러.", "☕"],
+     ["목도리로 가리기", "울X", "찬바람 막게 눈 밑까지.", "🧣"],
+     ["선크림 매일", "SPF30+", "몇 분 햇빛에도 확 붉어져.", "🧴"]
+    ],
+    "note": "AAD 'How to prevent rosacea flare-ups'"
+   },
+   {
+    "type": "cta",
+    "headline": "빨간 얼굴 계속되면\n피부과 가봐",
+    "sub": "저장 🔖 하고 헬스 메이트 태그\n진단·치료는 전문의 상담",
+    "emoji": "🏋️"
+   }
+  ],
+  "narration": [
+   "[excited] 운동하면 시뻘건 얼굴, 딸기코 신호일 수도 있어!",
+   "주사 환자 팔십삼 퍼센트가 운동 후에 더 빨개진대.",
+   "[emphatic] 이러면 의심해 봐!",
+   "열이나 운동에 얼굴이 확 달아올라.",
+   "볼이랑 코 붉은기가 계속 남아.",
+   "코랑 볼에 가는 실핏줄이 비쳐.",
+   "화장품만 발라도 화끈하고 따가워.",
+   "[emphatic] 운동 중에 제일 많이 악화되는 종목은?",
+   "러닝이 사십일 퍼센트로 일등!",
+   "[emphatic] 그래도 운동은 이렇게 하면 돼!",
+   "강도 낮추기, 환자들이 제일 많이 쓴 방법이야.",
+   "에어컨 되는 시원한 곳에서 해.",
+   "찬물 적신 수건을 목에 둘러.",
+   "운동은 짧게 나눠서 해.",
+   "[emphatic] 겨울엔 이것도 조심!",
+   "뜨거운 샤워 말고 따뜻한 물로.",
+   "뜨거운 음료는 식혀서 마셔.",
+   "찬바람엔 목도리로 눈 밑까지 가려. 울은 피하고.",
+   "선크림은 에스피에프 삼십 이상, 매일!",
+   "[excited] 빨간 얼굴이 계속되면 피부과 가 봐!",
+   "[excited] 저장하고 헬스 메이트 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_hand_sanitizer_vs_soap_balance",
+  "caption": "손 씻을 때 비누로 박박 VS 손소독제 쓱쓱. 너는 어느 쪽?\n겨울마다 손등이 갈라진다면 미국 질병통제예방센터(CDC)가 말하는 의외의 답이 있다.\n\n✔️ 의외의 사실: CDC는 알코올 손소독제가 비누·물보다 피부 자극과 건조가 덜하다고 안내한다. 단, 알코올 60% 이상 제품을 손 전체에 바르고 마를 때까지(약 20초) 문질러야 한다\n✔️ 비누가 정답인 때: 손이 눈에 보이게 더럽거나 기름졌을 때, 식사 전·화장실 다녀온 뒤, 노로바이러스 같은 장염이 돌 때. 소독제는 모든 균을 죽이지 못하고 농약·중금속 같은 화학물질도 못 지운다. 비누는 20초 이상 문지르기\n✔️ 덤: 어느 쪽이든 씻은 뒤 핸드크림·로션을 바르면 건조를 막는 데 도움이 된다\n\n너는 A? B? 댓글로 💬\n손 갈라진 친구 태그 🫵\n\n(출처: CDC 'Clinical Safety: Hand Hygiene for Healthcare Workers' / CDC 'Hand Hygiene Frequently Asked Questions')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #손씻기 #손소독제 #손건조 #겨울피부 #핸드크림 #남자피부관리 #남자스킨케어 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“손 씻기 비누파\nVS 손소독제파”",
+    "sub": "겨울 손 갈라짐, 의외의 답이 있다",
+    "big": "HANDS",
+    "emoji": "🧼",
+    "emoji2": "🙌",
+    "photo_prompt": "A clean modern bathroom sink with a plain white bar of soap and a small unlabeled clear pump bottle of gel side by side, soft morning light, water droplets on the basin, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "손 뭐로 닦아?",
+    "a_title": "비누",
+    "a_lines": ["물+비누", "20초 박박"],
+    "a_res": "비누파",
+    "a_emoji": "🧼",
+    "b_title": "소독",
+    "b_lines": ["알코올 젤", "마를 때까지"],
+    "b_res": "소독제파",
+    "b_emoji": "🧴"
+   },
+   {
+    "type": "steps",
+    "title": "손 피부엔 의외로",
+    "items": [
+     ["소독제가 덜 건조", "CDC", "비누·물보다 자극·건조가 덜해.", "🧴"],
+     ["알코올 60% 이상", "", "CDC가 권하는 최소 기준.", "🧪"],
+     ["마를 때까지", "20초", "손 전체에 바르고 다 마를 때까지.", "⏱️"]
+    ],
+    "note": "CDC 'Clinical Safety: Hand Hygiene for Healthcare Workers'"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 상황별로",
+    "items": [
+     ["더러우면 비누", "", "흙·기름 묻은 손엔 소독제 X.", "🧼"],
+     ["식사 전·화장실 후", "비누", "이땐 비누로 20초 이상.", "🚻"],
+     ["장염 돌 땐 비누", "노로", "노로바이러스엔 비누·물.", "🦠"],
+     ["씻고 핸드크림", "", "로션·크림이 건조를 막아줘.", "💧"]
+    ],
+    "note": "CDC 의료진 손위생 지침 · CDC Hand Hygiene FAQ"
+   },
+   {
+    "type": "cta",
+    "headline": "평소엔 소독제\n더러우면 비누",
+    "sub": "저장 🔖 하고 손 갈라진 친구 태그\n댓글로 너는 A? B?",
+    "emoji": "🙌"
+   }
+  ]
+ },
+ {
+  "id": "03_arbutin_guide",
+  "caption": "여드름 자국·잡티 미백 화장품 성분표에 자주 보이는 '알부틴(Arbutin)'.\n같은 알부틴인데 알파냐 베타냐에 따라 EU 안전 한도가 2%와 7%로 다르다.\n\n✔️ 정체: 멜라닌을 만드는 효소(티로시나아제)를 억제하는 성분. 베어베리 잎·배 등 식물에 들어 있고, 국내에선 '피부 미백에 도움을 주는' 기능성 고시 성분이다\n✔️ 한도: EU 소비자안전과학위원회(SCCS, 2023)는 알파 알부틴을 얼굴 크림 2%·바디로션 0.5%까지, 베타 알부틴을 얼굴 크림 7%까지 안전하다고 봤다. 국내에선 2% 이상 함유 제품에 사용 시 주의사항 표시 대상(구진·경미한 가려움 사례)\n✔️ 쓰는 법: 낮엔 선크림 필수. 며칠 만에 티 나는 성분이 아니니 꾸준히. 보관 상태나 자외선에 따라 일부가 하이드로퀴논으로 바뀔 수 있어 서늘하고 어두운 곳에 보관. 따갑거나 오돌토돌 올라오면 중단\n\n※ 화장품은 질병 치료제가 아니에요. 기미·색소가 심하면 피부과 진료를 받으세요.\n\n여드름 자국 고민하는 친구 태그 🫵\n저장해두고 성분표 볼 때 체크 🔖\n\n(출처: EU SCCS 'Opinion on the safety of alpha-arbutin and beta-arbutin in cosmetic products' SCCS/1642/22(2023.2) / Boo YC, 'Arbutin as a Skin Depigmenting Agent with Antimelanogenic and Antioxidant Properties', Antioxidants 10(7):1129(2021) / 대한화장품협회 성분사전 '알부틴')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#알부틴 #미백 #여드름자국 #잡티 #성분정리 #기능성화장품 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“같은 알부틴인데\n한도는 2% vs 7%”",
+    "sub": "여드름 자국 미백 성분, 알파·베타 차이",
+    "big": "TONE",
+    "emoji": "🍐",
+    "emoji2": "✨",
+    "photo_prompt": "A small unlabeled frosted glass dropper bottle and a halved fresh pear with green leaves on a pale stone bathroom counter, soft natural window light, minimal and clean, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "알부틴 정체",
+    "items": [
+     ["멜라닌 브레이크", "", "색소 만드는 효소(티로시나아제) 억제.", "🛑"],
+     ["식물 유래", "", "베어베리 잎·배 등에 들어 있어.", "🍐"],
+     ["미백 기능성", "식약처", "국내 미백 기능성 고시 성분.", "✅"]
+    ],
+    "note": "Boo, Antioxidants 10(7):1129(2021) · 대한화장품협회 성분사전"
+   },
+   {
+    "type": "stat",
+    "title": "EU 안전 한도",
+    "emoji": "⚖️",
+    "bars": [
+     ["베타·얼굴", 7, "7%", true],
+     ["알파·얼굴", 2, "2%", false],
+     ["알파·바디", 0.5, "0.5%", false]
+    ],
+    "note": "EU SCCS/1642/22(2023.2) 알파·베타 알부틴 안전성 의견"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     ["낮엔 선크림", "필수", "자외선 막아야 자국 관리가 돼.", "🧴"],
+     ["꾸준히 바르기", "", "며칠 만에 티 나는 성분이 아냐.", "📅"],
+     ["2% 이상 주의", "표시", "구진·가려움 사례로 주의 표시 대상.", "⚠️"],
+     ["서늘하게 보관", "", "보관·자외선 따라 변질될 수 있어.", "🌡️"]
+    ],
+    "note": "Boo(2021) · 대한화장품협회 · 화장품은 치료제가 아님"
+   },
+   {
+    "type": "cta",
+    "headline": "자국 고민이면\n알부틴 체크",
+    "sub": "저장 🔖 하고 친구 태그\n성분표에서 Arbutin 찾아봐",
+    "emoji": "✨"
+   }
+  ]
+ }
+]
