@@ -1,0 +1,361 @@
+[
+ {
+  "id": "01_laptop_toasted_skin",
+  "caption": "무릎 위에 노트북 올려두고 게임·유튜브, 겨울엔 차 열선시트 풀가동.\n뜨겁지도 않은 그 열이 허벅지에 그물무늬 얼룩을 남길 수 있다. 이름하여 '열성홍반(토스티드 스킨, 구워진 피부)'.\n\n✔️ 정체: 화상이 될 만큼 뜨겁지 않은 낮은 열(약 46°C 미만)에 반복해서 닿으면 생긴다. 처음엔 분홍 얼룩, 점점 갈색 그물무늬로 변하고 화끈거리거나 가려울 수 있다(미국 오하이오주립대 웩스너 메디컬센터)\n✔️ 실제 사례: 허벅지에 노트북 올리고 게임하던 10대 남학생(국제피부과학저널 2012), 노트북 바닥 열이 약 50°C까지 올라 하루 3~4시간씩 4년 쓴 남성(2020 증례), 열선시트 약 43°C를 하루 1시간씩 겨울 4개월 쓴 운전자(미국 피부과학회지 Archives of Dermatology 증례)\n✔️ 막는 법: 노트북은 책상에(무릎이면 받침이라도), 열선시트는 데워지면 끄고 추울 때만 다시, 히터·핫팩·온열패드는 맨살에 오래 대지 않기. 열을 끊고 약 6개월 만에 옅어진 사례가 있지만 오래 쌓이면 자국이 남을 수 있다\n\n※ 얼룩이 계속되거나 변하면 피부과 전문의 상담을 받으세요.\n\n무릎에 노트북 올리고 사는 겜친 태그 🫵\n저장해두고 열선시트 켤 때 체크 🔖\n\n(출처: The Ohio State University Wexner Medical Center 'What is toasted skin syndrome?' / Fu LW, Vender R. 'Erythema ab igne caused by laptop computer gaming', Int J Dermatol 51(6):716-7(2012) / 'Perils of Technology – Laptop Induced Erythema Ab Igne', Indian J Occup Environ Med 24(2):131-132(2020) / Archives of Dermatology 열선시트 열성홍반 증례(NBC News 보도))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#게이머 #노트북 #열선시트 #열성홍반 #저온화상 #겨울피부 #남자피부관리 #남자스킨케어 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[게임 × 피부]",
+    "headline": "“무릎 위 노트북,\n허벅지에 그물무늬”",
+    "sub": "뜨겁지 않은 열에 피부가 구워진다",
+    "big": "TOAST",
+    "emoji": "💻",
+    "emoji2": "🔥",
+    "photo_prompt": "A gaming laptop glowing with colorful keyboard backlight resting on a cozy blanket on a sofa at night, a game controller and a mug nearby, warm dim room light, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "이게 뭐냐면",
+    "items": [
+     [
+      "열성홍반",
+      "",
+      "화상 안 될 낮은 열에 반복 노출.",
+      "🌡️"
+     ],
+     [
+      "그물무늬 얼룩",
+      "",
+      "분홍에서 갈색 그물 모양으로.",
+      "🦵"
+     ],
+     [
+      "화끈·가려움",
+      "",
+      "아프지 않아 모르고 지나쳐.",
+      "😬"
+     ],
+     [
+      "쌓이면 착색",
+      "",
+      "오래 쌓이면 자국이 남기도.",
+      "⚠️"
+     ]
+    ],
+    "note": "OSU Wexner Medical Center 'What is toasted skin syndrome?'"
+   },
+   {
+    "type": "stat",
+    "title": "이 정도 열이면 생긴다",
+    "emoji": "🌡️",
+    "bars": [
+     [
+      "노트북 바닥",
+      50,
+      "약 50°C",
+      false
+     ],
+     [
+      "열선시트",
+      43,
+      "약 43°C",
+      false
+     ],
+     [
+      "체온",
+      36.5,
+      "36.5°C",
+      true
+     ]
+    ],
+    "note": "노트북: IJOEM 2020 증례 · 열선시트: Archives of Dermatology 증례"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 막아",
+    "items": [
+     [
+      "노트북은 책상에",
+      "",
+      "무릎에 둘 땐 받침이라도.",
+      "💻"
+     ],
+     [
+      "열선시트 짧게",
+      "",
+      "데워지면 끄고, 추우면 다시.",
+      "🚗"
+     ],
+     [
+      "히터·핫팩 거리",
+      "",
+      "맨살에 오래 대지 말기.",
+      "🔥"
+     ],
+     [
+      "얼룩 보이면 중단",
+      "6개월",
+      "열 끊고 약 6개월에 옅어진 사례.",
+      "⏱️"
+     ]
+    ],
+    "note": "OSU Wexner · Archives of Dermatology · IJOEM(2020) 증례"
+   },
+   {
+    "type": "cta",
+    "headline": "무릎 말고\n책상 위에",
+    "sub": "저장 🔖 하고 겜친 태그\n얼룩 남으면 피부과 상담",
+    "emoji": "🎮"
+   }
+  ],
+  "narration": [
+   "[excited] 무릎 위에 노트북 올리고 게임하지? 허벅지에 그물무늬 생길 수 있어!",
+   "뜨겁지도 않은 열에 피부가 구워진대.",
+   "[emphatic] 이게 뭐냐면!",
+   "열성홍반. 화상 안 될 낮은 열에 계속 닿아서 생겨.",
+   "분홍색에서 갈색 그물 모양으로 변해.",
+   "아프지 않아서 모르고 지나쳐.",
+   "오래 쌓이면 자국이 남기도 해.",
+   "[emphatic] 얼마나 뜨거워야 생길까?",
+   "노트북 바닥 약 오십 도, 열선시트 약 사십삼 도면 충분해.",
+   "[emphatic] 이렇게 막아!",
+   "노트북은 책상에. 무릎에 둘 땐 받침이라도 깔아.",
+   "열선시트는 데워지면 끄고, 추우면 다시 켜.",
+   "히터랑 핫팩은 맨살에 오래 대지 마.",
+   "얼룩 보이면 바로 중단. 열 끊고 육 개월 만에 옅어진 사례도 있어.",
+   "[excited] 노트북은 무릎 말고 책상 위에!",
+   "[excited] 저장하고 겜친 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_hangnail_pull_vs_clip_balance",
+  "caption": "손톱 옆에 삐죽 올라온 거스러미, 손으로 쭉 뜯는다 VS 손톱깎이로 깎는다. 너는 어느 쪽?\n크리스마스 데이트 앞두고 손끝 갈라져 있으면 은근 눈에 띈다.\n\n✔️ 왜 생기냐: 찬바람에 손끝 피부가 마르고, 손을 자주 씻거나 세제·물에 오래 닿거나, 손톱 물어뜯는 습관이 있으면 잘 생긴다(하버드 헬스)\n✔️ 뜯으면: 살이 뿌리 쪽까지 찢기면서 손톱 주변 감염(급성 손톱주위염) 위험이 커진다. 빨갛게 붓고 아프고 열감·고름이 보이면 진료. 방치하면 손가락 다른 부위로 번질 수 있다\n✔️ 정답 루틴: 따뜻한 비눗물에 약 10분 불리기 → 소독한 손톱깎이로 뿌리 가까이 깎기 → 무향 크림이나 바셀린 바르기. 미국피부과학회는 큐티클 제거와 손톱 물어뜯기를 하지 말라고 권한다\n\n너는 A? B? 댓글로 💬\n손 뜯는 친구 태그 🫵\n\n(출처: Harvard Health Publishing 'Got a hangnail? Here's what to do' / American Academy of Dermatology '11 dermatologists' tips for healthy nails')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #거스러미 #손톱관리 #손관리 #겨울피부 #핸드크림 #남자그루밍 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“손 거스러미\n뜯는다 VS 깎는다”",
+    "sub": "데이트 전 손끝, 겨울엔 더 일어난다",
+    "big": "NAILS",
+    "emoji": "🤚",
+    "emoji2": "✂️",
+    "photo_prompt": "Close-up of a man's hands resting on a wooden cafe table next to a steaming cup of coffee and a small wrapped gift box, soft warm winter light with blurred christmas lights in the background, hands look natural with five fingers each, no faces, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "거스러미 생기면?",
+    "a_title": "뜯기",
+    "a_lines": [
+     "손으로 쭉",
+     "바로 해결"
+    ],
+    "a_res": "뜯는파",
+    "a_emoji": "🤚",
+    "b_title": "깎기",
+    "b_lines": [
+     "불리고",
+     "손톱깎이로"
+    ],
+    "b_res": "깎는파",
+    "b_emoji": "✂️"
+   },
+   {
+    "type": "steps",
+    "title": "왜 생기냐면",
+    "items": [
+     [
+      "건조한 날씨",
+      "겨울",
+      "찬바람에 손끝 피부가 말라.",
+      "🍂"
+     ],
+     [
+      "잦은 손 씻기",
+      "",
+      "물·세제에 오래 닿으면 갈라져.",
+      "🧼"
+     ],
+     [
+      "물어뜯는 습관",
+      "",
+      "손톱 물고 큐티클 뜯는 버릇.",
+      "😬"
+     ]
+    ],
+    "note": "Harvard Health 'Got a hangnail? Here's what to do'"
+   },
+   {
+    "type": "steps",
+    "title": "뜯으면 생기는 일",
+    "items": [
+     [
+      "뿌리까지 찢김",
+      "",
+      "당기면 살이 깊게 뜯겨.",
+      "🩹"
+     ],
+     [
+      "손톱주위염",
+      "감염",
+      "붓고 빨갛고 열감·고름.",
+      "🦠"
+     ],
+     [
+      "번질 수도",
+      "",
+      "방치하면 손가락으로 퍼져.",
+      "⚠️"
+     ]
+    ],
+    "note": "Harvard Health · 감염 신호가 보이면 진료"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 깎는 게 정답",
+    "items": [
+     [
+      "불리기",
+      "10분",
+      "따뜻한 비눗물에 손끝 담그기.",
+      "💧"
+     ],
+     [
+      "바짝 깎기",
+      "",
+      "소독한 손톱깎이로 뿌리 가까이.",
+      "✂️"
+     ],
+     [
+      "보습 마무리",
+      "",
+      "무향 크림이나 바셀린 바르기.",
+      "🧴"
+     ],
+     [
+      "큐티클은 그대로",
+      "AAD",
+      "큐티클 제거·손톱 물기 금지.",
+      "🛡️"
+     ]
+    ],
+    "note": "Harvard Health · AAD '11 dermatologists' tips for healthy nails'"
+   },
+   {
+    "type": "cta",
+    "headline": "뜯지 말고\n깎고 바르자",
+    "sub": "저장 🔖 하고 손 뜯는 친구 태그\n댓글로 너는 A? B?",
+    "emoji": "👐"
+   }
+  ]
+ },
+ {
+  "id": "03_allantoin_guide",
+  "caption": "면도 크림·애프터쉐이브 성분표에 거의 매번 보이는 '알란토인(Allantoin)'.\n미국 FDA가 피부보호제 유효성분으로 인정한 성분인데, 인정 농도가 고작 0.5~2%다.\n\n✔️ 정체: 몸에서도 만들어지고 컴프리 같은 식물에도 있는 성분(제품엔 주로 합성 원료). 수분을 끌어오는 보습 작용과 거친 각질을 부드럽게 하는 작용이 있어 건조·각질 피부에 쓰인다(클리블랜드 클리닉, 피부과 전문의 Wilma Bergfeld)\n✔️ 숫자: FDA 피부보호제 기준(21 CFR 347.10)에서 알란토인 0.5~2%, 디메치콘 1~30%, 글리세린 20~45%, 바셀린 30~100%. 미국 화장품성분검토위원회(CIR, 2010)는 화장품 1,376개에 최대 2%로 쓰이는 알란토인을 안전하다고 봤다\n✔️ 쓰는 법: 면도 후 화끈할 때 애프터쉐이브·크림으로, 건조해서 각질 일어날 때 보습제로. 자극이 적은 편이지만 AHA·BHA 같은 각질제거 성분과 겹치면 붉어질 수 있다. 새 제품은 하나씩, 몇 주 써보고 판단\n\n※ 화장품은 질병 치료제가 아니에요. 면도 트러블이 계속되면 피부과 진료를 받으세요.\n\n면도하고 얼굴 화끈한 친구 태그 🫵\n저장해두고 성분표 볼 때 체크 🔖\n\n(출처: U.S. FDA 21 CFR 347.10 Skin protectant active ingredients / Cosmetic Ingredient Review 'Final Report of the Safety Assessment of Allantoin and Its Related Complexes', Int J Toxicol 29(3 suppl):84S-97S(2010) / Cleveland Clinic 'What Is Allantoin?'(2024.8))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#알란토인 #애프터쉐이브 #면도 #면도트러블 #성분정리 #남자스킨케어 #남자피부관리 #진정 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“애프터쉐이브 단골\n알란토인 정체”",
+    "sub": "FDA 인정 농도는 고작 0.5~2%",
+    "big": "CALM",
+    "emoji": "🌿",
+    "emoji2": "🪒",
+    "photo_prompt": "A classic safety razor, a shaving brush and a small unlabeled white cream jar beside a few fresh green comfrey leaves on a dark slate bathroom counter, soft side light, minimal and clean, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "알란토인 정체",
+    "items": [
+     [
+      "수분 끌어오기",
+      "보습",
+      "공기·피부 속 수분을 끌어와.",
+      "💧"
+     ],
+     [
+      "각질 부드럽게",
+      "",
+      "거친 각질을 연하게 풀어줘.",
+      "🍂"
+     ],
+     [
+      "순한 편",
+      "",
+      "민감 피부·아기 제품에도 쓰여.",
+      "🛡️"
+     ]
+    ],
+    "note": "Cleveland Clinic(피부과 전문의 Wilma Bergfeld, 2024)"
+   },
+   {
+    "type": "stat",
+    "title": "FDA 인정 최대 농도",
+    "emoji": "⚖️",
+    "bars": [
+     [
+      "알란토인",
+      2,
+      "2%",
+      false
+     ],
+     [
+      "디메치콘",
+      30,
+      "30%",
+      false
+     ],
+     [
+      "글리세린",
+      45,
+      "45%",
+      false
+     ],
+     [
+      "바셀린",
+      100,
+      "100%",
+      false
+     ]
+    ],
+    "note": "미국 FDA 21 CFR 347.10 · 알란토인 인정 범위 0.5~2%"
+   },
+   {
+    "type": "steps",
+    "title": "이렇게 써",
+    "items": [
+     [
+      "면도 후 바로",
+      "",
+      "애프터쉐이브·크림으로 진정.",
+      "🪒"
+     ],
+     [
+      "건조한 날 보습",
+      "",
+      "각질 올라올 때 크림으로.",
+      "🧴"
+     ],
+     [
+      "각질제거제와 X",
+      "",
+      "AHA·BHA랑 겹치면 붉어질 수도.",
+      "⚠️"
+     ],
+     [
+      "새 제품은 하나씩",
+      "",
+      "몇 주 써보고 판단.",
+      "📅"
+     ]
+    ],
+    "note": "Cleveland Clinic 2024 · CIR(2010) 화장품 1,376개 최대 2% 사용"
+   },
+   {
+    "type": "cta",
+    "headline": "면도 후 화끈하면\n알란토인 체크",
+    "sub": "저장 🔖 하고 친구 태그\n성분표에서 Allantoin 찾아봐",
+    "emoji": "🌿"
+   }
+  ]
+ }
+]
