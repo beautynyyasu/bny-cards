@@ -1,0 +1,392 @@
+[
+ {
+  "id": "01_christmas_kiss_cold_sore",
+  "caption": "크리스마스 이브, 데이트 전에 입술이 찌릿찌릿 따끔하다?\n그건 그냥 튼 게 아닐 수 있다. 50세 미만 64%가 갖고 있는 입술 헤르페스(HSV-1) 신호일 수 있다.\n\n✔️ 정체: 세계보건기구 추정 50세 미만 약 38억 명(64%)이 HSV-1 보유(2020년 기준). 주로 입맞춤 같은 입-입 접촉으로 옮고, 평소엔 숨어 있다가 아플 때·스트레스·햇빛에 다시 올라온다\n✔️ 전염 구간: 처음 따끔거릴 때부터 완전히 나을 때까지 옮길 수 있고, 생긴 지 24시간 안이 가장 잘 옮는다. 보통 10일 안에 저절로 가라앉는다(영국 NHS, 클리블랜드 클리닉)\n✔️ 올라오면: 다 나을 때까지 키스 금지, 립밤·컵·빨대·수저 따로, 만지지 말고 약 바를 때만 앞뒤로 손 씻기. 항바이러스 크림은 따끔할 때 바로 써야 하고 물집이 생긴 뒤엔 잘 안 들을 수 있다(약사 상담)\n\n※ 10일이 지나도 낫지 않거나, 크고 아프거나, 자주 재발하면 진료를 받으세요. 신생아에게는 특히 위험하니 아기 뽀뽀는 금지.\n\n데이트 앞둔 친구 태그 🫵\n저장해두고 입술 따끔할 때 체크 🔖\n\n(출처: WHO 'Herpes simplex virus' fact sheet / NHS 'Cold sores' / Cleveland Clinic 'Cold Sores')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#크리스마스이브 #크리스마스데이트 #입술물집 #입술헤르페스 #입술관리 #연애 #남자그루밍 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[연애 × 피부]",
+    "headline": "“크리스마스 키스 전\n입술 따끔하면 STOP”",
+    "sub": "50세 미만 64%가 이 바이러스 보유",
+    "big": "KISS",
+    "emoji": "💋",
+    "emoji2": "🎄",
+    "photo_prompt": "A cozy christmas eve date scene: two mugs of hot chocolate and a small wrapped gift on a wooden table by a window with blurred warm christmas lights outside, a man's hand holding a mug, no faces visible, no text, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "50세 미만 HSV-1 보유",
+    "emoji": "🦠",
+    "bars": [
+     [
+      "보유",
+      64,
+      "64%",
+      false
+     ],
+     [
+      "미보유",
+      36,
+      "36%",
+      true
+     ]
+    ],
+    "note": "WHO 'Herpes simplex virus' fact sheet · 2020년 추정 약 38억 명"
+   },
+   {
+    "type": "steps",
+    "title": "입술 물집 정체",
+    "items": [
+     [
+      "입술 헤르페스",
+      "HSV-1",
+      "입맞춤 같은 입-입 접촉으로 옮아.",
+      "👄"
+     ],
+     [
+      "평소엔 잠복",
+      "",
+      "아플 때·스트레스·햇빛에 깨어나.",
+      "😴"
+     ],
+     [
+      "따끔할 때부터",
+      "전염",
+      "다 나을 때까지 옮길 수 있어.",
+      "⚡"
+     ],
+     [
+      "보통 10일",
+      "",
+      "대부분 열흘 안에 저절로 가라앉아.",
+      "📅"
+     ]
+    ],
+    "note": "WHO · NHS 'Cold sores' · Cleveland Clinic 'Cold Sores'"
+   },
+   {
+    "type": "steps",
+    "title": "올라오면 이렇게",
+    "items": [
+     [
+      "키스 금지",
+      "",
+      "다 나을 때까지 꾹 참기.",
+      "🙅"
+     ],
+     [
+      "립밤·컵 따로",
+      "",
+      "립밤·빨대·컵·수저 공유 X.",
+      "🥤"
+     ],
+     [
+      "만지지 말기",
+      "",
+      "약 바를 때만, 앞뒤로 손 씻기.",
+      "🧼"
+     ],
+     [
+      "따끔할 때 바로",
+      "골든타임",
+      "항바이러스 크림은 물집 전에.",
+      "💊"
+     ]
+    ],
+    "note": "NHS · Cleveland Clinic · 크림은 약사 상담, 10일 넘으면 진료"
+   },
+   {
+    "type": "cta",
+    "headline": "따끔하면\n키스는 잠깐 STOP",
+    "sub": "저장 🔖 하고 데이트 앞둔 친구 태그\n10일 넘게 안 나으면 진료",
+    "emoji": "💌"
+   }
+  ],
+  "narration": [
+   "[excited] 크리스마스 키스 전에 입술 따끔하면 무조건 스톱!",
+   "오십 세 미만 육십사 퍼센트가 이 바이러스를 갖고 있어.",
+   "[emphatic] 오십 세 미만 헤르페스 일형 보유율!",
+   "열 명 중 여섯 명 넘게, 육십사 퍼센트야.",
+   "[emphatic] 입술 물집, 정체가 뭐냐면!",
+   "입술 헤르페스. 입맞춤 같은 입 접촉으로 옮아.",
+   "평소엔 숨어 있다가 아플 때, 스트레스, 햇빛에 깨어나.",
+   "처음 따끔할 때부터 다 나을 때까지 옮길 수 있어.",
+   "보통 열흘 안에 저절로 가라앉아.",
+   "[emphatic] 올라오면 이렇게 해!",
+   "다 나을 때까지 키스는 금지.",
+   "립밤, 빨대, 컵, 수저 같이 쓰지 마.",
+   "만지지 말고, 약 바를 때만 손 씻고 만져.",
+   "항바이러스 크림은 따끔할 때 바로! 물집 생기면 늦어.",
+   "[excited] 따끔하면 키스는 잠깐 스톱!",
+   "[excited] 저장하고 데이트 앞둔 친구 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_brush_teeth_vs_wash_face_balance",
+  "caption": "아침에 양치 먼저 하고 세수 VS 세수 먼저 하고 양치. 너는 어느 쪽?\n입가에만 자꾸 뾰루지·좁쌀이 올라온다면 순서부터 의심해봐.\n\n✔️ 치약이 입가에 남으면: 거품 성분 SLS(소듐라우릴설페이트)는 알려진 자극 성분이라 건조·염증을 부를 수 있고(피부과 전문의 Joshua Zeichner), 불소가 여드름·주사(로사시아)를 악화할 수 있다(피부과 전문의 Mary Lupo). 잔여물은 바른 스킨케어 효과도 깎는다\n✔️ 입 주변 피부염: 입 둘레에 붉은 좁쌀·각질·따가움이 생기는 피부염. 클리블랜드 클리닉은 불소 치약, 무거운 크림, 스테로이드 연고를 원인 후보로 꼽는다. 20~45세 여성에 흔하지만 남자도 생기고, 치료엔 보통 4~8주 걸린다(DermNet)\n✔️ 정답 순서: 양치·치실 → 입 헹구고 → 세안(입가까지 꼼꼼히) → 스킨케어. 치과의사·피부과 전문의 3명 모두 '양치 먼저'. 얼굴에 스테로이드 연고 임의로 바르지 않기\n\n※ 입가 발진이 몇 주씩 계속되면 피부과 진료를 받으세요. 양치는 치과 권고대로 꼭 하고, 순서만 바꾸세요.\n\n너는 A? B? 댓글로 💬\n세수 먼저 하는 친구 태그 🫵\n\n(출처: Well+Good·theSkimm 'Should You Brush Your Teeth or Wash Your Face First?'(치과의사 Richard Lipari, 피부과 전문의 Mary Lupo·Joshua Zeichner) / Cleveland Clinic 'Perioral Dermatitis' / DermNet 'Periorificial dermatitis')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #양치 #세안 #세수순서 #입가뾰루지 #입주변피부염 #모닝루틴 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“아침에 양치 먼저\nVS 세수 먼저”",
+    "sub": "입가 뾰루지, 순서가 범인일 수도",
+    "big": "BRUSH",
+    "emoji": "🪥",
+    "emoji2": "🧼",
+    "photo_prompt": "A clean modern bathroom sink in soft morning light with a toothbrush in a glass cup, a folded white towel and a plain unlabeled cleanser bottle, a steamy mirror in the background, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "너는 뭐 먼저?",
+    "a_title": "양치",
+    "a_lines": [
+     "양치하고",
+     "세수로 끝"
+    ],
+    "a_res": "양치파",
+    "a_emoji": "🪥",
+    "b_title": "세수",
+    "b_lines": [
+     "세수하고",
+     "양치로 끝"
+    ],
+    "b_res": "세수파",
+    "b_emoji": "🧼"
+   },
+   {
+    "type": "steps",
+    "title": "치약이 입가에 남으면",
+    "items": [
+     [
+      "SLS 자극",
+      "",
+      "거품 성분, 건조·염증 부를 수 있어.",
+      "🫧"
+     ],
+     [
+      "불소 자극",
+      "민감",
+      "여드름·주사 악화할 수 있어.",
+      "🦷"
+     ],
+     [
+      "스킨케어 방해",
+      "",
+      "잔여물이 바른 제품 효과 깎아.",
+      "🧴"
+     ]
+    ],
+    "note": "피부과 전문의 Joshua Zeichner·Mary Lupo(Well+Good)"
+   },
+   {
+    "type": "steps",
+    "title": "입 주변 피부염",
+    "items": [
+     [
+      "입가 붉은 좁쌀",
+      "",
+      "입 둘레 좁쌀·각질·따가움.",
+      "🔴"
+     ],
+     [
+      "원인 후보",
+      "",
+      "불소 치약·무거운 크림·스테로이드.",
+      "🪥"
+     ],
+     [
+      "남자도 생겨",
+      "",
+      "20~45세 여성에 흔하지만 남자도.",
+      "👨"
+     ],
+     [
+      "치료 4~8주",
+      "",
+      "의심되면 피부과에서 진단.",
+      "🏥"
+     ]
+    ],
+    "note": "Cleveland Clinic 'Perioral Dermatitis' · DermNet"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 양치 먼저",
+    "items": [
+     [
+      "양치·치실 먼저",
+      "1",
+      "입 헹구고 입가도 물로.",
+      "🪥"
+     ],
+     [
+      "세안은 나중에",
+      "2",
+      "순한 클렌저로 입가까지.",
+      "🧼"
+     ],
+     [
+      "스킨케어 마지막",
+      "3",
+      "토너·크림은 세안 후에.",
+      "🧴"
+     ],
+     [
+      "스테로이드 X",
+      "",
+      "얼굴에 임의로 바르지 않기.",
+      "🚫"
+     ]
+    ],
+    "note": "치과의사·피부과 전문의 3명 모두 '양치 먼저'(Well+Good)"
+   },
+   {
+    "type": "cta",
+    "headline": "양치 먼저\n세수는 나중에",
+    "sub": "저장 🔖 하고 친구 태그\n댓글로 너는 A? B?",
+    "emoji": "😁"
+   }
+  ]
+ },
+ {
+  "id": "03_mandelic_acid_guide",
+  "caption": "AHA 써봤다가 따가워서 접었다면? 같은 AHA인데 순한 쪽으로 분류되는 '만델산(Mandelic Acid)'.\n분자량이 152로 글리콜산(76)의 2배라 천천히 스며든다.\n\n✔️ 정체: 쓴 아몬드에서 유래한 AHA. 분자가 큰 편이라 천천히 고르게 침투해 민감 피부·어두운 피부톤에도 쓰이고, 피지·여드름·여드름 자국에 대한 연구가 있다(MDedge Dermatology)\n✔️ 연구: 경증~중등도 여드름 50명, 2주 간격 6회(12주) 피부과 필링 비교. 45% 만델산과 30% 살리실산의 전체 효과는 비슷했고, 붉은 염증성 여드름은 만델산, 블랙헤드 같은 비염증성은 살리실산이 나았다. 부작용은 만델산 쪽이 적었다(J Cosmet Dermatol 2019)\n✔️ 홈케어: 저농도 토너·세럼으로 주 2~3회 밤부터. AHA는 4주 쓰면 자외선 붉어짐 민감도가 18% 오르니(미국 FDA) 다음 날 선크림 필수, 쓰다 끊어도 1주는 자외선 차단. 레티놀·BHA와 같은 밤에 겹치지 않기\n\n※ 고농도 필링은 피부과 시술이에요. 시술 여부는 전문의 상담 후 결정. 화장품은 질병 치료제가 아니에요.\n\nAHA 따가워서 포기한 친구 태그 🫵\n저장해두고 성분표 볼 때 체크 🔖\n\n(출처: MDedge Dermatology 'Mandelic acid' / 'Comparative study of 45% mandelic acid vs 30% salicylic acid peels in mild-to-moderate acne', J Cosmet Dermatol(2019) / U.S. FDA 'Alpha Hydroxy Acids' / 분자량: PubChem)\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#만델산 #AHA #각질제거 #여드름 #모공관리 #성분정리 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“순한 각질제거제\n만델산 정체”",
+    "sub": "분자 크기가 글리콜산의 2배",
+    "big": "MILD",
+    "emoji": "🧪",
+    "emoji2": "🌰",
+    "photo_prompt": "A small unlabeled amber glass dropper bottle and a few whole almonds on a pale stone bathroom shelf, soft diffused morning light, minimal clean composition, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "만델산 정체",
+    "items": [
+     [
+      "아몬드 유래 AHA",
+      "",
+      "쓴 아몬드에서 나온 산 성분.",
+      "🌰"
+     ],
+     [
+      "분자 큰 편",
+      "",
+      "천천히 고르게 스며들어.",
+      "🐢"
+     ],
+     [
+      "순한 각질제거",
+      "",
+      "민감 피부·어두운 톤에도 쓰여.",
+      "🛡️"
+     ],
+     [
+      "피지·여드름",
+      "",
+      "피지·여드름·자국 연구가 있어.",
+      "🔬"
+     ]
+    ],
+    "note": "MDedge Dermatology 'Mandelic acid'"
+   },
+   {
+    "type": "stat",
+    "title": "분자 크기 비교(분자량)",
+    "emoji": "⚖️",
+    "bars": [
+     [
+      "글리콜산",
+      76,
+      "76",
+      true
+     ],
+     [
+      "젖산",
+      90,
+      "90",
+      false
+     ],
+     [
+      "만델산",
+      152,
+      "152",
+      false
+     ]
+    ],
+    "note": "분자량 g/mol(PubChem) · 클수록 천천히 침투"
+   },
+   {
+    "type": "steps",
+    "title": "여드름 연구 한 줄",
+    "items": [
+     [
+      "45% vs 30%",
+      "50명",
+      "만델산 vs 살리실산 필링 12주.",
+      "⚖️"
+     ],
+     [
+      "효과는 비슷",
+      "",
+      "전체 여드름 점수 차이 없었어.",
+      "🟰"
+     ],
+     [
+      "붉은 여드름",
+      "만델산",
+      "염증성은 만델산이 나았어.",
+      "🔴"
+     ],
+     [
+      "부작용 적게",
+      "",
+      "만델산 쪽 부작용이 적었어.",
+      "🙂"
+     ]
+    ],
+    "note": "J Cosmet Dermatol(2019) · 필링은 시술, 시술 여부는 전문의 상담 후 결정"
+   },
+   {
+    "type": "steps",
+    "title": "홈케어는 이렇게",
+    "items": [
+     [
+      "저농도부터",
+      "",
+      "토너·세럼 제품으로 시작.",
+      "🧴"
+     ],
+     [
+      "주 2~3회 밤",
+      "",
+      "매일 말고 밤에 띄엄띄엄.",
+      "🌙"
+     ],
+     [
+      "다음날 선크림",
+      "+18%",
+      "AHA 4주에 자외선 붉어짐 18%↑.",
+      "☀️"
+     ],
+     [
+      "레티놀과 따로",
+      "",
+      "BHA·레티놀과 같은 밤 X.",
+      "⚠️"
+     ]
+    ],
+    "note": "미국 FDA 'Alpha Hydroxy Acids' · 중단 후 1주까지 자외선 차단"
+   },
+   {
+    "type": "cta",
+    "headline": "각질제거 입문은\n만델산 체크",
+    "sub": "저장 🔖 하고 친구 태그\n성분표에서 Mandelic Acid 찾아봐",
+    "emoji": "🧪"
+   }
+  ]
+ }
+]
