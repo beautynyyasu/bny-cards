@@ -1,0 +1,342 @@
+[
+ {
+  "id": "01_winter_golf_trip_uv",
+  "caption": "겨울에 동남아 골프 여행 가는 형님들, 선크림 챙겼어?\n골프 치는 사람은 피부암 진단 경험이 일반인보다 2.4배 많았다는 연구가 있다.\n\n✔️ 연구: 호주 골퍼 336명과 일반인 15,780명을 비교했더니 피부암 진단 경험이 골퍼 27%, 일반인 7%. 나이·성별·학력·흡연을 보정해도 2.42배(Stenner 외, BMJ Open Sport & Exercise Medicine 2023). 한 라운드에 4시간 넘게 햇볕 아래 있는 게 이유로 꼽힌다(남호주대 UniSA)\n✔️ 12월 자외선: 서울은 자외선지수 2(낮음)인데 방콕은 9(매우 높음). 미국 환경보호청 기준 8 이상은 그늘·모자·옷·선크림 다 챙겨야 하는 단계다. 한국 겨울 감각 그대로 가면 탄다\n✔️ 라운드 루틴: 티오프 전 SPF30 이상 선크림을 얼굴·목·귀·손등까지, 2시간마다 덧바르기(전반 끝나고 그늘집에서 한 번 더). 캡보다 챙 넓은 모자, 팔토시와 선글라스(미국피부과학회 AAD, UniSA)\n\n동남아 골프 같이 가는 멤버 태그 🫵\n저장해두고 골프백 쌀 때 체크 🔖\n\n(출처: Stenner B. 외 'Skin cancer prevalence in golfers', BMJ Open Sport & Exercise Medicine(2023) / University of South Australia 'Hole in one, not hole from sun'(2023) / weather2travel 방콕·서울 12월 기후(UV 지수) / US EPA 'UV Index Scale' / 미국피부과학회 AAD 'Sunscreen FAQs')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#골프 #동남아골프 #골프여행 #골린이 #자외선 #선크림 #피부암 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[골프 × 피부]",
+    "headline": "“골프 치는 형님들\n피부암 위험 2.4배”",
+    "sub": "12월 방콕 자외선, 서울의 4배+",
+    "big": "GOLF",
+    "emoji": "⛳",
+    "emoji2": "☀️",
+    "photo_prompt": "A golfer in a white bucket hat and long-sleeve shirt walking on a bright sunny tropical golf course fairway lined with palm trees, harsh midday sun, seen from behind at a distance, face not visible, no text, no logos anywhere."
+   },
+   {
+    "type": "stat",
+    "title": "피부암 진단 경험",
+    "emoji": "🏌️",
+    "bars": [
+     [
+      "일반인",
+      7,
+      "7%",
+      true
+     ],
+     [
+      "골퍼",
+      27,
+      "27%",
+      false
+     ]
+    ],
+    "note": "Stenner 외, BMJ Open Sport Exerc Med(2023) · 호주 골퍼 336명 vs 일반인 15,780명 · 보정 시 2.42배"
+   },
+   {
+    "type": "steps",
+    "title": "왜 골프가 위험해?",
+    "items": [
+     [
+      "4시간+ 땡볕",
+      "4시간",
+      "한 라운드 내내 야외에 노출.",
+      "⏱️"
+     ],
+     [
+      "방콕 12월 UV 9",
+      "",
+      "서울 12월은 2, 4배 넘게 강해.",
+      "🌴"
+     ],
+     [
+      "8 이상 매우 높음",
+      "",
+      "그늘·모자·옷·선크림 다 필요.",
+      "☀️"
+     ]
+    ],
+    "note": "UniSA(2023) · weather2travel 12월 UV 지수 · US EPA UV Index Scale"
+   },
+   {
+    "type": "steps",
+    "title": "라운드 선크림 루틴",
+    "items": [
+     [
+      "티오프 전 바르기",
+      "SPF30+",
+      "얼굴·목·귀·손등까지.",
+      "🧴"
+     ],
+     [
+      "전반 끝나고 한 번 더",
+      "2시간",
+      "그늘집에서 덧바르기.",
+      "⏱️"
+     ],
+     [
+      "챙 넓은 모자",
+      "",
+      "캡보다 귀·목까지 가려줘.",
+      "🧢"
+     ],
+     [
+      "팔토시·선글라스",
+      "",
+      "팔은 토시, 눈은 선글라스.",
+      "🕶️"
+     ]
+    ],
+    "note": "미국피부과학회 AAD(SPF30+, 2시간마다) · UniSA 연구진 권고"
+   },
+   {
+    "type": "cta",
+    "headline": "골프백에\n선크림부터",
+    "sub": "저장 🔖 하고 골프 멤버 태그\n전반 끝나면 덧바르기",
+    "emoji": "⛳"
+   }
+  ],
+  "narration": [
+   "[excited] 골프 치는 형님들, 피부암 위험 이 점 사 배!",
+   "십이월 방콕 자외선, 서울보다 네 배 넘게 강해.",
+   "[emphatic] 피부암 진단 경험, 비교해 봤더니!",
+   "일반인 칠 퍼센트, 골퍼는 이십칠 퍼센트!",
+   "[emphatic] 왜 골프가 위험할까?",
+   "한 라운드 네 시간 넘게 땡볕이야.",
+   "십이월 방콕 자외선 지수는 구. 서울은 이야.",
+   "팔 이상이면 매우 높음. 다 챙겨야 해.",
+   "[emphatic] 라운드 선크림 루틴!",
+   "티오프 전에 에스피에프 삼십 이상, 귀랑 손등까지.",
+   "전반 끝나면 그늘집에서 한 번 더 발라.",
+   "모자는 캡보다 챙 넓은 걸로.",
+   "팔토시랑 선글라스도 챙겨.",
+   "[excited] 골프백에 선크림부터 넣어!",
+   "[excited] 저장하고 골프 멤버 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_water_vs_cream_balance",
+  "caption": "피부 건조할 때 하나만 고르면? 물 2L 더 마시기 VS 크림 바르기\n물만 많이 마시면 촉촉해진다는 말, 연구로 보니 '이런 사람'한테 효과가 컸다.\n\n✔️ 실험: 20대 49명이 30일 동안 평소보다 물을 하루 약 2L씩 더 마셨더니 피부 얕은 층·깊은 층 수분이 모두 늘었다. 특히 평소 하루 3.2L 미만 마시던 그룹에서 변화가 더 컸고, 3.2L 넘게 마시던 그룹은 효과가 작았다(Palma 외, Clin Cosmet Investig Dermatol 2015, 여성 대상)\n✔️ 하지만: 피부 밖으로 수분이 날아가는 양(경피수분손실, 피부 장벽 지표)은 물을 더 마셔도 변화가 없었다. 겉 장벽은 바르는 보습이 맡는다\n✔️ 결론: 둘 다, 역할이 다르다. 평소 물을 적게 마시면 물부터 늘리고, 샤워는 5~10분 따뜻한 물로, 물기 살짝 남았을 때 바로 크림(미국피부과학회 AAD)\n\n너는 A? B? 댓글로 💬\n물 안 마시는 친구 태그 🫵\n\n(출처: Palma L. 외 'Dietary water affects human skin hydration and biomechanics', Clinical, Cosmetic and Investigational Dermatology(2015) / 미국피부과학회 AAD 'Dermatologists' top tips for relieving dry skin')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #건조한피부 #속건조 #물마시기 #보습 #보습크림 #겨울피부 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“건조한 피부엔\n물 2L VS 크림”",
+    "sub": "물은 '이런 사람'만 효과 컸다",
+    "big": "H2O",
+    "emoji": "💧",
+    "emoji2": "🧴",
+    "photo_prompt": "A tall glass of water and a plain unlabeled white cream jar on a light stone bathroom counter beside a frosted window with soft winter morning light, minimal still life, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "건조할 때 하나만?",
+    "a_title": "물",
+    "a_lines": [
+     "매일 2L",
+     "더 마시기"
+    ],
+    "a_res": "물파",
+    "a_emoji": "🥤",
+    "b_title": "크림",
+    "b_lines": [
+     "샤워 후",
+     "크림 바르기"
+    ],
+    "b_res": "크림파",
+    "b_emoji": "🧴"
+   },
+   {
+    "type": "steps",
+    "title": "물 2L 실험 결과",
+    "items": [
+     [
+      "30일 실험",
+      "30일",
+      "49명, 매일 물 2L씩 추가.",
+      "🚰"
+     ],
+     [
+      "속 수분 증가",
+      "",
+      "얕은 층·깊은 층 모두 촉촉.",
+      "💧"
+     ],
+     [
+      "적게 마시던 쪽",
+      "효과↑",
+      "하루 3.2L 미만 그룹이 더 컸어.",
+      "📈"
+     ],
+     [
+      "증발은 그대로",
+      "",
+      "수분 손실(장벽)은 변화 X.",
+      "🧱"
+     ]
+    ],
+    "note": "Palma 외, Clin Cosmet Investig Dermatol(2015) · 20대 여성 49명"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 둘 다, 역할이 달라",
+    "items": [
+     [
+      "물은 속부터",
+      "",
+      "평소 적게 마시면 효과 커.",
+      "🥤"
+     ],
+     [
+      "크림은 겉 장벽",
+      "",
+      "수분 날아가는 걸 막아줘.",
+      "🧴"
+     ],
+     [
+      "물기 있을 때",
+      "",
+      "샤워 후 바로 크림 바르기.",
+      "💦"
+     ],
+     [
+      "샤워 5~10분",
+      "",
+      "뜨거운 물로 오래 X.",
+      "⏱️"
+     ]
+    ],
+    "note": "Palma 외(2015) · 미국피부과학회 AAD 건조 피부 팁"
+   },
+   {
+    "type": "cta",
+    "headline": "물 마시고\n크림도 발라",
+    "sub": "저장 🔖 하고 친구 태그\n댓글로 너는 A? B?",
+    "emoji": "💧"
+   }
+  ]
+ },
+ {
+  "id": "03_retinal_guide",
+  "caption": "레티놀 써봤는데 다음 단계가 궁금하다면? 요즘 성분표에 자주 보이는 '레티날' 정리했다.\n처방약(레티노산) 바로 전 단계라 변환이 한 번 적고, 연구에선 자극이 덜했다.\n\n✔️ 정체: 비타민A 유도체는 레티놀 → 레티날(레티날데하이드) → 레티노산 순서로 피부에서 바뀌어 작동한다. 레티날은 레티노산 바로 전 단계. 레티노산(트레티노인)은 전문의약품(Mukherjee 외, Clin Interv Aging 2006)\n✔️ 연구: 광노화 피부 125명 44주 비교에서 0.05% 레티날 크림은 18주째 0.05% 레티노산처럼 눈가 주름·거칠기를 줄였고, 레티노산은 자극이 더 많아 꾸준히 쓰기 어려웠다(Creidi 외, JAAD 1998). 장기 사용 355명 연구에서 레티노산은 첫 4주 홍반 44%, 레티날은 이보다 유의하게 적었다(Fluhr 외, Dermatology 1999). 0.05% 레티날을 2주 바른 22명은 이마 여드름균이 약 100분의 1로 줄었다(Pechère 외, Dermatology 2002)\n✔️ 쓰는 법: 밤에만, 주 2~3회부터 완두콩 1알 크기. 레티놀보다 각질이 더 생길 수 있으니 각질·따가움이 오면 쉬었다가 보습 먼저, 아침엔 선크림(Fluhr 외 1999, 미국피부과학회 AAD)\n\n※ 화장품은 질병 치료제가 아니에요. 처방 레티노이드 사용 여부는 피부과 전문의 상담 후 결정하세요.\n\n레티놀 입문한 친구 태그 🫵\n저장해두고 성분표 볼 때 체크 🔖\n\n(출처: Mukherjee S. 외 'Retinoids in the treatment of skin aging', Clin Interv Aging(2006) / Creidi P. 외 'Profilometric evaluation of photodamage after topical retinaldehyde and retinoic acid treatment', J Am Acad Dermatol(1998) / Fluhr J.W. 외 'Tolerance profile of retinol, retinaldehyde and retinoic acid', Dermatology(1999) / Pechère M. 외 'The antibacterial activity of topical retinoids: the case of retinaldehyde', Dermatology(2002) / 미국피부과학회 AAD 'Retinoid or retinol?')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#레티날 #레티놀 #레티날데하이드 #비타민A #주름관리 #성분정리 #남자스킨케어 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“레티놀 다음 단계\n레티날 정리”",
+    "sub": "처방약 바로 전 단계 비타민A",
+    "big": "RAL",
+    "emoji": "🧪",
+    "emoji2": "🌙",
+    "photo_prompt": "A small amber glass dropper bottle with no label on a dark stone bathroom shelf at night, warm dim lamp light, a folded grey towel nearby, moody minimal still life, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "비타민A 사다리",
+    "items": [
+     [
+      "레티놀",
+      "느림",
+      "두 번 바뀌어야 작동해.",
+      "🫙"
+     ],
+     [
+      "레티날",
+      "빠름",
+      "한 번만 바뀌면 레티노산.",
+      "🧪"
+     ],
+     [
+      "레티노산",
+      "처방",
+      "트레티노인, 전문의약품.",
+      "💊"
+     ]
+    ],
+    "note": "Mukherjee 외, Clin Interv Aging(2006) 레티노이드 리뷰"
+   },
+   {
+    "type": "steps",
+    "title": "연구로 보면",
+    "items": [
+     [
+      "18주 주름 감소",
+      "",
+      "0.05% 레티날, 레티노산처럼 주름·결 개선.",
+      "📉"
+     ],
+     [
+      "자극은 덜해",
+      "",
+      "레티노산 첫 4주 홍반 44%, 레티날은 적어.",
+      "🙆"
+     ],
+     [
+      "여드름균 억제",
+      "",
+      "레티놀·레티노산엔 없는 항균 작용.",
+      "🦠"
+     ]
+    ],
+    "note": "Creidi 외, JAAD(1998) 125명 44주 · Fluhr 외, Dermatology(1999) 355명"
+   },
+   {
+    "type": "stat",
+    "title": "0.05% 레티날 2주",
+    "emoji": "🦠",
+    "bars": [
+     [
+      "바르기 전",
+      100,
+      "100",
+      true
+     ],
+     [
+      "2주 후",
+      1,
+      "1/100",
+      false
+     ]
+    ],
+    "note": "이마 여드름균 수(중앙값) · 22명 · Pechère 외, Dermatology(2002)"
+   },
+   {
+    "type": "steps",
+    "title": "쓰는 법",
+    "items": [
+     [
+      "밤에만",
+      "",
+      "아침엔 선크림 필수.",
+      "🌙"
+     ],
+     [
+      "주 2~3회부터",
+      "",
+      "적응되면 횟수 늘리기.",
+      "📅"
+     ],
+     [
+      "완두콩 1알",
+      "",
+      "얼굴 전체에 이만큼만.",
+      "🫛"
+     ],
+     [
+      "각질 오면 쉬기",
+      "",
+      "레티놀보다 각질 더 생길 수 있어.",
+      "🧱"
+     ]
+    ],
+    "note": "Fluhr 외, Dermatology(1999) · 미국피부과학회 AAD 레티노이드 사용법"
+   },
+   {
+    "type": "cta",
+    "headline": "레티놀 적응했으면\n레티날로",
+    "sub": "저장 🔖 하고 친구 태그\n성분표에서 '레티날' 찾아봐",
+    "emoji": "🧪"
+   }
+  ]
+ }
+]
