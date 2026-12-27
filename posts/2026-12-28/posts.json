@@ -1,0 +1,357 @@
+[
+ {
+  "id": "01_deadline_stress_acne",
+  "caption": "연말 마감 끝나고 거울 봤더니 턱에 뾰루지 올라와 있지?\n기분 탓 아니다. 스트레스가 오를수록 여드름도 같이 심해졌다는 연구가 있다.\n\n✔️ 연구: 대학생 22명을 평소와 시험기간에 비교했더니 시험기간에 스트레스와 여드름 점수가 둘 다 올랐고, 수면·식단 영향을 빼고 봐도 스트레스가 오를수록 여드름이 심해졌다(상관계수 0.61, Chiu 외, Arch Dermatol 2003). 싱가포르 학생 94명 연구에서도 같은 경향이었고 남학생에서 더 뚜렷했다(Yosipovitch 외, Acta Derm Venereol 2007)\n✔️ 이유: 시험 전후 피지 '양'은 차이가 없었다. 연구진은 피지량보다 다른 경로로 악화된다고 봤고, 피지샘 세포가 스트레스 호르몬(CRH)을 직접 만들고 그 수용체도 갖고 있다는 세포 실험 결과가 있다(Zouboulis 외, PNAS 2002)\n✔️ 대처: 짜지 말기(염증이 깊어지고 흉터), 세안은 아침·자기 전 하루 2번 + 땀 흘린 뒤, 여드름 제품은 난 곳만 찍지 말고 잘 나는 부위 전체에 얇게, 한 제품은 6~8주 써보고 판단(미국피부과학회 AAD). 붓고 아픈 큰 여드름은 피부과 진료\n\n야근 메이트 태그 🫵\n저장해두고 마감 시즌에 꺼내보기 🔖\n\n(출처: Chiu A 외 'The response of skin disease to stress: changes in the severity of acne vulgaris as affected by examination stress', Arch Dermatol(2003) / Yosipovitch G 외 'Study of psychological stress, sebum production and acne vulgaris in adolescents', Acta Derm Venereol(2007) / Zouboulis CC 외 'Corticotropin-releasing hormone: an autocrine hormone that promotes lipogenesis in human sebocytes', PNAS(2002) / AAD '10 skin care habits that can worsen acne')\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#스트레스여드름 #직장인 #야근 #마감 #턱여드름 #여드름관리 #남자피부 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[직장인 × 피부]",
+    "headline": "“마감 끝나면\n꼭 뾰루지 나지?”",
+    "sub": "기분 탓 아냐, 연구가 있다",
+    "big": "STRESS",
+    "emoji": "😫",
+    "emoji2": "💼",
+    "photo_prompt": "A late-night office desk with a glowing laptop, scattered documents, an empty coffee cup and a desk lamp, a young Korean man in a white shirt seen from behind stretching tiredly, city lights through the window, no visible face, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "스트레스 여드름, 진짜야",
+    "items": [
+     [
+      "시험기간 대학생",
+      "22명",
+      "스트레스·여드름 점수 둘 다 올라.",
+      "📚"
+     ],
+     [
+      "스트레스↑ 여드름↑",
+      "0.61",
+      "잠·식단 영향 빼도 같이 움직여.",
+      "📈"
+     ],
+     [
+      "남학생이 더 뚜렷",
+      "94명",
+      "싱가포르 학생 연구에서.",
+      "🎓"
+     ]
+    ],
+    "note": "Chiu 외, Arch Dermatol(2003) · Yosipovitch 외, Acta Derm Venereol(2007)"
+   },
+   {
+    "type": "steps",
+    "title": "피지 양 문제가 아니야",
+    "items": [
+     [
+      "피지량은 그대로",
+      "",
+      "시험 전후 피지량 차이 없었어.",
+      "🧪"
+     ],
+     [
+      "피지샘 스트레스 센서",
+      "CRH",
+      "스트레스 호르몬 만들고 받아들여.",
+      "🧠"
+     ],
+     [
+      "다른 경로로 악화",
+      "",
+      "피지 양보다 다른 쪽(연구진 추정).",
+      "🔥"
+     ]
+    ],
+    "note": "Yosipovitch 외(2007) · Zouboulis 외, PNAS(2002) 세포 실험"
+   },
+   {
+    "type": "steps",
+    "title": "마감 시즌 여드름 대처",
+    "items": [
+     [
+      "손대지 마",
+      "",
+      "짜면 염증 깊어지고 흉터 남아.",
+      "🙅"
+     ],
+     [
+      "세안 하루 2번",
+      "2회",
+      "아침·자기 전 + 땀 흘린 뒤.",
+      "🧼"
+     ],
+     [
+      "제품은 넓게",
+      "",
+      "난 곳만 말고 부위 전체에 얇게.",
+      "🧴"
+     ],
+     [
+      "6~8주는 써봐",
+      "6~8주",
+      "1주마다 바꾸면 판단 못 해.",
+      "📅"
+     ]
+    ],
+    "note": "미국피부과학회 AAD '10 skin care habits that can worsen acne'"
+   },
+   {
+    "type": "cta",
+    "headline": "마감 시즌일수록\n얼굴에서 손 떼",
+    "sub": "저장 🔖 하고 야근 동료 태그\n제품은 6~8주 꾸준히",
+    "emoji": "💼"
+   }
+  ],
+  "narration": [
+   "[excited] 마감 끝나면 꼭 뾰루지 올라오지?",
+   "기분 탓 아니야, 연구가 있어.",
+   "[emphatic] 스트레스 여드름, 진짜야!",
+   "시험기간 대학생, 스트레스랑 여드름 둘 다 올라갔어.",
+   "잠이랑 식단 빼고 봐도 스트레스 오르면 여드름도 올라.",
+   "남학생한테서 더 뚜렷했어.",
+   "[emphatic] 근데 피지 양 문제가 아니야!",
+   "시험 전후 피지 양은 그대로였어.",
+   "피지샘이 스트레스 호르몬 신호를 직접 받아.",
+   "피지 양 말고 다른 경로로 나빠지는 거지.",
+   "[emphatic] 마감 시즌 여드름, 이렇게 해!",
+   "손대지 마. 짜면 흉터 남아.",
+   "세안은 하루 두 번, 땀 흘린 뒤엔 한 번 더.",
+   "여드름 제품은 난 곳만 말고 넓게 얇게.",
+   "한 제품은 육 주에서 팔 주는 써봐.",
+   "[excited] 마감 시즌일수록 얼굴에서 손 떼!",
+   "[excited] 저장하고 야근 동료 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_hot_vs_iced_coffee_flush",
+  "caption": "출근길 커피, 뜨아 VS 아아. 너는 어느 쪽?\n커피 마시고 얼굴 빨개지면 카페인 탓인 줄 알았지? 실험에선 범인이 '온도'였다.\n\n✔️ 실험: 얼굴이 잘 붉어지는 사람들에게 상온(약 22℃) 커피와 카페인을 줬을 땐 얼굴이 붉어지지 않았고, 60℃로 데운 커피와 그냥 뜨거운 물은 둘 다 비슷하게 확 붉어졌다(Wilkin, J Invest Dermatol 1981 / 미국 주사협회 NRS)\n✔️ 커피 자체는: 미국 여성 간호사 82,737명 관찰연구에서 카페인 커피를 하루 4잔 이상 마신 그룹은 한 달 1잔 미만 그룹보다 주사(로사시아) 진단 위험이 23% 낮았다. 디카페인은 차이가 없었다. 여성 대상 관찰연구라 커피가 막아준다고 단정할 순 없다(Li 외, JAMA Dermatol 2018)\n✔️ 결론: 얼굴 잘 빨개지는 사람은 아아파 승. 뜨아를 못 끊겠으면 몇 분 식혀서 마시기. 뜨거운 음료·매운 음식·술은 붉어짐을 부르는 흔한 요인(NRS). 붉은기가 몇 주씩 안 빠지면 피부과에서 원인 확인\n\n너는 A? B? 댓글로 💬\n뜨아만 마시는 팀장님 몰래 태그 🫵\n\n(출처: Wilkin JK 'Oral thermal-induced flushing in erythematotelangiectatic rosacea', J Invest Dermatol(1981) / National Rosacea Society 'Rosacea Review' Q&A / Li S 외 'Association of Caffeine Intake and Caffeinated Coffee Consumption With Risk of Incident Rosacea in Women', JAMA Dermatol(2018))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #뜨아 #아아 #아이스아메리카노 #안면홍조 #얼굴붉음 #직장인 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“얼굴 빨개지는 건\n뜨아 VS 아아”",
+    "sub": "범인은 카페인이 아니었다",
+    "big": "HOT",
+    "emoji": "☕",
+    "emoji2": "🧊",
+    "photo_prompt": "Two plain unbranded coffee cups side by side on an office desk in the morning, one steaming hot black coffee in a white ceramic mug and one iced americano in a clear glass with ice cubes, soft window light, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "출근길 한 잔?",
+    "a_title": "뜨아",
+    "a_lines": [
+     "몸 녹고",
+     "향 좋고"
+    ],
+    "a_res": "뜨아파",
+    "a_emoji": "☕",
+    "b_title": "아아",
+    "b_lines": [
+     "원샷 가능",
+     "정신 번쩍"
+    ],
+    "b_res": "아아파",
+    "b_emoji": "🧊"
+   },
+   {
+    "type": "steps",
+    "title": "얼굴 빨개진 범인",
+    "items": [
+     [
+      "상온 커피·카페인",
+      "22℃",
+      "얼굴 안 빨개졌어.",
+      "🥤"
+     ],
+     [
+      "뜨거운 커피·물",
+      "60℃",
+      "둘 다 비슷하게 확 붉어짐.",
+      "🔥"
+     ],
+     [
+      "범인은 온도",
+      "",
+      "카페인보다 입에 들어간 열.",
+      "🌡️"
+     ]
+    ],
+    "note": "Wilkin, J Invest Dermatol(1981) · 얼굴 잘 붉어지는 사람 대상 · 미국 주사협회 NRS"
+   },
+   {
+    "type": "stat",
+    "title": "커피 4잔과 주사 위험",
+    "emoji": "☕",
+    "bars": [
+     [
+      "월 1잔 미만",
+      100,
+      "기준",
+      true
+     ],
+     [
+      "하루 4잔+",
+      77,
+      "-23%",
+      false
+     ]
+    ],
+    "note": "Li 외, JAMA Dermatol(2018) · 미국 여성 82,737명 관찰연구 · 디카페인은 차이 없음"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 아아파 승, 단",
+    "items": [
+     [
+      "잘 붉어지면",
+      "",
+      "아이스로 마시기.",
+      "🧊"
+     ],
+     [
+      "뜨아 못 끊겠으면",
+      "",
+      "몇 분 식혀서 마시기.",
+      "⏱️"
+     ],
+     [
+      "다른 범인도 체크",
+      "",
+      "매운 음식·술도 흔한 요인.",
+      "🔍"
+     ],
+     [
+      "몇 주째 붉으면",
+      "",
+      "피부과에서 원인 확인.",
+      "👀"
+     ]
+    ],
+    "note": "미국 주사협회 NRS · Wilkin(1981)"
+   },
+   {
+    "type": "cta",
+    "headline": "얼굴 잘 빨개지면\n아아로",
+    "sub": "저장 🔖 하고 친구 태그\n바르는 카페인 편은 밤 9:30",
+    "emoji": "🧊"
+   }
+  ]
+ },
+ {
+  "id": "03_caffeine_topical_guide",
+  "caption": "카페인, 마시기만 했어? 아이크림이랑 탈모 샴푸 성분표에도 꼭 있다.\n바른 카페인은 모낭을 타고 5분 만에 혈액에서 잡혔다.\n\n✔️ 정체: 혈관을 좁히는 성분이라 눈밑 붓기를 잠깐 줄여 보이게 하고, 피곤해서 생긴 다크서클에 도움 될 수 있다. 효과는 쓰는 동안만이고 타고난 눈밑 지방에는 소용없다(Cleveland Clinic 2026). 항산화 작용도 있지만 사람 연구는 더 필요(Dermatology Times)\n✔️ 흡수 경로: 남성 6명 실험에서 모낭이 열려 있으면 바른 지 약 5분, 막아두면 약 20분 뒤 혈액에서 검출. 처음 20분은 모낭이 거의 유일한 빠른 통로였고, 샴푸로 2분만 둬도 모낭까지 들어갔다(Otberg 외, Br J Clin Pharmacol 2008 / Skin Pharmacol Physiol 2007)\n✔️ 두피 연구: 남성형 탈모 남성 210명이 6개월 동안 0.2% 카페인 액과 미녹시딜 5%를 하루 2번 발랐더니 성장기 모발 비율이 각각 10.6%, 11.7% 늘어 '뒤지지 않는다'는 결과. 단, 제조사 후원에 양쪽이 알고 쓴 공개 연구라 참고 수준(Dhurat 외, Skin Pharmacol Physiol 2017)\n✔️ 쓰는 법: 아침에 눈밑 약지로 톡톡, 샴푸는 거품 내고 2분 두고 헹구기, 새 제품은 눈가 말고 팔에 먼저 테스트\n\n※ 화장품은 질병 치료제가 아니에요. 탈모가 진행 중이면 피부과 전문의 상담이 먼저예요.\n\n탈모 걱정하는 친구 태그 🫵\n저장해두고 성분표 볼 때 체크 🔖\n\n(출처: Cleveland Clinic 'Caffeine for skin care'(2026.3) / Chacon A 'Caffeine's role in skincare', Dermatology Times / Otberg N 외 'The role of hair follicles in the percutaneous absorption of caffeine', Br J Clin Pharmacol(2008) / Otberg N 외 'Follicular penetration of topically applied caffeine via a shampoo formulation', Skin Pharmacol Physiol(2007) / Dhurat R 외 'An Open-Label Randomized Multicenter Study Assessing the Noninferiority of a Caffeine-Based Topical Liquid 0.2% versus Minoxidil 5% Solution in Male Androgenetic Alopecia', Skin Pharmacol Physiol(2017))\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#카페인 #아이크림 #눈밑붓기 #탈모샴푸 #두피관리 #성분정리 #남자탈모 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“카페인,\n마시지 말고 발라?”",
+    "sub": "아이크림·탈모 샴푸에 들어가는 이유",
+    "big": "CAFFE",
+    "emoji": "☕",
+    "emoji2": "💇",
+    "photo_prompt": "A minimal bathroom shelf still life with a small unlabeled white tube and a frosted glass jar next to a scattering of roasted coffee beans and a folded grey towel, soft morning light, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "카페인 정체",
+    "items": [
+     [
+      "혈관 수축",
+      "",
+      "눈밑 붓기를 잠깐 줄여 보이게.",
+      "👀"
+     ],
+     [
+      "효과는 일시적",
+      "",
+      "타고난 눈밑 지방엔 소용없어.",
+      "⏱️"
+     ],
+     [
+      "항산화",
+      "",
+      "활성산소 줄이는 쪽(연구 더 필요).",
+      "🛡️"
+     ]
+    ],
+    "note": "Cleveland Clinic(2026) · Dermatology Times"
+   },
+   {
+    "type": "stat",
+    "title": "바른 카페인, 혈액까지",
+    "emoji": "🔬",
+    "bars": [
+     [
+      "모낭 막음",
+      20,
+      "20분",
+      true
+     ],
+     [
+      "모낭 열림",
+      5,
+      "5분",
+      false
+     ]
+    ],
+    "note": "Otberg 외, Br J Clin Pharmacol(2008) · 남성 6명 · 혈액에서 처음 검출된 시간"
+   },
+   {
+    "type": "steps",
+    "title": "두피 연구로 보면",
+    "items": [
+     [
+      "샴푸 2분",
+      "2분",
+      "2분만 둬도 모낭까지 들어가.",
+      "🚿"
+     ],
+     [
+      "남성 210명 6개월",
+      "0.2%",
+      "미녹시딜 5%에 뒤지지 않았다.",
+      "💇"
+     ],
+     [
+      "단, 제조사 후원",
+      "",
+      "공개 연구라 참고 수준.",
+      "🔍"
+     ]
+    ],
+    "note": "Otberg 외(2007) · Dhurat 외, Skin Pharmacol Physiol(2017)"
+   },
+   {
+    "type": "steps",
+    "title": "쓰는 법",
+    "items": [
+     [
+      "아침 눈밑",
+      "",
+      "약지로 톡톡 두드리기.",
+      "🌅"
+     ],
+     [
+      "샴푸는 2분 두기",
+      "2분",
+      "거품 내고 바로 헹구지 말기.",
+      "🚿"
+     ],
+     [
+      "팔에 먼저 테스트",
+      "",
+      "새 제품은 눈가에 바로 X.",
+      "✋"
+     ]
+    ],
+    "note": "Cleveland Clinic(2026) · Otberg 외(2007)"
+   },
+   {
+    "type": "cta",
+    "headline": "카페인은\n마시고 바르고",
+    "sub": "저장 🔖 하고 친구 태그\n탈모 진행 중이면 전문의 상담",
+    "emoji": "☕"
+   }
+  ]
+ }
+]
