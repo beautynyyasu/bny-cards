@@ -1,0 +1,191 @@
+[
+ {
+  "id": "01_new_year_gym_skin_aging",
+  "caption": "새해 헬스 등록, 몸만 바뀌는 게 아니다.\n주 2회 16주 운동했더니 피부 탄력 수치가 올라갔다는 연구가 있다.\n\n✔️ 실험: 운동 안 하던 41~59세 56명(일본)이 주 2회, 16주(총 32회) 운동. 유산소팀은 자전거 30분(최대심박 65~70%), 웨이트팀은 머신 6종 10회×3세트(무게 1RM 50% → 75~80%)(Nishikori 외, Scientific Reports 2023)\n✔️ 결과: 전체 피부 탄력 지수 0.32 → 0.37. 팀별로 보면 유산소 약 13%, 웨이트 약 19% 올랐다(논문 표 평균값으로 계산). 진피 윗층도 둘 다 더 촘촘해졌고, 웨이트팀은 진피 구조 성분(바이글리칸)까지 늘었다. 연구팀은 웨이트가 혈중 염증 관련 물질을 줄인 게 이유 중 하나라고 봤다\n✔️ 참고: 캐나다 맥마스터대 연구에선 주 3시간 이상 운동하는 40세 이상의 피부 구조가 20~30대에 더 가까웠다(29명 소규모, 2014 학회 발표·NYT 보도)\n\n※ 연구 1은 여성 대상, 연구 2는 소규모라 남자에게 똑같이 나타난다고 단정할 순 없어요. 지병이 있으면 운동 강도는 전문가와 상의하세요.\n\n새해 헬스 같이 등록한 친구 태그 🫵\n저장해두고 작심삼일 올 때 꺼내보기 🔖\n\n(출처: Nishikori S 외 'Resistance training rejuvenates aging skin by reducing circulating inflammatory factors and enhancing dermal extracellular matrices', Scientific Reports(2023) / McMaster University Daily News 'Why the fountain of youth might taste very salty'(2014) / The Week 'Researchers: Exercise could make your skin look younger'(2014, NYT 보도 인용))\n※ 표지 이미지는 AI로 생성했습니다.\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#새해목표 #헬스 #웨이트 #헬스타그램 #운동하는남자 #피부탄력 #동안피부 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[헬스 × 피부]",
+    "headline": "“새해 헬스,\n피부 나이도 돌린다”",
+    "sub": "웨이트 vs 유산소, 피부엔 뭐가 나아?",
+    "big": "GYM",
+    "emoji": "🏋️",
+    "emoji2": "✨",
+    "photo_prompt": "A quiet modern gym in early morning light with a pair of dumbbells on a rubber floor, a water bottle and a folded towel on a bench, a stationary bike blurred in the background, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "16주 운동 실험",
+    "items": [
+     ["주 2회 16주", "32회", "안 움직이던 41~59세 56명.", "🗓️"],
+     ["유산소 30분", "30분", "자전거, 최대심박 65~70%.", "🚴"],
+     ["웨이트 10회×3", "6종", "무게 1RM 50%→75~80%로.", "🏋️"]
+    ],
+    "note": "Nishikori 외, Scientific Reports(2023) · 일본 중년 여성 대상"
+   },
+   {
+    "type": "stat",
+    "title": "탄력, 웨이트가 더 올라",
+    "emoji": "📈",
+    "bars": [
+     ["유산소팀", 13, "+13%", false],
+     ["웨이트팀", 19, "+19%", false]
+    ],
+    "note": "탄력 지수(Ur/Uf) 16주 전후 변화 · 논문 표 평균값으로 계산 · Nishikori 외(2023)"
+   },
+   {
+    "type": "steps",
+    "title": "운동하면 피부에 생긴 일",
+    "items": [
+     ["탄력 0.32→0.37", "16주", "두 팀 합친 탄력 지수.", "💪"],
+     ["진피 촘촘해짐", "", "유산소·웨이트 둘 다.", "🧬"],
+     ["웨이트만 추가", "", "진피 구조 성분까지 늘었어.", "🏋️"],
+     ["40대+ 주 3시간", "3h", "피부 구조가 20~30대에 가까워.", "⏱️"]
+    ],
+    "note": "Nishikori 외(2023) · McMaster대 2014 학회 발표(29명, NYT 보도)"
+   },
+   {
+    "type": "cta",
+    "headline": "헬스 등록했으면\n주 2회부터",
+    "sub": "저장 🔖 하고 헬스 메이트 태그\n연구는 여성·소규모라 참고용",
+    "emoji": "💪"
+   }
+  ],
+  "narration": [
+   "[excited] 새해 헬스, 피부 나이도 돌린다!",
+   "웨이트랑 유산소, 피부엔 뭐가 나을까?",
+   "[emphatic] 십육 주 운동 실험!",
+   "운동 안 하던 사십 대, 오십 대가 주 두 번, 십육 주.",
+   "한 팀은 자전거 삼십 분.",
+   "한 팀은 웨이트 열 번씩 세 세트.",
+   "[emphatic] 피부 탄력, 웨이트가 더 올랐어!",
+   "유산소 십삼 퍼센트, 웨이트 십구 퍼센트.",
+   "[emphatic] 운동하면 피부에 생긴 일!",
+   "두 팀 다 탄력 지수가 올랐고,",
+   "피부 속 진피가 더 촘촘해졌어.",
+   "웨이트 팀은 진피 구조 성분까지 늘었고.",
+   "주 세 시간 운동하는 사십 대 이상, 피부 구조가 이삼십 대에 가까웠대.",
+   "[excited] 헬스 등록했으면 주 두 번부터!",
+   "[excited] 저장하고 헬스 메이트 태그! 꾸며라 좀!"
+  ]
+ },
+ {
+  "id": "02_cold_vs_hot_shower_finish",
+  "caption": "샤워 마지막 30초 찬물로 끝내는 파 VS 끝까지 뜨끈하게 가는 파. 너는 어느 쪽?\n네덜란드에서 3,018명이 직접 실험해 봤다.\n\n✔️ 실험: 18~65세 3,018명이 30일 동안 따뜻한 물로 씻고 마지막 30·60·90초를 가장 찬물(평균 10~12℃)로 마무리. 찬물 마무리 팀은 안 한 팀보다 병가 일수가 29% 적었다. 30초·60초·90초 팀끼리는 차이가 없었고, 아픈 날 수 자체는 줄지 않았다. 30일 뒤에도 64%가 계속했다(Buijze 외, PLOS ONE 2016)\n✔️ 피부 입장: 팔을 비누물에 담그는 실험에서 40℃는 20℃보다 피부 수분 손실이 더 컸다. 물만 썼을 땐 온도 차이로 변화가 없었다(Ohlenschlaeger 외, Acta Derm Venereol 1996). 미국피부과학회(AAD)도 뜨거운 물 대신 따뜻한 물로 5~10분을 권한다\n✔️ 결론: 뜨거운 물에 오래 비누칠하는 게 피부엔 제일 손해. 따뜻한 물로 짧게 씻고, 찬물은 마지막 30초면 충분하다\n\n※ 심장·폐 질환 등 지병이 있으면 찬물 샤워는 피하세요(연구에서도 제외 대상). 음주 후·몸이 너무 차가울 때도 금지.\n\n너는 A? B? 댓글로 💬\n아침마다 찬물 샤워한다는 친구 태그 🫵\n\n(출처: Buijze GA 외 'The Effect of Cold Showering on Health and Work: A Randomized Controlled Trial', PLOS ONE(2016) / Ohlenschlaeger J 외 'Temperature dependency of skin susceptibility to water and detergents', Acta Dermato-Venereologica(1996) / 미국피부과학회 AAD 'Dermatologists' top tips for relieving dry skin')\n※ 표지 이미지는 AI로 생성했습니다.\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#밸런스게임 #찬물샤워 #냉수샤워 #샤워루틴 #겨울피부 #건조한피부 #아침루틴 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[밸런스 게임]",
+    "headline": "“샤워 마무리,\n찬물 VS 뜨끈”",
+    "sub": "피부랑 컨디션엔 뭐가 나을까?",
+    "big": "COLD",
+    "emoji": "🚿",
+    "emoji2": "🧊",
+    "photo_prompt": "A modern bathroom shower with a chrome rain showerhead spraying water, half of the glass partition fogged with steam and the other half clear and cool blue toned, a folded white towel on a stool, no people, no text, no logos anywhere."
+   },
+   {
+    "type": "versus",
+    "title": "샤워 마지막 30초?",
+    "a_title": "찬물",
+    "a_lines": ["30초 마무리", "정신 번쩍"],
+    "a_res": "찬물파",
+    "a_emoji": "🧊",
+    "b_title": "온수",
+    "b_lines": ["끝까지", "뜨끈하게"],
+    "b_res": "온수파",
+    "b_emoji": "♨️"
+   },
+   {
+    "type": "stat",
+    "title": "찬물 마무리, 병가 ↓",
+    "emoji": "📉",
+    "bars": [
+     ["안 한 팀", 100, "기준", true],
+     ["찬물 마무리", 71, "29% ↓", false]
+    ],
+    "note": "Buijze 외, PLOS ONE(2016) · 네덜란드 18~65세 3,018명 · 30일 실험 · 병가 일수 비교"
+   },
+   {
+    "type": "steps",
+    "title": "3,018명 실험 결과",
+    "items": [
+     ["30초=90초", "", "길게 해도 효과 차이 없었어.", "⏱️"],
+     ["아픈 날은 그대로", "", "줄어든 건 병가 일수.", "🤒"],
+     ["64%가 계속", "64%", "30일 끝나고도 계속했어.", "💯"]
+    ],
+    "note": "Buijze 외, PLOS ONE(2016) · 찬물 평균 10~12℃"
+   },
+   {
+    "type": "steps",
+    "title": "결론: 피부 적은 뜨거운 물",
+    "items": [
+     ["40℃ 비누물 X", "40℃", "20℃보다 수분 손실 더 커.", "🧼"],
+     ["따뜻하게 5~10분", "5~10분", "미국피부과학회 권고.", "🚿"],
+     ["찬물은 30초면 끝", "30초", "마지막에만 짧게.", "🧊"],
+     ["지병 있으면 X", "", "심장·폐 질환은 찬물 금지.", "🫀"]
+    ],
+    "note": "Ohlenschlaeger 외, Acta Derm Venereol(1996) · AAD · Buijze 외(2016)"
+   },
+   {
+    "type": "cta",
+    "headline": "따뜻하게 씻고\n찬물 30초 끝",
+    "sub": "저장 🔖 하고 찬물파 친구 태그\n감초 성분 정리는 밤 9:30",
+    "emoji": "🚿"
+   }
+  ]
+ },
+ {
+  "id": "03_licochalcone_a_guide",
+  "caption": "면도하고 나면 턱이 빨갛게 달아오르지?\n성분표에 '감초 뿌리 추출물'이 보이면 그게 리코칼콘A다.\n\n✔️ 정체: 리코칼콘A는 감초(Glycyrrhiza inflata) 뿌리에서 나온 성분. 피부 붉은기·자극을 가라앉히는 진정 성분으로 연구돼 왔다(Liu 외, Front Pharmacol 2025 리뷰)\n✔️ 연구: 면도로 일부러 자극을 준 피부에서 리코칼콘A 제품이 가짜 크림보다 붉은기를 뚜렷하게 줄였다(Kolbe 외, J Eur Acad Dermatol Venereol 2006). 얼굴이 붉은 62명이 8주 썼더니 4주·8주째 붉은기 점수가 좋아졌다(Weber 외, J Cosmet Dermatol 2006). 민감 피부·주사 1,221명 4주 연구에서도 잘 맞았다는 결과(Jovanovic 2017). 여드름 레티노이드 약과 같이 쓴 120명 연구에선 초반 자극이 덜했다(Chularojanamontri 2016)\n✔️ 한계: 대부분 다른 성분과 섞인 제품이라 리코칼콘A만의 효과로 보긴 어렵고, 연구 규모가 작고 기간이 짧다. 장기 안전성 데이터도 아직 부족(Liu 외 2025)\n✔️ 쓰는 법: 면도 직후 진정 로션으로, 레티놀 쓰는 기간엔 보습제로. 새 제품은 팔 안쪽에 먼저 테스트\n\n※ 화장품은 의약품이 아니에요. 붉은기·따가움이 계속되면 피부과 전문의 상담을 받아보세요.\n\n면도하면 턱 빨개지는 친구 태그 🫵\n저장해두고 성분표 볼 때 체크 🔖\n\n(출처: Liu 외 'Therapeutic potential of Licochalcone A in dermatological diseases: from basic to clinical research', Frontiers in Pharmacology(2025) / Kolbe L 외 'Anti-inflammatory efficacy of Licochalcone A: correlation of clinical potency and in vitro effects', J Eur Acad Dermatol Venereol(2006) / Weber TM 외 'Skin tolerance, efficacy, and quality of life of patients with red facial skin using a skin care regimen containing Licochalcone A', J Cosmet Dermatol(2006))\n※ 표지 이미지는 AI로 생성했습니다.\n\n💬 댓글에 '루틴' 남기면 남자 피부 30일 루틴 PDF 무료로 보내드려요\n\n#리코칼콘A #감초추출물 #면도 #면도후관리 #애프터쉐이브 #진정 #성분정리 #남자피부관리 #뷰티와야수 #꾸며라좀",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "[성분 정리]",
+    "headline": "“면도 후 화끈,\n감초 성분 알아?”",
+    "sub": "리코칼콘A 쉽게 정리",
+    "big": "LICO",
+    "emoji": "🪒",
+    "emoji2": "🌿",
+    "photo_prompt": "A clean bathroom sink counter with a classic safety razor resting on a ceramic dish, a small unlabeled white lotion pump bottle, and a few dried licorice root sticks on a linen cloth, soft morning light, no people, no text, no labels, no logos anywhere."
+   },
+   {
+    "type": "steps",
+    "title": "리코칼콘A 정체",
+    "items": [
+     ["감초 뿌리 성분", "", "Glycyrrhiza inflata에서 나와.", "🌿"],
+     ["붉은기 진정", "", "자극·붉은기 진정 연구 단골.", "😳"],
+     ["성분표 이름", "", "감초 뿌리 추출물·리코칼콘A.", "🔍"]
+    ],
+    "note": "Liu 외, Frontiers in Pharmacology(2025) 리뷰"
+   },
+   {
+    "type": "steps",
+    "title": "연구로 보면",
+    "items": [
+     ["면도 후 붉은기 ↓", "", "가짜 크림보다 뚜렷하게.", "🪒"],
+     ["붉은 얼굴 62명", "8주", "4·8주째 붉은기 점수 개선.", "🧴"],
+     ["민감 피부 1,221명", "4주", "잘 맞았다는 결과.", "🩺"],
+     ["레티노이드 자극 ↓", "120명", "같이 쓰니 초반 자극 덜해.", "🧪"]
+    ],
+    "note": "Kolbe(2006) · Weber(2006) · Jovanovic(2017) 외"
+   },
+   {
+    "type": "steps",
+    "title": "한계와 쓰는 법",
+    "items": [
+     ["단독 효과는 몰라", "", "대부분 섞인 제품으로 연구.", "⚠️"],
+     ["면도 직후 한 겹", "", "진정 로션으로 바로.", "🪒"],
+     ["레티놀 기간 보습", "", "자극 올 때 보습제로.", "💧"],
+     ["팔에 먼저 테스트", "", "새 제품은 팔 안쪽부터.", "✋"]
+    ],
+    "note": "Liu 외(2025) · 장기 안전성 데이터는 아직 부족"
+   },
+   {
+    "type": "cta",
+    "headline": "면도 후 빨개지면\n감초 성분 체크",
+    "sub": "저장 🔖 하고 친구 태그\n계속 빨개지면 피부과 상담",
+    "emoji": "🌿"
+   }
+  ]
+ }
+]
