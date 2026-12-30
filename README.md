@@ -11,3 +11,4 @@
 - `queue.json` — Make가 읽는 게시 대기열. 항목: date, slot(HH:MM, KST), post_id, status(ready/posted), type(carousel/reel), caption, images(raw URL 배열), video(reel일 때 mp4 raw URL)
 
 이미지 공개 주소: `https://raw.githubusercontent.com/beautynyyasu/bny-cards/main/posts/<날짜>/<post_id>/NN.jpg`
+- `tools/youtube_meta.py` — `python3 tools/youtube_meta.py <날짜>`: 그날 릴스 queue 항목에 유튜브 쇼츠용 `youtube`(title, description, tags, category_id, made_for_kids, synthetic_media) 추가. Make 유튜브 업로드가 사용. `--print`는 미리보기
